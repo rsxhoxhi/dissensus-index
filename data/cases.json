@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 732
  },
  "cases": [
   {
@@ -8426,6 +8426,40 @@
    "interested_parties": "Kremlin / Putin government; Gulag Museum administration (Moscow); Memorial human rights organization (banned); Yeltsin Presidential Center (Yekaterinburg); Verstka (independent investigative outlet reporting)",
    "coverage_geography": "Russia, global arts press",
    "follow_up_pending": false
+  },
+  {
+   "id": "ACI-085-A",
+   "entry_id": "085-A",
+   "seq": 817,
+   "title": "Gulag memory erasure: Times documents 'Last Address' plaque removals amid Stalin rehabilitation",
+   "artist": "N/A",
+   "institution": "N/A",
+   "country": "Russia",
+   "governance_type": "Authoritarian",
+   "date_controversy": "2026-11-27",
+   "date_discovered": "2026-11-30",
+   "sort_date": "2026-11-27",
+   "description": "The New York Times reported on 27 November 2026 that the Kremlin's rehabilitation of Stalin — who presided over the Gulag labor-camp system — has accelerated during Russia's war in Ukraine, and that commemorations of Gulag victims are being erased, with the report framed around the removal of memorial plaques marking where victims of Soviet repression once lived. This entry is drawn from the article's metadata (headline and abstract); the full body sits behind the NYT paywall and was not read this run. It extends the museum- and organization-level erasure already logged at the parent (Gulag Museum rebrand, the banning of Memorial, Yeltsin Center removals) to the street-level memorial plaques installed by the 'Last Address' project.",
+   "outcome": "The report describes a continuing, state-aligned erasure of Soviet-repression memory with no institutional resistance noted.",
+   "tags": [
+    "Historical erasure",
+    "Removal",
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
+   "themes": [
+    6
+   ],
+   "notes": "Sub-entry of ACI-085 (Gulag Museum rebrand; Memorial banned as extremist; Yeltsin Center removals). Thin entry built from NYT metadata; paywalled body not read this run. Themes narrowed to [6] (Iconoclasm) from the parent's [5, 6] — the street-plaque removals do not involve a universal/encyclopedic museum (theme 5).",
+   "interested_parties": "'Last Address' project (Posledniy Adres); Memorial (liquidated/banned)",
+   "coverage_geography": "US, international",
+   "follow_up_pending": false,
+   "additional_sources": []
   },
   {
    "id": "ACI-084",
@@ -23916,6 +23950,43 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-494",
+   "entry_id": "494",
+   "seq": 818,
+   "title": "Costa Rica removes vandalized Figueres monument from Plaza de la Democracia amid opposition dispute",
+   "artist": "Marisel Jiménez Rittner",
+   "institution": "Ministerio de Cultura y Juventud; Museo Nacional de Costa Rica",
+   "country": "Costa Rica",
+   "governance_type": "Democracy",
+   "date_controversy": "2026-11-06",
+   "date_discovered": "2026-11-30",
+   "sort_date": "2026-11-06",
+   "description": "El Observador (Costa Rica) reported on 6 November 2026 that Costa Rica's Ministry of Culture and Youth removed the sculptural group honoring former president Jose Figueres Ferrer from the Plaza de la Democracia in San Jose, citing damage sustained during recent protests. The monument -- four bronze figures by Marisel Jimenez Rittner, inaugurated in 1998, among them Figueres and a sledgehammer symbolizing his 1948 abolition of Costa Rica's army -- had its base covered in graffiti during an October 20 student march against education budget cuts, and the bronze figures themselves were marked during a November 2 student encampment, according to the outlet. Culture Minister Jorge Rodriguez Vives said the piece was withdrawn to protect national heritage and allow restoration by Museo Nacional technicians, and that vandalism could not be allowed to keep damaging heritage, while adding that the right to protest did not extend to destroying public property. The Museo Nacional said it had filed criminal complaints over the damage against unidentified persons. The removal drew objection: La Nacion reported that two conservation specialists questioned both the need to take the sculpture down and the dismantling procedure, with one restorer arguing it could have been treated in place; La Republica reported that figures from the Partido Liberacion Nacional -- the party Figueres founded -- cast the removal as a pretext to erase the party's and Figueres's history, and that former president Jose Maria Figueres Olsen criticized the decision. The removal came weeks before December 1, the anniversary of Costa Rica's abolition of its army.",
+   "outcome": "The monument was taken down for restoration by the Museo Nacional, with no announced cost or date for its return to the Plaza de la Democracia; criminal complaints over the vandalism remain under investigation, and opposition figures continue to contest the decision. [FOLLOW-UP PENDING: the restoration outcome and the monument's return to the Plaza de la Democracia, and the result of the Museo Nacional's criminal complaints.]",
+   "tags": [
+    "Vandalism",
+    "Removal",
+    "Conservation"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "National",
+   "outlets": [
+    "El Observador CR",
+    "La Nación",
+    "La República"
+   ],
+   "source": "https://observador.cr/video-ministerio-de-cultura-retira-conjunto-escultorico-de-jose-figueres-ferrer-por-danos-durante-manifestaciones/",
+   "themes": [],
+   "notes": "New parent (provisional ACI-494 at draft; permanent ID assigned at merge). Costa Rica is a consolidated democracy; of note for the governance frame, the dispute turns on an opposition party casting a culture-ministry heritage decision as political erasure rather than on the monument's content. The October 20 protest date is as reported by the Costa Rican outlets; the removal fell weeks before the December 1 Army Abolition Day the monument commemorates.",
+   "interested_parties": "Jorge Rodríguez Vives (Minister of Culture and Youth); Museo Nacional de Costa Rica; Marisel Jiménez Rittner (sculptor); José María Figueres Olsen (former president); Partido Liberación Nacional (PLN)",
+   "coverage_geography": "Costa Rica",
+   "follow_up_pending": true,
+   "additional_sources": [
+    "https://www.nacion.com/el-pais/cultura-alego-danos-para-retirar-escultura-de-jose/QWMYHWGFKVD57G4UBSTFS5A23I/story/",
+    "https://www.larepublica.net/ministro-de-cultura-ordena-retirar-escultura-de-jose-figueres-de-la-plaza-de-la-democracia-y-pln-senala-asi-comienzan-las-dictaduras/"
+   ]
   }
  ]
 }

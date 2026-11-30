@@ -49,6 +49,10 @@ DOMAIN_TO_OUTLET = {
     "1news.co.nz": "1News",  # added 2026-09-13 scan
     "akp.gov.kh": "Agence Kampuchea Presse",  # added 2026-09-11 scan (ACI-385 Preah Vihear)
     "elespanol.com": "El Español",  # added 2026-09-11 scan (ACI-386 Valladolid)
+    "observador.cr": "El Observador CR",  # added 2026-11-30 scan (ACI-494 Figueres monument)
+    "nacion.com": "La Nación",  # added 2026-11-30 scan (ACI-494 Figueres monument)
+    "larepublica.net": "La República",  # added 2026-11-30 scan (ACI-494 Figueres monument)
+    "teletica.com": "Teletica",  # added 2026-11-30 scan (ACI-494 Figueres monument)
     "apnews.com": "Associated Press",
     "npr.org": "NPR",
     "kclu.org": "NPR",
