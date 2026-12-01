@@ -61,6 +61,8 @@ DOMAIN_TO_OUTLET = {
     "jurist.org": "JURIST",
     "euronews.com": "Euronews",
     "france24.com": "France 24",
+    "foxnews.com": "Fox News",
+    "lbc.co.uk": "LBC",
     "cnn.com": "CNN",
     "courtlistener.com": "CourtListener",
     "storage.courtlistener.com": "CourtListener",
