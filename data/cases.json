@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -6835,6 +6835,38 @@
    "interested_parties": "Claire Tabouret (commissioned artist); Atelier Simon Marq / Reims (glassmakers); Emmanuel Macron (champion of contemporary gesture); National Commission of Patrimony and Architecture / CNPA (overruled); Bernard Blistène (selection committee chair); Sites & Monuments / Julien Lacaze (lead preservation group, legal plaintiffs); SOS Paris (co-plaintiff); La Tribune de l'Art (petition organizer); 340,000+ petition signatories; Paris Administrative Court; Ministry of Culture",
    "coverage_geography": "France, UK, US, global heritage press",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-110-A",
+   "entry_id": "110-A",
+   "seq": 771,
+   "title": "Notre-Dame: Macron to inaugurate Tabouret's six contemporary windows on 7 December",
+   "artist": "Claire Tabouret / Atelier Simon Marq (contemporary replacements)",
+   "institution": "Notre-Dame Cathedral, Paris, France",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Inauguration scheduled 7 December 2026",
+   "date_discovered": "2026-12-03",
+   "sort_date": "2026-12-03",
+   "description": "Le Monde reported on 3 December 2026 that President Emmanuel Macron is to inaugurate on Monday 7 December 2026 the six stained-glass windows commissioned from the artist Claire Tabouret for nave chapels of Notre-Dame de Paris — the contemporary windows, replacing 19th-century glass by Eugène Viollet-le-Duc, whose commissioning had drawn extended controversy (see ACI-110). The newspaper carried a preview visit to the windows on the cathedral scaffolding in the artist's company ahead of the inauguration.",
+   "outcome": "Macron's inauguration of the six windows is scheduled for 7 December 2026. [FOLLOW-UP PENDING: the 7 December inauguration and any further ruling from the Paris Administrative Court of Appeal on the heritage groups' appeal.]",
+   "tags": "Architectural preservation, Design controversy, Political interference",
+   "court_case": "Pending",
+   "coverage_tier": "National",
+   "outlets": [
+    "Le Monde"
+   ],
+   "source": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
+   "themes": [
+    5,
+    1,
+    9
+   ],
+   "notes": "Sub-entry of ACI-110; the anticipated end-of-2026 installation named in ACI-110's flag. THIN: drafted from the Le Monde RSS summary only (snippet_only; the full article could not be fetched by the scan's tools), so it reports only the scheduled 7 December inauguration and the preview visit. Enrich from full text. ARTnews also reported the development on 2 December 2026 but is bot-walled to the scan and is not cited.",
+   "interested_parties": "President Emmanuel Macron; Claire Tabouret; Atelier Simon Marq; Sites & Monuments and SOS Paris (heritage appellants)",
+   "coverage_geography": "France",
+   "follow_up_pending": true,
+   "additional_sources": []
   },
   {
    "id": "ACI-109",
@@ -23916,6 +23948,66 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-501",
+   "entry_id": "501",
+   "seq": 772,
+   "title": "Three ancient Chinese bronzes pulled from Bonhams Paris sale after UNESCO looting alert",
+   "artist": "N/A",
+   "institution": "Bonhams (Paris); Gisèle Croës (consignor)",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "UNESCO alert 27 November 2026; 10 December sale withdrawn",
+   "date_discovered": "2026-12-03",
+   "sort_date": "2026-12-02",
+   "description": "Three ancient Chinese bronzes — a ritual bell and a pair of lidded vessels dated to the seventh century BCE — were withdrawn from a 10 December 2026 Bonhams sale in Paris after UNESCO alerted the auction house on 27 November that Chinese authorities had registered the objects as allegedly looted, The Art Newspaper reported. The bronzes were being sold by the Belgian gallerist Gisèle Croës as part of her collection; the bell was estimated at €80,000–€100,000 and the vessel pair at €30,000–€50,000. According to the newspaper, the objects had appeared at the end of November on China's official database of looted art, maintained under the Cultural Heritage administration and the Ministry of Public Security: the vessels were reportedly stolen on 4 May 2009 from Xulou village in Zaozhuang City, and the bell reportedly looted in September 1993 in Lixian county, Gansu province, its inscription stating it was “cast by the duke of Qin.” The paper reported that an informed source linked the bell to Qin-dynasty sites heavily looted in the 1990s, the same sites tied to 32 gold pieces that left the Guimet Museum in Paris and were given to China in 2015. UNESCO and the Chinese Embassy to the agency declined to comment.",
+   "outcome": "The sale was withdrawn; the gallery and auction house said they were “examining the situation,” according to The Art Newspaper. [FOLLOW-UP PENDING: whether the bronzes are returned to China or the consignment resolved another way.]",
+   "tags": "Repatriation, Archaeological site, Geopolitics",
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/02/ancient-chinese-bronzes-pulled-from-paris-sale-over-looting-allegations",
+   "themes": [
+    12
+   ],
+   "notes": "New parent. Drafted from The Art Newspaper (Vincent Noce, 2 December 2026; full text, quotes verified verbatim). Chinese-looted-art claim routed through UNESCO and China's state looted-art database against a Paris auction.",
+   "interested_parties": "UNESCO; Bonhams Paris; Gisèle Croës (consignor); China's Cultural Heritage administration and Ministry of Public Security; Chinese Embassy to UNESCO",
+   "coverage_geography": "Europe, China",
+   "follow_up_pending": true,
+   "additional_sources": []
+  },
+  {
+   "id": "ACI-502",
+   "entry_id": "502",
+   "seq": 773,
+   "title": "Qiu Ying's 'Spring in Jiangnan' sold off from Nanjing Museum; ex-director jailed for bribery",
+   "artist": "Qiu Ying (c. 1505–1552)",
+   "institution": "Nanjing Museum; China Guardian Auctions",
+   "country": "China",
+   "governance_type": "Authoritarian",
+   "date_controversy": "Painting returned to museum 28 December 2025; former director sentenced September 2026",
+   "date_discovered": "2026-12-03",
+   "sort_date": "2026-12-01",
+   "description": "The Art Newspaper reported on 1 December 2026 that the illicit sale of a Ming-dynasty handscroll from the Nanjing Museum has prompted calls for stronger protection of Chinese museum collections. The roughly seven-metre scroll, 'Spring in Jiangnan' by Qiu Ying, was donated to the museum in 1959 by the grandson of the collector Pang Laichen. According to the newspaper, former museum director Xu Huping authorised the painting's sale to a relics store in 1997 at an initial price of 25,000 yuan; a store employee surnamed Zhang cut the price tag to 2,500 yuan and arranged a buyer, and the scroll changed hands several times before being consigned to China Guardian Auctions in 2025 with an estimate of 88 million yuan (about $13.1 million). The donor's great-granddaughter, Pang Shuling, spotted it in the auction preview, which led to its withdrawal, and it was returned to the museum on 28 December 2025. In September 2026, the newspaper reported, Xu, 81, was sentenced to three years in prison and fined 200,000 yuan for accepting bribes and was expelled from the Communist Party, while separate findings held the store employee and several museum staff and provincial officials responsible for dereliction of duty, with penalties including dismissal and demotion.",
+   "outcome": "The painting was returned to the Nanjing Museum on 28 December 2025 and the former director was imprisoned for bribery in September 2026. Zhang Qi, a lawyer at Duan & Duan quoted by The Art Newspaper, said “the only criminal offence that has been adjudicated and disclosed so far is bribery” and described the announcement as an “interim summary.” [FOLLOW-UP PENDING: whether charges for the illegal sale of state-owned relics follow, and any national registration reforms.]",
+   "tags": "Deaccessioning, Legal challenge, Institutional crisis",
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/01/illegal-sale-of-scroll-painting-shows-need-for-stronger-protections-of-chinese-museum-collections",
+   "themes": [
+    4
+   ],
+   "notes": "New parent. Drafted from The Art Newspaper (Shana Wu, 1 December 2026; full text, quotes verified verbatim). Corroborated in Chinese-language coverage seen in search (ifeng/Nanjing Museum statement) but not cited. Archaeologist Tang Jigen (SUSTech) is quoted in the source arguing the case 'seriously undermined public willingness to make museum donations' and proposing a national donation-registration platform; given here as reported context.",
+   "interested_parties": "Xu Huping (former Nanjing Museum director); Pang Shuling (donor's great-granddaughter); China Guardian Auctions; Nanjing Museum; Zhang Qi (lawyer, Duan & Duan); Tang Jigen (archaeologist, SUSTech)",
+   "coverage_geography": "China, International",
+   "follow_up_pending": true,
+   "additional_sources": []
   }
  ]
 }
