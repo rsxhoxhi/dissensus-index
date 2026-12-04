@@ -52,6 +52,9 @@ DOMAIN_TO_OUTLET = {
     "apnews.com": "Associated Press",
     "npr.org": "NPR",
     "kclu.org": "NPR",
+    "opb.org": "OPB",  # added 2026-12-04 scan (ACI-038-Y arch injunction)
+    "rawstory.com": "Raw Story",  # added 2026-12-04 scan (ACI-503 Red Cross HQ)
+    "egyptianstreets.com": "Egyptian Streets",  # added 2026-12-04 scan (ACI-504 sarcophagus return)
     "livingnewdeal.org": "Living New Deal",
     "wtvr.com": "WTVR",
     "wtop.com": "WTOP",
