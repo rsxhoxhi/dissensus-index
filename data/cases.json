@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 735
  },
  "cases": [
   {
@@ -16387,6 +16387,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-005-BR",
+   "entry_id": "005-BR",
+   "seq": 819,
+   "title": "Kennedy Center: judge allows two-year closure for renovation, lifting the earlier block",
+   "artist": "N/A",
+   "institution": "John F. Kennedy Center for the Performing Arts",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Ruling 4 December 2026",
+   "date_discovered": "2026-12-05",
+   "sort_date": "2026-12-04",
+   "description": "A federal judge on 4 December 2026 allowed the John F. Kennedy Center for the Performing Arts to close its main building for a two-year renovation, clearing the way for the Trump administration's plan to shut the complex for repairs, The New York Times reported. According to the Times, the center has argued that shuttering the main building is the best way to carry out necessary repairs, while President Trump suggested the work would not begin until his efforts were recognized. The ruling follows the court's earlier order that had halted the closure and removed Trump's name from the building (see ACI-005-AK).",
+   "outcome": "The two-year closure for renovation may proceed. [FOLLOW-UP PENDING: whether the closure begins, any appeal, and the status of the related name-change litigation.]",
+   "tags": [
+    "Legal challenge",
+    "Political interference",
+    "Institutional crisis"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+   "additional_sources": [],
+   "themes": [
+    2,
+    4
+   ],
+   "notes": "Sub-entry of ACI-005. Thin, metadata-grade: drafted from the NYT article's abstract (API; the body is paywalled) — reported speech, no direct quotes. Lifts the earlier injunction that had halted the closure (ACI-005-AK). The NYT abstract did not name the presiding judge (the earlier cluster litigation was before Judge Christopher Cooper). Enrich from full text.",
+   "interested_parties": "John F. Kennedy Center for the Performing Arts; Trump administration (earlier cluster: Rep. Joyce Beatty, Judge Christopher Cooper)",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-046-I",
    "entry_id": "046-I",
    "seq": 464,
@@ -23915,6 +23950,137 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-505",
+   "entry_id": "505",
+   "seq": 820,
+   "title": "Pioneer Works hosts Palantir holiday party; artists withdraw work and publishers quit book fair",
+   "artist": "N/A (multiple artists)",
+   "institution": "Pioneer Works (Red Hook, Brooklyn)",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Palantir party 3 December 2026; withdrawals 3–4 December 2026",
+   "date_discovered": "2026-12-05",
+   "sort_date": "2026-12-04",
+   "description": "Pioneer Works, a nonprofit arts center in Red Hook, Brooklyn, hosted a holiday party for the defense-technology company Palantir on Thursday, 3 December 2026, prompting artists to withdraw work and publishers to pull out of the center's annual Press Play book fair, Hyperallergic reported. According to Hyperallergic, artists in residence said they had not been told in advance that the space had been rented to Palantir, writing in a joint statement: “As artists in residence at Pioneer Works, we were not informed in advance that the space was being rented to Palantir.” Artists whose work was on view learned of the event only from reporting that night. The outlet reported that at least 19 publishers, including Ugly Duckling Presse, Shadowbanned Press, Verso and n+1, said on Instagram they were withdrawing from the Press Play fair, and that a part-time worker resigned in an all-staff email criticizing the center for accepting money from a company the worker described as responsible for the global erosion of civil liberties and the infrastructure of modern warfare. Hyperallergic noted that Hell Gate had reported the resignation and the party the same night.",
+   "outcome": "Artists withdrew work and at least 19 publishers pulled out of the Press Play book fair; a staff member resigned. [FOLLOW-UP PENDING: any statement or response from Pioneer Works, and whether the Press Play fair proceeds.]",
+   "tags": [
+    "Boycott",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/1052900/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/",
+   "additional_sources": [],
+   "themes": [
+    4
+   ],
+   "notes": "New parent. Drafted narrowly from Hyperallergic (Anna Lee, 4 December 2026; full text; artist-statement quote verified verbatim). The withdrawing artists in residence are not named in the source. Hyperallergic cites Hell Gate as having reported the Palantir party and a staff resignation the same night (Hell Gate not retrieved this run, not cited). ARTnews also covered the backlash (blocked this run — tollbit paywall — so not cited). Cross-ref ACI-050-N (Palantir named among reported White House ballroom donors).",
+   "interested_parties": "Pioneer Works (Red Hook, Brooklyn); Palantir; Press Play book-fair publishers (incl. Ugly Duckling Presse, Shadowbanned Press, Verso, n+1); artists in residence",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-506",
+   "entry_id": "506",
+   "seq": 821,
+   "title": "Israeli settlers attack West Bank churches and a 4th-century monastery with arson and graffiti",
+   "artist": "N/A",
+   "institution": "Latin parish church, Aboud; Melkite Greek Catholic church, Taybeh; Monastery of St Chariton, Ein Prat Nature Reserve (Area C)",
+   "country": "Occupied West Bank (Palestinian Territories) / Israel",
+   "governance_type": "Democracy",
+   "date_controversy": "Attacks 1 December 2026",
+   "date_discovered": "2026-12-05",
+   "sort_date": "2026-12-02",
+   "description": "On Tuesday, 1 December 2026, attackers struck three Christian sites in the occupied West Bank, The Art Newspaper reported. In Aboud, near Ramallah, assailants tried to set the Latin parish church on fire, covered its walls with graffiti and set the parish priest's car ablaze; in Taybeh, which the paper describes as the last majority-Christian village in Palestine, the Melkite Greek Catholic church was set alight; and at the fourth-century Monastery of St Chariton in the Ein Prat Nature Reserve (Area C), crosses were covered in graffiti and part of the compound was set on fire. According to the report, Hebrew slogans left at the sites included “Christians must leave this land”, “Revenge” and “Religious War”, alongside Stars of David, with some graffiti invoking the name of US Ambassador to Israel Mike Huckabee. The Patriarchs and Heads of Churches in Jerusalem described the attacks as part of a growing wave of coordinated settler violence; the Israeli heritage NGO Emek Shaveh said they violated international law and constituted a war crime. The Art Newspaper reported condemnations from Israeli caretaker Prime Minister Benjamin Netanyahu, President Isaac Herzog and opposition leader Gadi Eisenkot, from Pope Leo and the Archbishop of Canterbury, and from Italian Prime Minister Giorgia Meloni; Huckabee called the perpetrators “Israeli terrorists” and the attacks “despicable” and “a disgrace”, while Israeli Foreign Minister Gideon Saar pledged about $300,000 toward rebuilding the Taybeh church.",
+   "outcome": "The churches and the monastery were damaged; Israeli and international leaders condemned the attacks and the foreign minister pledged funds to rebuild the Taybeh church. No perpetrators had been identified in the report. [FOLLOW-UP PENDING: arrests or prosecutions, and the extent of restoration.]",
+   "tags": [
+    "Cultural property destruction",
+    "Iconoclasm",
+    "Religious site",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/02/israeli-settler-attacks-on-churches-in-west-bank-spark-international-outcry",
+   "additional_sources": [],
+   "themes": [
+    6
+   ],
+   "notes": "New parent. Drafted narrowly from The Art Newspaper (2 December 2026; full text; quoted graffiti slogans and the Huckabee quote verified verbatim). 'Cultural property destruction' applied on the strength of the fourth-century Monastery of St Chariton (recognized heritage) and the religious-heritage framing (Emek Shaveh; Palestinian Heritage Trail); mode tag Iconoclasm reflects the ideological/religious graffiti. Cross-ref ACI-372/-A (Israeli demolition of Palestinian memorials in the West Bank) and ACI-285 (Sebastia). The attacks occurred in Area C under Israeli control and were condemned by the Israeli government.",
+   "interested_parties": "Patriarchs and Heads of Churches in Jerusalem; Emek Shaveh; PM Benjamin Netanyahu; President Isaac Herzog; Gadi Eisenkot; US Ambassador Mike Huckabee; FM Gideon Saar; Pope Leo; Archbishop of Canterbury; PM Giorgia Meloni; Munther Ishaq; George Rishmawi",
+   "coverage_geography": "Middle East, Europe, US, International",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-507",
+   "entry_id": "507",
+   "seq": 822,
+   "title": "Russian drone strike damages Kyiv's Taras Shevchenko National Opera, killing an orchestra bassist",
+   "artist": "N/A",
+   "institution": "Taras Shevchenko National Academic Opera and Ballet Theatre of Ukraine (Kyiv)",
+   "country": "Ukraine",
+   "governance_type": "Democracy",
+   "date_controversy": "2 December 2026",
+   "date_discovered": "2026-12-05",
+   "sort_date": "2026-12-02",
+   "description": "A Russian drone strike on Wednesday, 2 December 2026 hit a car park near the Taras Shevchenko National Academic Opera and Ballet Theatre of Ukraine in Kyiv's Shevchenkivskyi district, damaging the opera house and killing Oleksandr Melnyk, a double bassist in its orchestra, The Art Newspaper reported. Ukraine's deputy prime minister and culture minister, Tetyana Berezhna, said “windows were shattered, walls were destroyed” and that the full extent of the damage was still being assessed; images showed flames and smoke around the building, with windows and doors blown out. According to the paper, rehearsals had been under way for a 24 December ballet premiere based on Mykola Leontovych's Shchedryk, known internationally as Carol of the Bells. The opera house, which opened in 1901, is a landmark of the Ukrainian capital. The Ukrainian embassy in the United States said on Facebook that Russia is attacking cultural heritage and “the people who preserve it”, and that “Ukrainian artists are being killed by Russian drones and missiles”.",
+   "outcome": "The opera house was damaged and a musician killed; the institution said the production schedule and full damage were still being assessed. [FOLLOW-UP PENDING: the extent of damage, whether the 24 December premiere proceeds, and any further strikes on cultural sites.]",
+   "tags": [
+    "Cultural property destruction",
+    "Conflict zone",
+    "Russia-Ukraine war"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/03/russian-strikes-hit-kyiv-opera-house-killing-member-of-orchestra",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent. Drafted narrowly from The Art Newspaper (3 December 2026, updated with the opera house's confirmation of the death; full text; quotes verified verbatim). War-destruction case: carries the 'Russia-Ukraine war' named-conflict tag and cross-references the Ukraine cultural-destruction cluster — ACI-127 (Kyiv museums), ACI-187 (Kyiv Pechersk Lavra). The strike hit a car park near the 1901 opera house; the building sustained damage (blown-out windows and doors; the culture minister cited destroyed walls).",
+   "interested_parties": "Taras Shevchenko National Opera and Ballet Theatre of Ukraine; Oleksandr Melnyk (double bassist, killed); Culture Minister Tetyana Berezhna; Ukrainian embassy in the US",
+   "coverage_geography": "Ukraine, Europe, US, International",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-508",
+   "entry_id": "508",
+   "seq": 823,
+   "title": "Ossip Zadkine's bronze 'Orphée' stolen from a Grenoble park beside the city museum",
+   "artist": "Ossip Zadkine",
+   "institution": "Parc Albert-Michallon, Grenoble (adjoining the Musée de Grenoble)",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Theft discovered 30 November 2026 (placed over the weekend of 28–29 November)",
+   "date_discovered": "2026-12-05",
+   "sort_date": "2026-11-30",
+   "description": "Ossip Zadkine's bronze sculpture Orphée, a roughly two-metre, 400-kilogram work cast in 1948, was stolen from the Parc Albert-Michallon in Grenoble, which adjoins the Musée de Grenoble, Le Tribunal du Net reported. According to the outlet, the theft came to light on Monday, 30 November 2026, and investigators, citing Grenoble Mag, placed it over the weekend of 28–29 November, a point still to be confirmed; the regional police valued the work at about 400,000 euros. The sculpture, a patinated bronze depicting Orpheus in profile and split to reveal a lyre, was acquired by state commission around 1950, and the departmental investigation service has opened an inquiry to identify those responsible. No suspects had been named.",
+   "outcome": "The sculpture remained missing and an investigation was under way. [FOLLOW-UP PENDING: recovery of the work or arrests.]",
+   "tags": [
+    "Theft",
+    "Security failure"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Le Tribunal du Net"
+   ],
+   "source": "https://www.letribunaldunet.fr/faits-divers/grenoble-statue-bronze-zadkine-orphee-400-kilos-volee-parc-musee.html",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent. Thin entry drafted from Le Tribunal du Net (full text, in French; reported speech, no direct quotes). Artforum reported it in English ('880-Pound Orpheus Statue Stolen from French Park') but was blocked this run (tollbit paywall), so it is not cited. Facts corroborated across Grenoble Mag, Seven Radio and Grenoble Patrimoine in search results. Theft of a public sculpture = contested claim of ownership (CLAUDE.md §7). Enrich with Artforum/English sourcing on a Europe trawl day.",
+   "interested_parties": "Ville de Grenoble / Musée de Grenoble; sûreté départementale de l'Isère; estate of Ossip Zadkine",
+   "coverage_geography": "France",
    "follow_up_pending": true
   }
  ]
