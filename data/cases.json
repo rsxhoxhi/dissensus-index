@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 732
  },
  "cases": [
   {
@@ -17048,6 +17048,43 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-038-Z",
+   "entry_id": "038-Z",
+   "seq": 771,
+   "title": "Trump Triumphal Arch: second judge blocks project, finding Commemorative Works Act likely violated",
+   "artist": "N/A",
+   "institution": "U.S. District Court for the District of Columbia; National Park Service; Department of the Interior",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Preliminary injunctions issued 3 December 2026",
+   "date_discovered": "2026-12-06",
+   "sort_date": "2026-12-03",
+   "description": "U.S. District Judge Tanya Chutkan issued preliminary injunctions late on 3 December 2026 blocking the Trump administration's proposed roughly 250-foot triumphal arch at Memorial Circle, the Associated Press reported in a dispatch published by The Philadelphia Inquirer. According to the report, the three military veterans and a retired architectural historian who first sued had asked the court to bar the administration and the National Park Service from building any structure in Memorial Circle without congressional authorization; the District of Columbia and Virginia, which later sought their own injunction, were also granted one, and Chutkan found that all the parties had standing. The report said she found the Interior Department's final approval of the project likely violated the Commemorative Works Act. The administration has described the structure as serving national security functions, including positions for drones and snipers. The ruling followed a similar order the previous month by U.S. District Judge Leonie Brinkema in the Eastern District of Virginia, which blocked construction indefinitely and has been appealed to the Fourth Circuit; the report cited law professor Payvand Ahdout's assessment that the two cases rest on different legal theories, so each injunction could stand even if the other is overturned.",
+   "outcome": "Construction is now blocked by a preliminary injunction in the D.C. case in addition to the earlier Virginia injunction. [FOLLOW-UP PENDING: the government's response to and any appeal of Chutkan's order; the Fourth Circuit appeal of the Virginia injunction; the final rulings on the merits in both cases.]",
+   "tags": [
+    "Design controversy",
+    "Legal challenge",
+    "Landmark dispute",
+    "Architectural preservation"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Philadelphia Inquirer"
+   ],
+   "source": "https://www.inquirer.com/politics/nation/donald-trump-arch-proposal-blocked-20261204.html",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-038; documents the 3 December 2026 D.C. preliminary injunction, which follows the Virginia injunction logged at ACI-038-Y. Drafted from the Associated Press dispatch (Gary Fields) as published by The Philadelphia Inquirer (full text); reported speech throughout, no direct quotation. Primary record for later enrichment: the consolidated D.C./Virginia challenge and the veterans' suit in the U.S. District Court for the District of Columbia. Cross-ref ACI-038-Q/-T (earlier excavation litigation).",
+   "interested_parties": "Judge Tanya Chutkan; three military veterans and a retired architectural historian (plaintiffs); District of Columbia; Commonwealth of Virginia; National Park Service; Department of the Interior; Judge Leonie Brinkema (E.D. Va.)",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-007-F",
    "entry_id": "007-F",
    "seq": 466,
@@ -23915,6 +23952,41 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-477-A",
+   "entry_id": "477-A",
+   "seq": 772,
+   "title": "Art Basel Miami Beach: protesters target city's Israel investments and UBS sponsorship",
+   "artist": "N/A",
+   "institution": "Art Basel Miami Beach",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Protest held 5 December 2026",
+   "date_discovered": "2026-12-06",
+   "sort_date": "2026-12-05",
+   "description": "Dozens of artists and activists from South Florida groups gathered near the Miami Beach Convention Center on 5 December 2026, during Art Basel Miami Beach, in what Hyperallergic described as a fourth consecutive year of protest at the fair. According to the report, the demonstration was organized by Jewish Voice for Peace, Al-Awda South Florida, the South FL Coalition for Palestine, and Artists 4 Artists Miami, the collective behind the boycott pledge logged at ACI-477. Protesters called on the City of Miami Beach to end its investments in Israeli bonds and argued that Art Basel draws on public resources while local arts infrastructure suffers; they also pointed to the fair's lead sponsor, the Swiss bank UBS, which the report says holds shares in arms companies that supply weapons to Israel. The report describes demonstrators chanting outside Miami Beach City Hall, with armed police watching closely and some passers-by jeering.",
+   "outcome": "The protest proceeded, with no arrests reported; the report recorded no response from Art Basel. [FOLLOW-UP PENDING: any response from Art Basel, UBS, or the City of Miami Beach, and whether the boycott campaign gains further signatories.]",
+   "tags": [
+    "Boycott",
+    "Protest",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/art-basel-miami-beach-protesters-demand-end-to-citys-investment-in-israel/",
+   "additional_sources": [],
+   "themes": [
+    2,
+    10
+   ],
+   "notes": "Sub-entry of ACI-477 (Artists 4 Artists Miami Art Basel boycott pledge). Drafted from Hyperallergic (Francess Archer Dunbar, 5 December 2026; full text); reported speech throughout, no direct quotation. The action is the fourth consecutive year of Art Basel Miami Beach demonstrations over the city's Israeli-bond investments; this year's protest also focused on lead sponsor UBS. THIN single-outlet entry — enrich on the Friday US-local trawl with local Miami coverage (Miami Herald, WLRN).",
+   "interested_parties": "Jewish Voice for Peace; Al-Awda South Florida; South FL Coalition for Palestine; Artists 4 Artists Miami; UBS; City of Miami Beach; Art Basel Miami Beach",
+   "coverage_geography": "US",
    "follow_up_pending": true
   }
  ]
