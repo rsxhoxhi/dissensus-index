@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -6835,6 +6835,46 @@
    "interested_parties": "Claire Tabouret (commissioned artist); Atelier Simon Marq / Reims (glassmakers); Emmanuel Macron (champion of contemporary gesture); National Commission of Patrimony and Architecture / CNPA (overruled); Bernard Blistène (selection committee chair); Sites & Monuments / Julien Lacaze (lead preservation group, legal plaintiffs); SOS Paris (co-plaintiff); La Tribune de l'Art (petition organizer); 340,000+ petition signatories; Paris Administrative Court; Ministry of Culture",
    "coverage_geography": "France, UK, US, global heritage press",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-110-B",
+   "entry_id": "110-B",
+   "seq": 772,
+   "title": "Notre-Dame: Macron inaugurates Claire Tabouret's six contemporary windows over heritage objections",
+   "artist": "Claire Tabouret / Atelier Simon-Marq (Reims)",
+   "institution": "Notre-Dame Cathedral, Paris, France",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Inauguration 7 December 2026 (Euro Weekly News; Le Monde)",
+   "date_discovered": "2026-12-07",
+   "sort_date": "2026-12-07",
+   "description": "On 7 December 2026, President Emmanuel Macron inaugurated six contemporary stained-glass windows by the French artist Claire Tabouret at Notre-Dame Cathedral, completing the commission at the centre of ACI-110. According to Euro Weekly News, the windows depict Pentecost — the descent of the Holy Spirit on the apostles — and were produced by the Simon-Marq stained-glass workshop in Reims. They replace 19th-century windows designed during Eugène Viollet-le-Duc's restoration, which had survived the April 2019 fire. Macron had backed the project in 2023 at the request of the Paris archbishop, Laurent Ulrich, who sought a contemporary artistic addition to the cathedral. Heritage campaigners continued to object that elements which survived the fire should have remained in their original setting; a petition against the project had gathered roughly 385,000 signatures. The removed windows are being restored rather than destroyed and are to go on public display — four at the Château de Pierrefonds and two at the Cité de l'Architecture et du Patrimoine in Paris. Euro Weekly News reported the new commission cost about €4m, with the wider project estimated at nearly €7m. Le Monde characterised the windows as sought by the Church but criticised by defenders of heritage.",
+   "outcome": "The windows were installed and unveiled on 7 December 2026, the end-of-2026 installation anticipated at ACI-110/ACI-110-A. Earlier heritage challenges (ACI-110) did not prevent completion, and opponents' objections continued at the inauguration. The original Viollet-le-Duc windows are to be conserved and displayed at the Château de Pierrefonds and the Cité de l'Architecture et du Patrimoine.",
+   "tags": [
+    "Historic preservation",
+    "Design controversy",
+    "Conservation",
+    "Political interference"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "International",
+   "outlets": [
+    "Euro Weekly News",
+    "Le Monde"
+   ],
+   "source": "https://euroweeklynews.com/2026/12/03/why-notre-dames-new-windows-are-dividing-opinion-in-france/",
+   "additional_sources": [
+    "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html"
+   ],
+   "themes": [
+    5,
+    1,
+    9
+   ],
+   "notes": "Sub-entry of ACI-110 (Notre-Dame stained-glass windows). Development: the contested Tabouret / Atelier Simon-Marq windows were inaugurated by Macron on 7 December 2026, the end-of-2026 installation anticipated at the parent. Resolves the installation-timeline follow-up — editor: clear the [FOLLOW-UP PENDING] installation flag on ACI-110 (and on ACI-110-A, which sits in an unmerged daily-scan branch) at merge; the parent's substantive litigation follow-up (the Paris Administrative Court of Appeal ruling on the project's legality) stays open and is tracked there. Drafted from Euro Weekly News (full text); Le Monde corroboration is headline/metadata only (direct French-language fetch blocked this run). Reported speech only; no verbatim quotes retrieved. Theme inheritance from parent [5,1,9].",
+   "interested_parties": "Emmanuel Macron; Claire Tabouret; Atelier Simon-Marq (Reims); Archbishop Laurent Ulrich (Paris); heritage campaigners and petition signatories (~385,000); Château de Pierrefonds; Cité de l'Architecture et du Patrimoine",
+   "coverage_geography": "France, Europe, international",
+   "follow_up_pending": false
   },
   {
    "id": "ACI-109",
@@ -16387,6 +16427,42 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-005-BS",
+   "entry_id": "005-BS",
+   "seq": 773,
+   "title": "Kennedy Center: Trump posts new renovation renderings as 2026 Honors are held offsite amid turmoil",
+   "artist": "N/A (institutional, multiple artists)",
+   "institution": "John F. Kennedy Center for the Performing Arts, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Renderings posted 6 December 2026; 2026 Honors held 7 December 2026 (The New York Times)",
+   "date_discovered": "2026-12-07",
+   "sort_date": "2026-12-07",
+   "description": "On 6 December 2026, President Trump — who installed himself as the Kennedy Center's chairman after overhauling its board in 2025 — posted new renderings of a transformed Kennedy Center exterior to his Truth Social account, according to The New York Times, the latest in a series of design previews tied to the roughly two-year, about $200m renovation that a federal judge cleared to proceed on 4 December 2026 (ACI-005-BR). The following day, 7 December 2026, the annual Kennedy Center Honors — renamed under Trump's chairmanship — were held away from the closed complex, at Capital One Arena; the Times tied the move to the institutional turmoil surrounding the Center under its new leadership. The relocation follows the court-approved closure of the building for renovation.",
+   "outcome": "The 2026 Honors proceeded offsite on 7 December 2026 while the Center is closed for renovation, and the president continued to publicise renovation designs. Part of the continuing restructuring of the Kennedy Center under his chairmanship (ACI-005). [FOLLOW-UP PENDING: the course, cost and schedule of the 2026–2028 renovation and any further programming or legal disputes.]",
+   "tags": [
+    "Institutional crisis",
+    "Political interference"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "The New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html",
+   "additional_sources": [
+    "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html"
+   ],
+   "themes": [
+    2,
+    4
+   ],
+   "notes": "Sub-entry of ACI-005 (Kennedy Center). Development follows ACI-005-BR (the 4 December 2026 ruling allowing the two-year closure). Metadata-grade thin entry: drawn from New York Times headlines/abstracts via the NYT API (full body paywalled this run), so reported speech only and no verbatim quotes. FOR REVIEW: borderline between routine event coverage and a tracked development — flagged for editorial judgement on whether to keep as its own sub-entry or fold into ACI-005-BR. Both the offsite 2026 Honors and the renovation renderings stem from the contested takeover/renovation thread. Theme inheritance from parent [2,4].",
+   "interested_parties": "President Donald Trump (self-appointed chairman); Kennedy Center board; Kennedy Center Honors",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-046-I",
    "entry_id": "046-I",
    "seq": 464,
@@ -23916,6 +23992,39 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-509",
+   "entry_id": "509",
+   "seq": 771,
+   "title": "Saxony-Anhalt returns Nazi-looted Seidi Cave prehistoric finds to Greece",
+   "artist": "N/A (Palaeolithic archaeological material)",
+   "institution": "State Museum for Prehistory, Halle (Saxony-Anhalt); Greek Ministry of Culture",
+   "country": "Germany / Greece",
+   "governance_type": "Democracy",
+   "date_controversy": "Handover at the Greek embassy in Berlin, 4 December 2026 (The Art Newspaper)",
+   "date_discovered": "2026-12-07",
+   "sort_date": "2026-12-04",
+   "description": "The German state of Saxony-Anhalt returned 29 boxes of prehistoric finds to Greece at a handover held at the Greek embassy in Berlin on 4 December 2026, according to The Art Newspaper. The material — more than 8,000 stones and stone tools, together with bones and pottery fragments — comes from the Seidi Cave near Aliartos in Boeotia, a site that sheltered people roughly 42,000 to 24,000 years ago during the last ice age. The finds had been held by the State Museum for Prehistory in Halle and were long believed lost until a collections inventory located them. They were excavated in 1941, immediately after the German invasion of Greece, by the archaeologist Rudolf Stampfuss, who worked for the Einsatzstab Reichsleiter Rosenberg, the Nazi agency that looted cultural property in occupied territories. Saxony-Anhalt's education and culture minister, Jan Riedel, said the objects stem from a context of injustice caused by the war and framed the return as a reason to review the state's own holdings. Greece's culture minister, Lina Mendoni, called the return an extremely important moment for Greek cultural heritage and said the finds could clarify early human presence in Greece during the Paleolithic. The Art Newspaper noted a 2014 precedent, when the Pfahlbaumuseum in Unteruhldingen, Baden-Württemberg, returned more than 10,000 objects looted from Thessaly during the war.",
+   "outcome": "The finds were formally handed to Greek representatives in Berlin on 4 December 2026; Greek authorities said the material will aid the study of Palaeolithic habitation in Greece. A voluntary state-to-state restitution of Nazi-era looted archaeological material, surfaced through an internal collections review rather than prompted by a claim.",
+   "tags": [
+    "Repatriation",
+    "Archaeological site"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/07/german-state-returns-prehistoric-cave-artefacts-looted-from-greece-during-second-world-war",
+   "additional_sources": [],
+   "themes": [
+    12
+   ],
+   "notes": "New parent. Nazi-era restitution (theme 12): a voluntary state-level return of Palaeolithic archaeological material looted in 1941 under the Einsatzstab Reichsleiter Rosenberg, identified by an internal inventory rather than a restitution claim. Logged as an analytically relevant non-controversy / repatriation-resolution cluster anchor (CLAUDE.md §7). Part of the Nazi-loot restitution strand (compare ACI-080, Modigliani 'Seated Man with a Cane'). The 2014 Pfahlbaumuseum return of Thessaly finds is cited by the source as precedent. Drafted narrowly from The Art Newspaper (full text).",
+   "interested_parties": "Jan Riedel (Saxony-Anhalt education and culture minister); Lina Mendoni (Greek culture minister); State Museum for Prehistory, Halle; Rudolf Stampfuss (1941 excavator); Einsatzstab Reichsleiter Rosenberg (historical looting agency)",
+   "coverage_geography": "Germany, Greece, international art press",
+   "follow_up_pending": false
   }
  ]
 }

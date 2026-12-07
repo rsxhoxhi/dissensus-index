@@ -1,14 +1,11 @@
 {
-  "generated_at": "2026-10-01T11:16:39.062604+00:00",
+  "generated_at": "2026-12-07T11:05:50.468693+00:00",
   "window_hours": 96,
   "feed_summary": [
     {
       "feed": "Hyperallergic",
-      "status": "ok",
-      "total_in_feed": 15,
-      "in_window": 15,
-      "new_candidates": 15,
-      "already_logged": 0
+      "status": "unreachable",
+      "error": "HTTP 404"
     },
     {
       "feed": "ARTnews",
@@ -22,32 +19,32 @@
       "feed": "The Art Newspaper",
       "status": "ok",
       "total_in_feed": 61,
-      "in_window": 34,
-      "new_candidates": 31,
-      "already_logged": 3
+      "in_window": 37,
+      "new_candidates": 36,
+      "already_logged": 1
     },
     {
       "feed": "Artforum",
       "status": "ok",
       "total_in_feed": 12,
-      "in_window": 12,
-      "new_candidates": 12,
+      "in_window": 10,
+      "new_candidates": 10,
       "already_logged": 0
     },
     {
       "feed": "The Guardian (art)",
       "status": "ok",
       "total_in_feed": 23,
-      "in_window": 16,
-      "new_candidates": 16,
+      "in_window": 13,
+      "new_candidates": 13,
       "already_logged": 0
     },
     {
       "feed": "NYT Arts",
       "status": "ok",
-      "total_in_feed": 61,
-      "in_window": 61,
-      "new_candidates": 60,
+      "total_in_feed": 63,
+      "in_window": 54,
+      "new_candidates": 53,
       "already_logged": 1
     },
     {
@@ -61,1152 +58,998 @@
   ],
   "candidates": [
     {
-      "source_feed": "Hyperallergic",
-      "title": "The Art Tarot Predicts a Fateful Fall",
-      "link": "https://hyperallergic.com/the-art-tarot-predicts-a-fateful-fall/",
-      "published": "2026-10-01T10:00:23+00:00",
-      "summary": "An eventful season in the art world, Johanna Hedva surrenders to the cosmos, Derriann Pharr’s cycles of history, and other stories."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Milwaukee Art Museum Returns Two Jars to David Drake’s Descendants",
-      "link": "https://hyperallergic.com/milwaukee-art-museum-returns-two-jars-to-david-drakes-descendants/",
-      "published": "2026-09-30T20:27:28+00:00",
-      "summary": "The Wisconsin museum’s ownership transfer was followed up by a Virginia museum’s announcement of the return of another “Dave the Potter” vessel this week."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "A Vision of Rebirth, Raw and Sumptuous",
-      "link": "https://hyperallergic.com/a-vision-of-rebirth-raw-and-sumptuous/",
-      "published": "2026-09-30T20:04:57+00:00",
-      "summary": "Derriann Pharr, an artist-in-residence at the Studio Museum, draws from girlhood and womanhood in works that metamorphose before our eyes."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Paint Isn’t Just Paint at the New York Studio School",
-      "link": "https://hyperallergic.com/paint-isnt-just-paint-at-the-new-york-studio-school/",
-      "published": "2026-09-30T19:00:37+00:00",
-      "summary": "This exhibition of painters Brenda Goodman, Steve DiBenedetto, and Bendix Harms pushed me out of my comfort zone."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "A New Exhibition Explores Edmonia Lewis’s Montana Connection",
-      "link": "https://hyperallergic.com/a-new-exhibition-explores-edmonia-lewiss-montana-connection/",
-      "published": "2026-09-30T18:57:42+00:00",
-      "summary": "The two-part show at Bozeman’s Tinworks Art is part of a citywide homage to the late Black and Indigenous sculptor and her ties to the area."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Remembering Rafael Ferrer, Aracy Amaral, and Liang Shaoji",
-      "link": "https://hyperallergic.com/obits-2/",
-      "published": "2026-09-30T18:51:50+00:00",
-      "summary": "This week, we honor an arist and musician, one of Brazil’s first women museum directors, and a Chinese conceptualist."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Manuel Álvarez Bravo's Solitary Gaze",
-      "link": "https://hyperallergic.com/manuel-alvarez-bravo-2/",
-      "published": "2026-09-30T17:53:12+00:00",
-      "summary": "The Mexican photographer's most recognizable work echoes a dreamy vision of solitude."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "The Agony and Ecstasy of Johanna Hedva",
-      "link": "https://hyperallergic.com/the-agony-and-ecstasy-of-johanna-hedva/",
-      "published": "2026-09-30T16:09:21+00:00",
-      "summary": "The artist’s first institutional solo in New York grapples with the idea of surrendering to the cosmos, but isn’t always convincing."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "How to Write About an Indian Artist for Western Readers",
-      "link": "https://hyperallergic.com/how-to-write-about-an-indian-artist-for-western-readers/",
-      "published": "2026-09-30T15:32:18+00:00",
-      "summary": "Pick a dead woman artist, find an old photo of her looking wise and non-threatening, and don’t forget to quote the European man who discovered her."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Hyperallergic's Art Tarotscope for the Fall Equinox",
-      "link": "https://hyperallergic.com/hyperallergics-art-tarotscope-for-the-fall-equinox/",
-      "published": "2026-09-30T15:10:00+00:00",
-      "summary": "What must we embrace as the autumn leaves change color and the nights get a little crisper, a little darker?"
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Aicon Art Becomes AINA Gallery: A New Chapter in Chelsea Begins October 1",
-      "link": "https://hyperallergic.com/aicon-art-becomes-aina-gallery-a-new-chapter-in-chelsea-begins-october-1/",
-      "published": "2026-09-30T15:00:09+00:00",
-      "summary": "AINA Gallery’s inaugural exhibition, \"Other Stories — A Genealogy for the Present,\" celebrates modern and contemporary non-Western art."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Artists Deserve to Afford Pets",
-      "link": "https://hyperallergic.com/artists-deserve-to-afford-pets/",
-      "published": "2026-09-30T10:00:28+00:00",
-      "summary": "Cultural workers on the cost of caring for their furry friends, Jean Shin takes on the Brooklyn Army Terminal, biodegradable art materials, and more."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "A Stormy Week of Art in NYC",
-      "link": "https://hyperallergic.com/a-stormy-week-of-art-in-nyc/",
-      "published": "2026-09-29T22:45:02+00:00",
-      "summary": "Reviews on major exhibitions at the New Museum, Guggenheim, and MoMA PS1, what it takes to get a fair union contract, and finding joy in the history of concrete."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "Four Artists Win MacArthur “Genius” Grants",
-      "link": "https://hyperallergic.com/four-artists-win-macarthur-genius-grants/",
-      "published": "2026-09-29T19:50:51+00:00",
-      "summary": "Christine Sun Kim, Rodney McMillian, Vincent Valdez, and Chip Thomas are among the 20 recipients of the $800,000 prize."
-    },
-    {
-      "source_feed": "Hyperallergic",
-      "title": "The Breathtaking Sight of Ancient Rome's Largest Surviving Wall Mosaic",
-      "link": "https://hyperallergic.com/the-breathtaking-sight-of-ancient-romes-largest-surviving-wall-mosaic/",
-      "published": "2026-09-29T19:23:49+00:00",
-      "summary": "Beneath the ruins of the Baths of Trajan, a giant mosaic and unusual fresco remind us of the continual discovery of the wondrous: Rome’s ongoing lesson."
+      "source_feed": "ARTnews",
+      "title": "Is the Left Finally Funny?",
+      "link": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
+      "published": "2026-12-06T10:00:00+00:00",
+      "summary": "Guerilla gold statues are the Left's new aesthetic."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Lisson Gallery and Gomide & Co. Now Represent Mira Schendel Estate, DMA Board Elects New Chair, and More: Industry Moves for October 1, 2026.",
-      "link": "https://www.artnews.com/art-news/market/mira-schendel-lisson-gomide-industry-moves-october-1-2026-1234800193/",
-      "published": "2026-10-01T07:00:00+00:00",
-      "summary": "Plus, the Philadelphia Museum of Art has gifted a collection of Carl Van Vechten photographs to Chrysler Museum of Art in Virginia."
+      "title": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
+      "link": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
+      "published": "2026-12-05T21:12:57+00:00",
+      "summary": "The fair was scheduled for next weekend, December 12–13."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Strong Hong Kong Evening Sales, Totaling a Combined $184.6 M., Mask Key Hurdles in Asia’s Art Market",
-      "link": "https://www.artnews.com/art-news/market/hong-kong-september-2026-acutions-sothebys-christies-phillips-1234800173/",
-      "published": "2026-09-30T21:30:00+00:00",
-      "summary": "The Hong Kong art market’s recovery remains uneven, with a mixed macroeconomic backdrop in Asia."
+      "title": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
+      "link": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
+      "published": "2026-12-05T14:12:09+00:00",
+      "summary": "From champagne receptions and exclusive dinners to stand-up comedy and a humiliating chess defeat, three nights on the art world's most exhausting social circuit."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Brazil’s Inhotim Marks 20 Years and Looks to a Future Beyond Its Founder",
-      "link": "https://www.artnews.com/art-news/news/inhotim-brazil-20th-anniversary-exhibitions-1234800127/",
-      "published": "2026-09-30T21:00:00+00:00",
-      "summary": "After stepping down at Inhotim's board chair in 2017, Bernardo Paz recently announced he would build a new museum next door."
+      "title": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
+      "link": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
+      "published": "2026-12-05T10:00:00+00:00",
+      "summary": "Books formed one of the foremost vehicles of Surrealist collaboration."
     },
     {
       "source_feed": "ARTnews",
-      "title": "UK’s Ashmolean Museum Joins Forces with Samdani Art Foundation to Build Bangladeshi Art Collection",
-      "link": "https://www.artnews.com/art-news/news/ashmolean-museum-oxford-samdani-art-foundation-partnership-bangladeshi-art-1234800178/",
-      "published": "2026-09-30T20:22:12+00:00",
-      "summary": "The first artist selected for the program is Munem Wasif, a Dhaka-based artist and curator."
+      "title": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
+      "link": "https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225/",
+      "published": "2026-12-04T19:44:34+00:00",
+      "summary": "A part-time worker has reportedly resigned in protest, and some writers and high-profile cultural workers are criticizing the rental."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Art Collector Ken Griffin Gives $3 B., the Largest Donation in the History of Higher Education, to Carnegie Mellon For a Miami Campus",
-      "link": "https://www.artnews.com/art-news/news/art-collector-ken-griffin-3-billion-carnegie-mellon-miami-1234800145/",
-      "published": "2026-09-30T18:07:02+00:00",
-      "summary": "The school promises that humanities, arts, and design will play an “essential role.”"
+      "title": "Frédéric Rouzaud of Champagne House Maison Louis Roederer on Helping Emerging Artists Find Lasting Audiences",
+      "link": "https://www.artnews.com/art-news/news/art-week-nyc-maison-louis-roederer-champagne-frederic-rouzaud-patronage-1234809069/",
+      "published": "2026-12-04T19:43:01+00:00",
+      "summary": "Rouzard, the seventh generation of his family to lead the Roederer Champagne house, started the foundation in 2011."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Louis Vuitton Collaborates with Keith Haring Foundation for its Latest Artycapucines Handbag Collection",
-      "link": "https://www.artnews.com/art-news/news/louis-vuitton-keith-haring-artycapucines-handbag-collaboration-1234800096/",
-      "published": "2026-09-30T17:47:34+00:00",
-      "summary": "The 13 designs will debut at Louis Vuitton's Art Basel Paris booth, with a Haring-inspired collection of ready-to-wear, leather goods, and accessories to be unveiled later this year."
+      "title": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
+      "link": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
+      "published": "2026-12-04T19:41:55+00:00",
+      "summary": "Rally, one of the first fractional investing platforms, had planned to convert to a publicly traded fund."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Artists Rights Society Launches Partnership with Samsung to License Artworks on Digital Displays",
-      "link": "https://www.artnews.com/art-news/news/artists-rights-society-samsung-partnership-1234800137/",
-      "published": "2026-09-30T17:37:53+00:00",
-      "summary": "The first artist to be featured is LeRoy Neiman, with subscribers having access to 33 of his works."
+      "title": "Judge Rules That Kennedy Center Can Close for Two Years for Renovations, a ‘Win’ for Trump",
+      "link": "https://www.artnews.com/art-news/news/kennedy-center-judge-rules-closure-two-years-trump-1234809229/",
+      "published": "2026-12-04T19:40:07+00:00",
+      "summary": "Donald Trump treated the closure as a \"BIG WIN.\""
     },
     {
       "source_feed": "ARTnews",
-      "title": "Arthur Jafa’s Vital New Museum Survey Is a Horror Show for the Ages",
-      "link": "https://www.artnews.com/art-news/reviews/arthur-jafa-new-museum-review-1234799785/",
-      "published": "2026-09-30T17:30:00+00:00",
-      "summary": "The exhibition brings forth all the monsters typically hidden away in the influential artist’s work."
+      "title": "Art Scammer Turned FBI Informant Tried—Unsuccessfully—to Avoid His Own Sentencing Hearing",
+      "link": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
+      "published": "2026-12-04T18:52:52+00:00",
+      "summary": "Leslie Roberts was sentenced to nearly four years in prison for selling more than $6 million in fake Warhols from his Miami gallery."
     },
     {
       "source_feed": "ARTnews",
-      "title": "Blind Man Sues the British Museum Over Lack of Bayeux Tapestry Audio Tours",
-      "link": "https://www.artnews.com/art-news/news/british-museum-sued-audio-tours-bayeux-tapestry-1234800133/",
-      "published": "2026-09-30T17:12:53+00:00",
-      "summary": "A letter was sent to the museum by the law firm Leigh Day outlining that the British Museum failed to comply with the Equality Act."
-    },
-    {
-      "source_feed": "ARTnews",
-      "title": "Bon Iver to Release 10th-Anniversary Edition of Album with Elaborate Artwork Elucidated",
-      "link": "https://www.artnews.com/art-news/news/bon-iver-22-million-10th-anniversary-edition-1234800129/",
-      "published": "2026-09-30T17:07:26+00:00",
-      "summary": "The 2016 album '22, A Million' features artwork by Eric Timothy Carlson made in close collaboration with the band."
+      "title": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
+      "link": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
+      "published": "2026-12-04T17:41:50+00:00",
+      "summary": "Whether these presentation will continue the 2026 edition’s controversies remains an open question."
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "New York's Split Level art fair returns to Madison Avenue design showroom for second edition",
-      "link": "https://www.theartnewspaper.com/2026/09/30/new-york-split-level-art-fair-second-edition-madison-avenue",
-      "published": "2026-09-30T22:08:13+00:00",
-      "summary": "The fair is once again taking over Rimadesio’s design showroom, giving pride of place to young galleries with a focus on experimentation and affordability"
+      "title": "After 20 years in the making, Guggenheim Abu Dhabi aims to change art history’s canon",
+      "link": "https://www.theartnewspaper.com/2026/12/07/after-20-years-in-the-making-guggenheim-abu-dhabi-aims-to-change-art-historys-canon",
+      "published": "2026-12-07T11:00:00+00:00",
+      "summary": "Since its inception, the museum’s cultural context has shifted amid growing population and tourism"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Fifth edition of Mexico's Guadalajara Art Week reaffirms city’s status as a cultural destination",
-      "link": "https://www.theartnewspaper.com/2026/09/30/guadalajara-art-week-estacion-material-exhibitions-fairs-open-studios",
-      "published": "2026-09-30T21:15:28+00:00",
-      "summary": "The annual event’s expanding programme signals growth while retaining an intimate atmosphere"
+      "title": "Germany returns prehistoric cave artefacts looted from Greece during Second World War",
+      "link": "https://www.theartnewspaper.com/2026/12/07/german-state-returns-prehistoric-cave-artefacts-looted-from-greece-during-second-world-war",
+      "published": "2026-12-07T10:55:22+00:00",
+      "summary": "The finds, discovered during an inventory of the collections of the State Museum of Prehistory in Halle, shed light on human life in Greece during the Paleolithic era"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Inadequate public funding may be the biggest threat facing world heritage, study finds",
-      "link": "https://www.theartnewspaper.com/2026/09/30/world-monuments-fund-public-funding-crisis-heritage-conservation",
-      "published": "2026-09-30T18:58:22+00:00",
-      "summary": "According to a new study by World Monuments Fund, a lack of government resources continues to be seen as more damaging to cultural sites than climate change"
+      "title": "Photography pulls focus at Art Basel Miami Beach",
+      "link": "https://www.theartnewspaper.com/2026/12/04/photography-pulls-focus-at-art-basel-miami-beach",
+      "published": "2026-12-04T23:25:40+00:00",
+      "summary": "Presentations by galleries include works by Man Ray, Laurie Simmons and Peter Berlin"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "São Paulo’s Museu de Arte Moderna reopens after two-year renovation",
-      "link": "https://www.theartnewspaper.com/2026/09/30/museu-arte-moderna-sao-paulo-reopens-panorama-brazilian-art",
-      "published": "2026-09-30T18:19:12+00:00",
-      "summary": "Two years after shutting its doors, MAM São Paulo returns to the same pavilion with an exhibition built to push Brazilian art past representation"
+      "title": "Art Basel Miami Beach caps a year of recovery for the art market",
+      "link": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market",
+      "published": "2026-12-04T23:24:29+00:00",
+      "summary": "Dealers report renewed enthusiasm among collectors following the US midterm elections, even as rising costs and more considered buying habits continue to shape business"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "‘He said the secret to a happy life is attention to the details’: William Morris Gallery reopens after major rehang and restoration",
-      "link": "https://www.theartnewspaper.com/2026/09/30/william-morris-gallery-reopens-after-major-rehang-restoration",
-      "published": "2026-09-30T16:46:30+00:00",
-      "summary": "The London institution has rearranged its permanent collection to look more closely at the nuances of Morris’s life and politics, while galleries have been transformed"
+      "title": "Miami-area arts non-profits prepare for funding difficulties after passage of Amendment 3",
+      "link": "https://www.theartnewspaper.com/2026/12/04/miami-arts-non-profits-funding-challenges-amendment-3",
+      "published": "2026-12-04T23:19:32+00:00",
+      "summary": "The homestead exemption on property taxes, which will create a public income shortfall of nearly $700m by 2028, will force organisations to cut back on vital services"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "‘Humour makes us Cree, makes us human’: Kent Monkman’s first public sculpture is a condominium for beavers on Toronto’s waterfront",
-      "link": "https://www.theartnewspaper.com/2026/09/30/kent-monkman-lassonde-art-trail-beaver-condominium-toronto-public-art",
-      "published": "2026-09-30T15:01:10+00:00",
-      "summary": "The permanent commission for the new Lassonde Art Trail reflects on the past, present and future of North America with Monkman’s characteristic quirky twists"
+      "title": "At the second Art Basel Awards ceremony, everyone's a winner",
+      "link": "https://www.theartnewspaper.com/2026/12/04/art-basel-awards-ceremony-miami-winners-howardena-pindell",
+      "published": "2026-12-04T23:07:16+00:00",
+      "summary": "A jury of 33 artists and cultural leaders selected 11 winners of this year's Art Basel Awards"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "For two artists in Iran, collecting and archiving are forms of resistance",
-      "link": "https://www.theartnewspaper.com/2026/09/30/new-york-film-festival-i-deserve-a-lover-whose-every-rise-sets-fiery-dooms-raging-across-the-skies-review",
-      "published": "2026-09-30T14:00:00+00:00",
-      "summary": "The documentary “I Deserve a Lover Whose Every Rise Sets Fiery Dooms Raging Across the Skies”, premiering at the New York Film Festival, follows the activities of the Tabriz-based artists Nasser Bakshi and Roghayeh Najdi"
+      "title": "Miami’s Reefline project unveils its second underwater work",
+      "link": "https://www.theartnewspaper.com/2026/12/04/miamis-reefline-project-unveils-second-underwater-work",
+      "published": "2026-12-04T23:02:58+00:00",
+      "summary": "Petroc Sesti's 26-tonne whale heart sculpture will become a shelter for fish"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Toledo Museum of Art acquires landmark 19th-century photographic series",
-      "link": "https://www.theartnewspaper.com/2026/09/30/toledo-museum-art-acquires-f-holland-day-the-seven-words",
-      "published": "2026-09-30T14:00:00+00:00",
-      "summary": "The museum’s director says F. Holland Day's \"The Seven Words\" (1898), depicting the artist as Jesus on the cross, is “the most important photograph that people don’t know about”"
+      "title": "Art Basel Miami Beach Diary: more celeb sightings, an artist allergic to his preferred medium and a talking squirrel",
+      "link": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-diary-more-celeb-sightings",
+      "published": "2026-12-04T22:59:42+00:00",
+      "summary": "Plus: a papier mâché family and a comedian breaks the art world ice"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "$450m Impressionist collection—including a potentially record-breaking Van Gogh painting—to be sold at Sotheby's New York",
-      "link": "https://www.theartnewspaper.com/2026/09/30/450m-impressionist-collectionincluding-a-potentially-record-breaking-van-gogh-paintingto-be-sold-at-sothebys-new-york",
-      "published": "2026-09-30T11:08:51+00:00",
-      "summary": "Five of the works from the Blaquier-Arrieta collection go on show in London today as part of an international tour ahead of the sale in November"
+      "title": "In pictures: Miami curator Jill Deupi picks her favourite works from Art Basel in Miami Beach",
+      "link": "https://www.theartnewspaper.com/2026/12/04/expert-eye-between-figuration-and-abstraction",
+      "published": "2026-12-04T20:27:50+00:00",
+      "summary": "The director of the University of Miami's Lowe Museum discusses the prevailing trends and stand highlights at this year’s fair"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Meet Alan Dunn, the New Yorker cartoonist who put Modernism in its place",
-      "link": "https://www.theartnewspaper.com/2026/09/30/alan-dunn-new-yorker-cartoonist-book-review",
-      "published": "2026-09-30T10:43:08+00:00",
-      "summary": "A new book explores how Alan Dunn poked fun at 20th-century American architecture over this five-decade cartooning career"
+      "title": "Lorie Mertes of Locust Projects tells us about Miami's art-filled botanical oasis",
+      "link": "https://www.theartnewspaper.com/2026/12/04/lorie-mertes-of-locust-projects-tells-us-about-miamis-art-filled-botanical-oasis",
+      "published": "2026-12-04T16:57:55+00:00",
+      "summary": "Once the home of the legendary horticulturist David Fairchild, the Kampong has been an underseen gem"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Staten Island's historic Britton Cottage gets $2.1m transformation",
-      "link": "https://www.theartnewspaper.com/2026/09/30/staten-islands-historic-britton-cottage-transformation",
-      "published": "2026-09-30T10:26:55+00:00",
-      "summary": "Over 350 years old, the property once belonged to the founders of the New York Botanical Garden"
+      "title": "Royal Collection sculpture catalogue wins prestigious art history book prize",
+      "link": "https://www.theartnewspaper.com/2026/12/04/royal-collection-sculpture-catalogue-wins-prestigious-art-history-book-prize",
+      "published": "2026-12-04T16:45:00+00:00",
+      "summary": "The 2026 Berger Prize goes to Jonathan Marsden’s four-volume work, which surveys around 1,800 objects"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Ukrainian Museum in New York marks 50th anniversary by showing collection to its neighbours",
-      "link": "https://www.theartnewspaper.com/2026/09/29/ukrainian-museum-new-york-50th-anniversary-molly-gochman-lobby-installation",
-      "published": "2026-09-29T19:55:46+00:00",
-      "summary": "A new project by the artist Molly Gochman features large-scale reproductions of artefacts from the museum’s collection on its glass façade"
+      "title": "Contemporary art flies into Miami from the Amazon",
+      "link": "https://www.theartnewspaper.com/2026/12/04/contemporary-art-flies-into-miami-from-the-amazon",
+      "published": "2026-12-04T16:27:06+00:00",
+      "summary": "Sheroanawe Hakihiiwe’s first US solo museum show features more than 100 works, including enormous new diptychs"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Two Nazi loot claims may test California statute intended to remove roadblocks to restitution",
-      "link": "https://www.theartnewspaper.com/2026/09/29/nazi-loot-lawsuits-test-california-statute-restitution-norton-simon-museum-auschwitz-birkenau-state-museum",
-      "published": "2026-09-29T17:03:01+00:00",
-      "summary": "Lawsuits related to a Cranach diptych at the Norton Simon Museum of Art and a group of watercolours at the Auschwitz-Birkenau State Museum were filed two days before a 2024 California statute expired"
+      "title": "Chinese-American artist Hung Liu’s secret paintings of her homeland to be exhibited for first time",
+      "link": "https://www.theartnewspaper.com/2026/12/04/chinese-american-artist-hung-lius-secret-paintings-of-her-homeland-to-be-exhibited-for-first-time",
+      "published": "2026-12-04T16:26:25+00:00",
+      "summary": "Intimate, touching scenes of everyday life are among the works the artist created clandestinely in Mao-era China"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Workers at the Whitney Museum vote to strike",
-      "link": "https://www.theartnewspaper.com/2026/09/29/whitney-museum-american-art-workers-vote-strike-5-october-contract-negotiations",
-      "published": "2026-09-29T16:41:32+00:00",
-      "summary": "Unionised staff at the New York City museum have voted to go on strike on 5 October if there is no progress in contract negotiations with museum leadership"
+      "title": "Vancouver exhibition explores how Iran’s artists created their own take on Modernism",
+      "link": "https://www.theartnewspaper.com/2026/12/04/vancouver-exhibition-explores-how-irans-artists-created-their-own-take-on-modernism",
+      "published": "2026-12-04T16:25:46+00:00",
+      "summary": "Far from merely copying Western artists of the time, Iranian artists, responding to censorship and political turmoil, provided new perspectives on the movement"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Pola Museum reveals new direction—but stays true to its large trove of Monets",
-      "link": "https://www.theartnewspaper.com/2026/09/29/japans-pola-museum-highlights-breadth-of-its-monet-collection-with-new-exhibition",
-      "published": "2026-09-29T16:07:29+00:00",
-      "summary": "A new show at the Japanese institution pairs its extensive collection by the Impressionist with recent Modern and contemporary acquisitions"
+      "title": "Anina Major's ceramic sculptures transform inherited knowledge into an environment of cultural endurance",
+      "link": "https://www.theartnewspaper.com/2026/12/04/anina-majors-ceramic-sculptures-transform-inherited-knowledge-into-an-environment-of-cultural-endurance",
+      "published": "2026-12-04T16:11:31+00:00",
+      "summary": "At the Pérez Art Museum Miami and Art Basel Miami Beach, the Bahamian artist transforms traditional palm-leaf plaiting through clay"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Copenhagen's Glyptotek is thinking about the Roman Empire with new ancient fashion exhibition",
-      "link": "https://www.theartnewspaper.com/2026/09/29/fashion-glyptoteks-roman-empire-copenhagen-exhibition",
-      "published": "2026-09-29T16:04:37+00:00",
-      "summary": "Exhibition at the Ny Carlsberg Glyptotek includes sensational loans—and some added colour"
+      "title": "Miami artists find refuge in Little Havana",
+      "link": "https://www.theartnewspaper.com/2026/12/04/miami-artists-find-refuge-in-little-havana",
+      "published": "2026-12-04T15:50:28+00:00",
+      "summary": "Drawn by the cheaper rent, alternative and avant garde artists have taken over a strip mall in the Cuban-diaspora enclave"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Historic Chilean church to be restored after arson attacks",
-      "link": "https://www.theartnewspaper.com/2026/09/29/historic-chilean-church-to-be-restored-after-arson-attacks",
-      "published": "2026-09-29T15:55:11+00:00",
-      "summary": "Santiago’s 19th-century Church of San Francisco de Borja, known for its stained-glass windows, will resume its community role as a national shrine to Our Lady of Fátima after it was set aflame during nationwide protests in 2020"
+      "title": "The Big Review: British Art Show 10, A Chorus of Strangers ★★★★",
+      "link": "https://www.theartnewspaper.com/2026/12/04/the-big-review-british-art-show-10-a-chorus-of-strangers",
+      "published": "2026-12-04T13:29:33+00:00",
+      "summary": "The curator has corralled a group of artists together who provide intelligent reflections on connection, community and belonging"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Turner painting estimated to make £50m auction record goes on view in Rome",
-      "link": "https://www.theartnewspaper.com/2026/09/29/turner-painting-valued-at-£50m-goes-on-view-in-rome",
-      "published": "2026-09-29T15:38:25+00:00",
-      "summary": "The 19th century work ‘Rome, from Mount Aventine’, which holds the British painter's auction record from 2014, is on display at the Palazzo Rondinini before going under the hammer at Sotheby's London in December"
+      "title": "Arts education leaders welcome overhaul of England’s school curriculum",
+      "link": "https://www.theartnewspaper.com/2026/12/04/arts-education-leaders-welcome-overhaul-of-englands-school-curriculum",
+      "published": "2026-12-04T12:51:50+00:00",
+      "summary": "Proposed reforms follow years of campaigning to reverse the marginalisation of creative subjects in state schools"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Art and copyright: How I learned to stop worrying and tolerate AI",
-      "link": "https://www.theartnewspaper.com/2026/09/29/art-and-copyright-how-i-learned-to-stop-worrying-and-tolerate-ai",
-      "published": "2026-09-29T12:34:31+00:00",
-      "summary": "Visual artists may have less to fear from AI than other creatives, but licensing agreements do point the way ahead"
+      "title": "Remembering Michael Caine, film star, collector and muse to a new movement in photography",
+      "link": "https://www.theartnewspaper.com/2026/12/04/remembering-michael-caine-film-star-collector-and-muse-to-new-movement-in-photography",
+      "published": "2026-12-04T12:48:58+00:00",
+      "summary": "The British actor, who has died at the age of 93, sold a large part of his collection at Bonhams in 2022"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Art Basel Miami Beach scales down main gallery sector and floorplan for 2026 edition",
-      "link": "https://www.theartnewspaper.com/2026/09/29/art-basel-miami-beach-scaled-down-floorplan-galleries-sector",
-      "published": "2026-09-29T12:00:00+00:00",
-      "summary": "The fair will feature 272 exhibitors across a smaller footprint, with blue-chip galleries dispersed throughout the stands"
+      "title": "A long-disputed Rembrandt is among our pick of the December auctions",
+      "link": "https://www.theartnewspaper.com/2026/12/04/a-long-disputed-rembrandt-is-among-our-pick-of-the-december-auctions",
+      "published": "2026-12-04T12:04:29+00:00",
+      "summary": "François-Xavier Lalanne’s fleecy trio, a Giacometti side table and Cranach the Elder’s Samson also feature"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Sámi artist network wins Munch prize focused on freedom of expression",
-      "link": "https://www.theartnewspaper.com/2026/09/29/sami-artist-network-wins-munch-prize-freedom-of-expression",
-      "published": "2026-09-29T11:12:02+00:00",
-      "summary": "Dáiddadállu, whose work draws on Sámi knowledge and philosophies, have been acknowledged for “actively inserting Indigenous knowledge and perspectives into established art worlds”"
+      "title": "Spanish election, Art Basel Miami Beach, Gian Lorenzo Bernini—podcast",
+      "link": "https://www.theartnewspaper.com/2026/12/04/spanish-election-art-basel-miami-beach-gian-lorenzo-berninipodcast",
+      "published": "2026-12-04T11:34:17+00:00",
+      "summary": "In this week's episode, Ben Luke discusses the impact of the Spanish election on art and culture, editor-in-chief Ben Sutton and chief contributing editor Gareth Harris report from Miami Art Week and Ben Luke learns about a newly attributed Bernini portrait on view in Vienna"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Vancouver Art Gallery makes its interim leaders permanent co-chief executives",
-      "link": "https://www.theartnewspaper.com/2026/09/28/vancouver-art-gallery-co-chief-executives-eva-respini-shirish-rao",
-      "published": "2026-09-28T21:20:20+00:00",
-      "summary": "Eva Respini and Sirish Rao will share chief executive duties, with the former also serving as chief curator while the later takes on the role of executive director"
+      "title": "A new book recounts the dramatic heist and recovery of two Van Gogh paintings in Rome",
+      "link": "https://www.theartnewspaper.com/2026/12/04/new-book-recounts-dramatic-heist-two-van-gogh-paintings-rome",
+      "published": "2026-12-04T11:00:00+00:00",
+      "summary": "Italian police officer Pompeo Micheli shares exclusive photographs from the 1998 bust of “The Barefoot Gang” art thieves"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "A friend's ode to Jean-Michel Basquiat privileges sound over sight",
-      "link": "https://www.theartnewspaper.com/2026/09/28/in-honor-of-jean-michel-basquiat-roger-guenveur-smith-new-york-theatre-workshop-",
-      "published": "2026-09-28T20:16:14+00:00",
-      "summary": "Roger Guenveur Smith’s one-man show is a syncopated story about his famous artist friend"
+      "title": "Conceptual artist turned private investigator feels the long arm of the law",
+      "link": "https://www.theartnewspaper.com/2026/12/03/conceptual-artist-turned-private-investigator-feels-the-long-arm-of-the-law",
+      "published": "2026-12-04T02:07:37+00:00",
+      "summary": "The New York Department of State launched an investigation into Julia Weist's research-based art practice"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Culture secretary confirms free admission for all at England’s national museums will remain",
-      "link": "https://www.theartnewspaper.com/2026/09/28/free-admission-nationla-museums-england-lisa-nandy-confirmed",
-      "published": "2026-09-28T19:51:25+00:00",
-      "summary": "The announcement by Lisa Nandy, the Secretary of State for Digital, Culture, Media and Sport, came after recent discussions of introducing admission fees for overseas visitors"
+      "title": "South Florida galleries make sales and a big splash at Art Basel Miami Beach",
+      "link": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach",
+      "published": "2026-12-04T01:57:24+00:00",
+      "summary": "Local dealers are connecting with important collectors and regional, national and global institutions"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Trump’s Greenland threats become playable arcade game in satiric collective’s latest public art intervention",
-      "link": "https://www.theartnewspaper.com/2026/09/28/secret-handshake-trump-greenland-threats-arcade-game-washington-dc",
-      "published": "2026-09-28T18:19:53+00:00",
-      "summary": "The collective Secret Handshake has installed playable arcade rigs featuring its game “Operation Epic Furious: Nuuk ‘Em All” in Washington, DC, and Nuuk, Greenland"
+      "title": "Artists mount alternative exhibitions in reclaimed and improbable Miami spaces",
+      "link": "https://www.theartnewspaper.com/2026/12/03/artists-mount-alternative-exhibitions-in-reclaimed-and-improbable-miami-spaces",
+      "published": "2026-12-04T01:55:21+00:00",
+      "summary": "Local artists are taking over parking lots, a 1910s hotel, a shuttered fish restaurant and a historic neighbourhood during Miami Art Week and beyond"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Buyer of mysterious £6.75m Rembrandt painting revealed",
-      "link": "https://www.theartnewspaper.com/2026/09/28/rembrandt-painting-buyer-revealed-leiden-collection-thomas-kaplan",
-      "published": "2026-09-28T13:00:00+00:00",
-      "summary": "Thomas Kaplan’s Leiden Collection acquired Saint John on Patmos at Sotheby’s, the 18th work by the Dutch master to enter the collection"
+      "title": "Miami’s Vizcaya Museum plots its next chapter",
+      "link": "https://www.theartnewspaper.com/2026/12/03/miamis-vizcaya-museum-plots-its-next-chapter",
+      "published": "2026-12-04T01:43:37+00:00",
+      "summary": "The 12-acre estate will undergo a total renovation and initiate a new residency programme"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "International designers collaborate with creators from Japan at London's V&A",
-      "link": "https://www.theartnewspaper.com/2026/09/28/international-designers-collaborate-with-creators-from-japan-at-londons-va",
-      "published": "2026-09-28T11:49:26+00:00",
-      "summary": "Exhibition shows the results of artists‘ experiments with Japanese traditions and techniques"
+      "title": "Works by overlooked Mexican female Surrealist are a highlight of Untitled Art, Miami Beach",
+      "link": "https://www.theartnewspaper.com/2026/12/03/works-by-overlooked-mexican-female-surrealist-are-a-highlight-of-untitled",
+      "published": "2026-12-04T01:36:47+00:00",
+      "summary": "Sofía Bassi claimed her artistic practice was guided by a spirit named Alfolí and produced her most valuable works while incarcerated"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "New biography reveals the rich life of the ‘studiously self-effacing’ artist Anni Albers",
-      "link": "https://www.theartnewspaper.com/2026/09/28/new-biography-reveals-the-rich-life-of-the-studiously-self-effacing-artist-anni-albers",
-      "published": "2026-09-28T11:21:10+00:00",
-      "summary": "Book showcases the ground-breaking textile works of the artist who, during her lifetime and since, was overlooked in favour of her husband, Josef Albers"
+      "title": "Art Basel Miami Beach Diary: the moon meets the stars, Beeple plays the long game and an unreadable library",
+      "link": "https://www.theartnewspaper.com/2026/12/03/art-basel-miami-beach-diary-the-moon-meets-the-stars-2026",
+      "published": "2026-12-03T23:33:23+00:00",
+      "summary": "Plus: Los Angeles traffic hits South Beach and the art of a good cuppa"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Chinese opera, queerness and Cantopop star Leslie Cheung: artist Isaac Chong Wai on the inspirations for his new performance",
-      "link": "https://www.theartnewspaper.com/2026/09/28/a-true-homecoming-isaac-chong-wai-on-incorporating-chinese-opera-and-queer-icon-leslie-cheung-into-his-latest-performance",
-      "published": "2026-09-28T11:15:47+00:00",
-      "summary": "The Hong Kong-raised artist, now based in Berlin, recently returned to his home city for a durational live art exhibition at Tai Kwun Contemporary"
+      "title": "In pictures: a sculptural menagerie at Art Basel Miami Beach",
+      "link": "https://www.theartnewspaper.com/2026/12/03/in-pictures-a-sculptural-menagerie-at-art-basel-miami-beach",
+      "published": "2026-12-03T20:17:52+00:00",
+      "summary": "Our pick of all things animal around this year's fair"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Restorers expose trove of 16th-century nude murals in Rome that were covered by disapproving nuns",
-      "link": "https://www.theartnewspaper.com/2026/09/28/restorers-expose-trove-of-16th-century-nude-murals-in-rome-that-were-covered-by-disapproving-nuns",
-      "published": "2026-09-28T10:56:18+00:00",
-      "summary": "Hidden for 300 years, the paintings inside Italy's Villa Silvestri Rivaldi are by some of the leading artists of the day"
+      "title": "A new name, new location and new focus for Tennessee’s oldest art museum",
+      "link": "https://www.theartnewspaper.com/2026/12/03/new-memphis-art-museum-opens-2026",
+      "published": "2026-12-03T18:04:12+00:00",
+      "summary": "Memphis Art Museum is hoping to more than double visitor numbers with its $222m Herzog & de Meuron-designed building in the city’s downtown"
     },
     {
       "source_feed": "The Art Newspaper",
-      "title": "Fourth Toronto Biennial of Art brings more than 30 artists and collectives together around the theme of rupture",
-      "link": "https://www.theartnewspaper.com/2026/09/27/toronto-biennial-art-fourth-edition-allison-glenn-things-fall-apart-preview",
-      "published": "2026-09-28T00:31:53+00:00",
-      "summary": "Titled “Things Fall Apart” and curated by Allison Glenn, the biennial unfolds across and beyond the city, on Lake Ontario and, thanks to a new partnership programme, in a half-dozen other cities"
+      "title": "Paolo Uccello’s monumental battle triptych reunited for first time in 200 years in Florence",
+      "link": "https://www.theartnewspaper.com/2026/12/03/paolo-uccellos-monumental-battle-triptych-reunited-for-first-time-in-200-years-in-florence",
+      "published": "2026-12-03T17:14:52+00:00",
+      "summary": "The three panels have been brought together for an exhibition exploring the power of the Medici court"
+    },
+    {
+      "source_feed": "The Art Newspaper",
+      "title": "Gallerist Books Bischof on an unusual place to take a break in Miami",
+      "link": "https://www.theartnewspaper.com/2026/12/03/gallerist-books-bischof-miami-city-cemetery",
+      "published": "2026-12-03T16:55:25+00:00",
+      "summary": "Miami City Cemetery is not the first spot most would think to visit during Miami Art Week, but the co-founder of Primary gallery believes it is well worth a look"
+    },
+    {
+      "source_feed": "The Art Newspaper",
+      "title": "‘Abstraction and queerness have something in common’ : Diego Singh's first solo museum exhibition reveals the fluidity of form and gender",
+      "link": "https://www.theartnewspaper.com/2026/12/03/diego-singh-interview-ica-miami-2026",
+      "published": "2026-12-03T16:44:15+00:00",
+      "summary": "The Miami-based artist’s vibrant abstract paintings—on view at the Institute of Contemporary Art, Miami—serve as multi-layered allegories"
+    },
+    {
+      "source_feed": "The Art Newspaper",
+      "title": "MCA Chicago picks longtime MoMA curator as next director",
+      "link": "https://www.theartnewspaper.com/2026/12/03/mca-chicago-sarah-suzuki-next-leader",
+      "published": "2026-12-03T16:30:00+00:00",
+      "summary": "Sarah Suzuki, who currently serves as associate museum director at MoMA, will take over from Madeleine Grynsztejn"
+    },
+    {
+      "source_feed": "The Art Newspaper",
+      "title": "Miami’s Well of Ancient Mysteries faces an uncertain future",
+      "link": "https://www.theartnewspaper.com/2026/12/03/miamis-well-of-ancient-mysteries-faces-an-uncertain-future",
+      "published": "2026-12-03T15:59:14+00:00",
+      "summary": "Discovered in the 1970s, the well has inspired much research into its Indigenous roots, but now its Brickell home awaits redevelopment"
+    },
+    {
+      "source_feed": "The Art Newspaper",
+      "title": "Decision to fine Netflix over joke about Michelangelo’s David’s penis sets crucial precedent in era of AI, Accademia director says",
+      "link": "https://www.theartnewspaper.com/2026/12/03/decision-to-fine-netflix-over-joke-about-michelangelos-davids-penis-sets-crucial-precedent-in-era-of-ai-accademia-director-says",
+      "published": "2026-12-03T12:19:24+00:00",
+      "summary": "Andreina Contessa says a Florentine court’s ruling that Netflix must pay €420,000 in damages over the use of a digital recreation of the statue “shows that originals can be defended”"
     },
     {
       "source_feed": "Artforum",
-      "title": "Flights of Fancy",
-      "link": "https://www.artforum.com/columns/belci-lunch-break-1234759844/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Artforum editors have a three martini lunch"
+      "title": "Palantir Holiday Party at Pioneer Works Ignites Firestorm of Criticism [updated]",
+      "link": "https://www.artforum.com/news/palantir-holiday-party-at-pioneer-works-ignites-firestorm-1234765261/",
+      "published": "2026-12-04T23:28:53+00:00",
+      "summary": "Brooklyn nonprofit arts space Pioneer Works has sparked outrage among artists, staffers, and supporters after renting its space to defense technology firm Palantir for the company’s December 3 holiday party. Palantir supplies data integration and analytics software to clients including US Immigratio…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Entropic Climate: Richard Serra’s slowly disintegrating Shift",
-      "link": "https://www.artforum.com/features/weiss-richard-serra-shift-1234759849/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Jeffrey Weiss on the uncertain fate of Serra's land work"
+      "title": "Memphis Art Museum to Open in New Herzog & de Meuron–Designed Home",
+      "link": "https://www.artforum.com/news/memphis-art-museum-set-to-open-in-new-home-1234765207/",
+      "published": "2026-12-04T21:05:00+00:00",
+      "summary": "The Memphis Art Museum (MAM) will welcome the public to its brand-new home on December 6. Designed by Swiss architecture firm Herzog &#38; de Meuron, the sleek, sand-colored structure was inspired by the bluffs of the Mississippi River, which flows just a block away from the institution. MAM is Tenn…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Command Presence: The Choreography of Police Work",
-      "link": "https://www.artforum.com/features/sophie-landres-police-choreography-1234759870/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Sophie Landres on the movement stylings of law enforcement"
+      "title": "Maurin Dietrich and Julia Grosse Appointed Co-Directors of the Fridericianum",
+      "link": "https://www.artforum.com/news/maurin-dietrich-and-julia-grosse-co-directors-fridericianum-1234765185/",
+      "published": "2026-12-04T20:25:12+00:00",
+      "summary": "The Fridericianum, Kassel, has announced Maurin Dietrich and Julia Grosse as its new co-directors. Their appointment marks the first time the institution has split its leadership between two individuals. The pair succeed Moritz Wesseler, who has helmed the museum since 2018. They will begin in their…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Ross Bleckner: The Toad Chapters",
-      "link": "https://www.artforum.com/features/ross-bleckner-ryan-sullivan-1234759881/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "IN THE SUMMER OF 2005, I graduated from art school and moved to a loft in a Brooklyn warehouse. Lacking rent money, I cold-emailed a number of artists whose addresses I could find online in the hopes of being hired as a studio assistant. Ross Bleckner replied. I’d seen one of his paintings a few [&#…"
+      "title": "Istanbul Biennial Unveils Title and Theme for 2027 Edition",
+      "link": "https://www.artforum.com/news/istanbul-biennial-reveals-title-and-theme-for-2027-edition-1234765151/",
+      "published": "2026-12-04T18:11:40+00:00",
+      "summary": "The Istanbul Foundation for Culture and Arts (IKSV) has announced “Heart of the Storm: Trembling of Life, Practice of Freedom” as the title of the Nineteenth Istanbul Biennial, to take place September 18–November 14, 2027. Curated by artist and curator Liu Ding and art historian Carol Yinghua Lu, th…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Genre Mutation: Harmon Siegel on Spider-Noir",
-      "link": "https://www.artforum.com/features/harmon-siegel-spider-noir-1234759899/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "UNABLE TO REMEMBER WHAT IT FELT LIKE TO BE HUMAN, he went to the movies and copied what he saw. “I watched the actors. I studied the way they spoke, the way they moved.” To live among normal people, he suppressed his spasmodic instincts, his twitches and jerks, the sudden, unprompted changes in his …"
+      "title": "880-Pound Orpheus Statue Stolen from French Park",
+      "link": "https://www.artforum.com/news/zadkine-orpheus-statue-stolen-from-french-park-1234765138/",
+      "published": "2026-12-04T17:31:54+00:00",
+      "summary": "A bronze statue of Orpheus made by the Russian-French artist Ossip Zadkine in 1948 disappeared from a public park in Grenoble, France, last month. Weighing 880 pounds, the sculpture had been installed in Parc Albert Michallon, near the Grenoble Art Museum, since 1994. The theft wasn&#8217;t noticed …"
     },
     {
       "source_feed": "Artforum",
-      "title": "Stone Age: The Art of Lee Ufan",
-      "link": "https://www.artforum.com/features/barry-schwabsky-lee-ufan-1234759924/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "“Lee may be more attuned to how humans might be like stones”"
+      "title": "Sarah Suzuki Named Next Director of MCA Chicago",
+      "link": "https://www.artforum.com/news/sarah-suzuki-named-director-of-mca-chicago-1234765130/",
+      "published": "2026-12-04T16:19:28+00:00",
+      "summary": "After a twenty-eight-year career at the Museum of Modern Art (MoMA) in New York, Sarah Suzuki will head to the Museum of Contemporary Art Chicago to become its next Pritzker Director. She begins her new role on February 16, 2027, and replaces outgoing director Madeleine Grynsztejn, who led the insti…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Experience Machine",
-      "link": "https://www.artforum.com/columns/aria-dean-experience-machine-georgica-pettus-1234760284/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "On the queasy merger of art theater and the experience economy"
+      "title": "Ron Nagle, Whose Small Sculptures Loomed Large, Dies at 87",
+      "link": "https://www.artforum.com/news/ron-nagle-sculptor-of-tiny-tantalizing-ceramics-dies-at-87-1234765098/",
+      "published": "2026-12-03T22:41:11+00:00",
+      "summary": "Sculptor Ron Nagle, the author of small, brightly hued ceramic works that disturbed even as they enchanted, died on December 2. He was eighty-seven. His death was announced by Matthew Marks Gallery, which represented him. Referencing sources as disparate as California hot rod culture and the work of…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Menace in Venice: Tina M. Campt on Arthur Jafa and Richard Prince’s Breakout Show",
-      "link": "https://www.artforum.com/features/tina-m-campt-venice-arthur-jafa-and-richard-prince-1234760292/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Curated by Nancy Spector, “Helter Skelter” has “menace and teeth” and is “impossible to unsee”"
+      "title": "Ming Wong Receives Singapore’s Prestigious 2026 Cultural Medallion",
+      "link": "https://www.artforum.com/news/ming-wong-receives-singapores-2026-cultural-medallion-1234765101/",
+      "published": "2026-12-03T20:36:57+00:00",
+      "summary": "The National Arts Council of Singapore has named multimedia artist Ming Wong a recipient of the Cultural Medallion, the country’s highest arts award. Wong will receive up to SGD 80,000 (USD 61,900) in support of his work. According to ArtAsiaPacific, Wong, who was born in Singapore in 1971, is both …"
     },
     {
       "source_feed": "Artforum",
-      "title": "Polymarket and Philosophy",
-      "link": "https://www.artforum.com/features/polymarket-and-philosophy-simon-denny-1234760293/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Simon Denny on the brave new cultural medium of speculation"
+      "title": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+      "link": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082/",
+      "published": "2026-12-03T20:21:38+00:00",
+      "summary": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture, effective December 14. Brackett joined the Washington, DC, institution in 2016, the year it opened, and has held several positions there, most recently servi…"
     },
     {
       "source_feed": "Artforum",
-      "title": "Yvonne Rainer on Simone Forti",
-      "link": "https://www.artforum.com/columns/yvonne-rainer-simone-forti-19352026-1234760295/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "Yvonne Rainer remembers fellow choreographer and dancer Simone Forti"
-    },
-    {
-      "source_feed": "Artforum",
-      "title": "Megan Metcalf Remembers Simone Forti",
-      "link": "https://www.artforum.com/columns/megan-metcalf-simone-forti-1234760298/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "“Forti’s seeming disappearances might have been a function of her being everywhere”"
-    },
-    {
-      "source_feed": "Artforum",
-      "title": "Jason Underhill on Simone Forti",
-      "link": "https://www.artforum.com/columns/jason-underhill-simone-forti-1234760299/",
-      "published": "2026-10-01T04:00:00+00:00",
-      "summary": "The director of the Simone Forti Art Trust remembers the choreographer"
+      "title": "Claire Tabouret’s Stained-Glass Windows for Notre Dame to Be Unveiled",
+      "link": "https://www.artforum.com/news/claire-tabouret-stained-glass-windows-notre-dame-unveiled-1234765076/",
+      "published": "2026-12-03T17:11:04+00:00",
+      "summary": "Claire Tabouret’s six new stained-glass windows for Notre Dame have been installed on the cathedral’s south side and will be revealed on Monday by French President Emmanuel Macron, according to Artnews. The installation of the windows is the last step in the restoration of Notre Dame after the 2019 …"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "‘A saving gesture’: the art exhibition spotlighting US prisoners’ creations",
-      "link": "https://www.theguardian.com/artanddesign/2026/oct/01/michigan-grand-rapids-art-museum-julie-green-gary-tyler-ray-materson",
-      "published": "2026-10-01T09:00:34+00:00",
-      "summary": "A trio of shows at Michigan’s Grand Rapids Art Museum humanizes people who are incarcerated and celebrates the resilience of creativityWith nearly 2 million people behind bars, America is the global leader in incarceration. When you look at it per capita, we have the highest rate of incarceration of…"
+      "title": "‘When I took the picture of Kurt, it felt like I got sucked through his brain’: photographer Martyn Goodacre on his rock star encounters",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/07/martyn-goodacre-rock-photographer-nme-90s-kurt-cobain",
+      "published": "2026-12-07T08:00:18+00:00",
+      "summary": "Goodacre took the famous eyelinered portrait of Kurt Cobain. But as a book dedicated to his 90s work shows, he has captured all manner of unguarded stars – from Shane MacGowan and his mum to Ozzy and his bulldogOn 24 October 1990, Martyn Goodacre turned up at the Dalmacia Hotel in Shepherd’s Bush, w…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Blimps, burlesque and brass bands: America takes flight – in pictures",
-      "link": "https://www.theguardian.com/artanddesign/gallery/2026/oct/01/national-geographic-america-in-pictures",
-      "published": "2026-10-01T06:00:29+00:00",
-      "summary": "A new Taschen book comprising 700 images from the National Geographic’s archives charts a dramatic century of dizzying change in the US  Continue reading..."
+      "title": "The radical La Monte Young gave music a divine power, attuning us to the scale of the universe | Brian Coney",
+      "link": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power",
+      "published": "2026-12-07T00:22:21+00:00",
+      "summary": "As I entered his Dream House in New York, my anxieties burned off like fog and the present and future melted into one – all testament to the cosmic power of this eternal artistLa Monte Young, US minimalist composer and conceptual artist, dies aged 91A man was screaming his lungs out by Battery Park …"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Five long-unseen paintings unveiled in ‘almost mythical’ sale of private collection – video",
-      "link": "https://www.theguardian.com/artanddesign/video/2026/sep/30/five-long-unseen-paintings-unveiled-in-almost-mythical-sale-of-private-collection-video",
-      "published": "2026-09-30T20:42:38+00:00",
-      "summary": "Sotheby's has revealed five paintings from Cézanne, Renoir, Monet and De Vlaminck as part of the Blaquier-Arrieta Collection, which is expected to fetch approximately $450m when it goes on sale in New York in November. The rest of the collection is being showcased digitally, including Vincent van Go…"
+      "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+      "link": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+      "published": "2026-12-06T14:46:02+00:00",
+      "summary": "Young was known for longform works such as the ever-evolving The Well-Tuned Piano and his permanent installation Dream HouseLa Monte Young, the composer and conceptual artist who was a founding figure in 20th century American minimalism, has died aged 91.The news was announced by Jung Hee Choi, exec…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "‘The Savage Skulls were the most dangerous gang in the Bronx’: Jean-Pierre Laffont’s best photograph",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/30/bronx-street-gang-new-york-jean-pierre-laffont-best-photograph",
-      "published": "2026-09-30T14:41:26+00:00",
-      "summary": "‘I’d read stories about gangs killing drug-pushers who targeted young people. Police would find their bodies at the bottom of five-storey buildings. I didn’t want to go looking for them alone’The late 1960s and most of the 1970s were a difficult time for New York. I’d moved there from France in 1965…"
+      "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+      "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+      "published": "2026-12-06T09:00:50+00:00",
+      "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya, and whose elegant salons fizzed with the ideas, debates and passions of the …"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Explosions of colour, cold war paranoia and hyper-erotic intimacy: five free shows to see",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/30/gabriel-orozco-colin-self-somaya-critchlow-free-shows",
-      "published": "2026-09-30T14:29:31+00:00",
-      "summary": "In a new series, we review the best art exhibitions currently showing in commercial galleries, where entrance is freeWalking into Gabriel Orozco’s show is like waking up with a headache and trying to piece together whatever the hell you did last night. Everything in the Mexican conceptualist’s exhib…"
+      "title": "Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney",
+      "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/06/takashi-murakami-exhibition-agnsw-sydney-biggest-show-gallery",
+      "published": "2026-12-05T19:00:34+00:00",
+      "summary": "The kaleidoscopic Japanese artist, as known for his work with designers and Billie Eilish as for his art, has taken over the Art Gallery of New South Wales with a ‘painstakingly’ detailed showAsk anyone how they came to know Takashi Murakami’s art and they’re as likely to mention his work with pop s…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "How do you cope when your sacred land becomes Times Square? The art of the first Native New Yorkers",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/sep/30/native-american-lenape-art-exhibit",
-      "published": "2026-09-30T13:00:41+00:00",
-      "summary": "A new exhibit of Lenape paintings, traditional dress and music proves their modern-day culture is vibrant and aliveDuring the 19th century, the US government funded more than 500 “Indian boarding schools” aimed at forcibly assimilating Native American children into western culture. Students were tak…"
+      "title": "‘I thought it would be cool to give form to the idea of breaking news’: Rufai Ismaila’s best phone picture",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/05/rufai-ismaila-best-phone-picture-nigeria-newspaper",
+      "published": "2026-12-05T11:00:25+00:00",
+      "summary": "The Nigerian photographer asked a friend who models for him to put his ring-adorned hands through the newspaper‘My bros, I no get money, I get only 5k for account, make we enter market sort something. Body de scratch me, I need create,” is what Rufai Ismaila recalls saying to his friends before he t…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Van Gogh goes on display before sale of ‘almost mythical’ private collection",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/30/vincent-van-gogh-paul-cezanne-claude-monet-blaquier-arrieta-collection-display-sothebys-sale",
-      "published": "2026-09-30T10:11:17+00:00",
-      "summary": "Châtaigniers en fleurs, valued at $180m, to be auctioned along with 11 other works by likes of Cézanne and MonetFor more than 50 years it was held in a private art collection with an “almost mythical status” that was likened to a miniature version of Paris’s Musée d’Orsay.But on Wednesday a painting…"
+      "title": "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
+      "published": "2026-12-05T10:00:24+00:00",
+      "summary": "As a 1,000-piece exhibition opens in New York City, Virgil Abloh’s widow opens up about overcoming grief with art and why underrepresented creatives deserve a seat at the tableIn November 2021, the world was stunned to learn of the death of designer and artist Virgil Abloh. As the acclaimed artistic…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Renoir and Love review – the happiest exhibition of the year? Pourquoi pas!",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/30/renoir-and-love-review-exhibition-national-gallery-london",
-      "published": "2026-09-30T09:00:21+00:00",
-      "summary": "National Gallery, LondonGrab your straw boater – and revel in these light-as-souffle masterpieces that celebrate life’s pleasures, from picnics to dances to frolics in the bushes‘They knew how to enjoy themselves,” David Hockney once told me, gleefully pointing out the cigarette and cigar butts litt…"
+      "title": "Mesmerising visions from the psychedelic photographer who didn’t use a camera – review",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/03/garry-fabian-miller-review-ashmolean-museum-oxford",
+      "published": "2026-12-03T16:41:17+00:00",
+      "summary": "Ashmolean Museum, Oxford At his best, Garry Fabian Miller could be a miraculous artist – but this curious show doesn’t always show him in the strongest light Garry Fabian Miller has occupied an awkward place in contemporary British art: he’s a photographer who doesn’t use a camera, a painter who doe…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Painting the French Riviera review – about as erotic and glamorous as a wet day in Margate",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/28/painting-the-french-riviera-review-royal-academy-london",
-      "published": "2026-09-28T11:58:30+00:00",
-      "summary": "Royal Academy of Arts, LondonThey’ve marginalised Matisse and given Picasso the cold shoulder – and what’s left seems more informed by pedantic geography than sensual art The French Riviera is not a place. It is a dream of paradise, one of those Arcadias we long for – timeless, perfect worlds satura…"
+      "title": "Ethereal figures: the photography of Lilli Waters – in pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
+      "published": "2026-12-04T23:00:09+00:00",
+      "summary": "Australian photographic artist Lilli Waters’ work explores the relationship between the female body, mythology and the elemental forces that shape our world. Her exhibition, Physis: Elemental Bodies, is showing at Melbourne’s Hellenic Museum until 25 March 2027Head On Portrait awards 2026 – in pictu…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Korea review – a nirvana of wild beauty shattered by the 20th century",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/28/korea-review-british-museum-london",
-      "published": "2026-09-27T23:01:17+00:00",
-      "summary": "British Museum, LondonThe staggering resourcefulness and fantastic originality of bygone artisans is showcased in earthenware so exquisite it will soothe your soul. But a lurch into the modern breaks the spellCan they do it again? The runaway success of the Bayeux tapestry has put the British Museum…"
+      "title": "The week around the world in 20 pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/week-around-the-world-in-20-pictures",
+      "published": "2026-12-04T17:52:34+00:00",
+      "summary": "Flooding in Gaza, Russian strikes in Kyiv, the general election in Spain and Carlos Alcaraz in the Davis Cup – the past seven days as captured by the world’s leading photojournalistsWarning: this gallery contains images some readers may find distressing Continue reading..."
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Radioactive trees to fighting fish: the best of Photoworks festival 2026 – in pictures",
-      "link": "https://www.theguardian.com/artanddesign/gallery/2026/sep/30/best-of-photoworks-festival-2026-in-pictures",
-      "published": "2026-09-30T06:00:13+00:00",
-      "summary": "There are origami cats, Ecuadorian midwives and painful images from the Ukraine war at this year’s event, all under the theme ‘Un/Stable: Lands, Anxieties, Dreams’ Continue reading..."
+      "title": "Shocking Baselitz, gin-bingeing Gilbert and George and a dog-faced dust storm – the week in art",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/04/georg-baselitz-gilbert-and-george-ally-fallon-the-week-in-art",
+      "published": "2026-12-04T13:46:16+00:00",
+      "summary": "Masterpieces from Georg Baselitz, a tipsy session with the two living sculptures and a dangerous hound in the sky – all in your weekly dispatchAlly Fallon: The Shape of a Room\n  The youngest ever winner of the John Moores prize exhibits paintings that play with perspective, geometry and illusory spa…"
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "‘We got naked and covered ourselves in Vaseline’: Katherine Hubbard on photographing her ailing mother",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/29/katherine-hubbard-mother-dementia-studio-voltaire-the-great-room",
-      "published": "2026-09-29T15:04:34+00:00",
-      "summary": "Over five years, Hubbard photographed her mother at home as her memory declined – even persuading her to make nude body prints. What does her mum think of the wrenchingly beautiful images?At the peak of the Covid-19 pandemic in 2020, artist Katherine Hubbard started to sense something was not right …"
+      "title": "Animal Model: 200 Years of Photography exhibition – in pictures",
+      "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+      "published": "2026-12-04T10:23:12+00:00",
+      "summary": "Show seeks to reveal how photography has shaped our view of animals, and influenced the way we love, exploit or defend them• Animal Model: 200 Years of Photography at Photo Elysée in Lausanne, Switzerland, from 4 Dec 2026 to 4 April 2027 Continue reading..."
     },
     {
       "source_feed": "The Guardian (art)",
-      "title": "Australia’s best photos the month – September 2026",
-      "link": "https://www.theguardian.com/artanddesign/gallery/2026/sep/30/australias-best-photos-the-month-september-2026",
-      "published": "2026-09-29T15:00:56+00:00",
-      "summary": "Floating Kylie, a 95-year-old comedian and sporting prowess all feature in the best images captured across the country‘You’ve got to be pretty tough to be a drag queen out there’: Damien Frost’s immaculate queer portraits Continue reading..."
-    },
-    {
-      "source_feed": "The Guardian (art)",
-      "title": "Structural decline: what happened to Japan’s iconic buildings? – in pictures",
-      "link": "https://www.theguardian.com/artanddesign/gallery/2026/sep/29/structural-decline-what-happened-to-japan-iconic-buildings-in-pictures",
-      "published": "2026-09-29T06:00:55+00:00",
-      "summary": "Japan once had a reputation for statement architecture – yet many buildings have been torn down since 2000. A new book reminds us of their futuristic beauty Continue reading..."
-    },
-    {
-      "source_feed": "The Guardian (art)",
-      "title": "Fire fears as vape shop prepares to open next to 120-year-old Glasgow tearooms",
-      "link": "https://www.theguardian.com/artanddesign/2026/sep/29/mackintosh-tearooms-vape-shops-fire-risk-glasgow-heritage",
-      "published": "2026-09-29T08:00:58+00:00",
-      "summary": "Residents say shop threatens Charles Rennie Mackintosh’s last surviving tearoom months after vape shop blaze nearbyIn the heart of Glasgow city centre, nestled between shops, bars, offices and hotels, sits the Mackintosh Tearooms, the last surviving tearoom designed by Charles Rennie Mackintosh and …"
-    },
-    {
-      "source_feed": "The Guardian (art)",
-      "title": "The flat-pack skyscraper: how wood can shape the cities of the future – podcast",
-      "link": "https://www.theguardian.com/news/audio/2026/sep/28/the-flat-pack-skyscraper-how-wood-can-shape-the-cities-of-the-future-podcast",
-      "published": "2026-09-28T04:00:24+00:00",
-      "summary": "Our buildings are monuments to extraction and extreme emissions. But what if we turned from destructive concrete to timber?By James Crawford. Read by David CarlyleRead the text version hereSupport the Guardian today: theguardian.com/longreadpodAdapted from The Vanishing Earth: A Journey Through the …"
+      "title": "How we brought a modernist 1960s house back to life",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/04/how-we-brought-a-modernist-1960s-house-back-to-life",
+      "published": "2026-12-04T11:30:50+00:00",
+      "summary": "By blending its classic mid-century interior with new, fresh elements, one couple gave this historic home a new chapterCouples who decide to move out of the city in pursuit of a better life for their children often start searching property websites by postcode. Not Harry and Tiffany Jones. “We searc…"
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Wynonna Judd Has No Secrets Left, but the Pain Endures",
-      "link": "https://www.nytimes.com/2026/10/01/arts/music/wynonna-judd-interview.html",
-      "published": "2026-10-01T09:00:45+00:00",
-      "summary": "A new album reinvents this country music legend’s sound and lays bare a lifetime of heartbreak."
+      "title": "Tiler Peck, Alysa Liu, More Led the Best Dance Performances of 2026",
+      "link": "https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html",
+      "published": "2026-12-07T10:02:43+00:00",
+      "summary": "Artistry led the way in a year with a fresh voice in ballet choreography, vivid work by established dance makers and an exuberant figure-skating Olympian."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "With Songs by Neko Case, ‘Thelma & Louise’ Shifts Into a Musical Gear",
-      "link": "https://www.nytimes.com/2026/10/01/theater/thelma-louise-musical-london-neko-case.html",
-      "published": "2026-10-01T09:01:08+00:00",
-      "summary": "Thirty-five years after the road trip movie’s release, a stage adaptation with music by Neko Case wants to be a another rallying cry for women."
+      "title": "Institutional Turmoil Means a Very Different Kennedy Center Honors",
+      "link": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html",
+      "published": "2026-12-07T10:02:24+00:00",
+      "summary": "Washington’s premier performing arts venue is set to host its annual honors ceremony on Monday night at a sports arena, amid a range of controversies."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Sienna Miller, of ‘War,’ Knows What She’s Fighting For",
-      "link": "https://www.nytimes.com/2026/10/01/arts/television/sienna-miller-war.html",
-      "published": "2026-10-01T09:02:59+00:00",
-      "summary": "The actress is a little tired of playing actresses. But “War,” a new HBO divorce drama, gave her a chance to complicate the role."
+      "title": "How Pedro Pascal and ‘Behemoth!’ Get the Music World Right",
+      "link": "https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html",
+      "published": "2026-12-07T10:02:54+00:00",
+      "summary": "Tony Gilroy’s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Verity’ Review: Magnificent Confession",
-      "link": "https://www.nytimes.com/2026/10/01/movies/verity-review-magnificent-confession.html",
-      "published": "2026-10-01T09:02:16+00:00",
-      "summary": "Anne Hathaway and Dakota Johnson vie for Josh Hartnett and the moral high ground in this batty melodrama."
+      "title": "After Five Decades, Gram Parsons’s Lost Tapes Found Their Way Home",
+      "link": "https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html",
+      "published": "2026-12-07T10:01:55+00:00",
+      "summary": "Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Digger’ Review: Even Tom Cruise Can’t Save This Strained Satire",
-      "link": "https://www.nytimes.com/2026/10/01/movies/digger-review-tom-cruise-alejandro-inarritu.html",
-      "published": "2026-10-01T09:02:06+00:00",
-      "summary": "Though mightily he does try. The star brings his usual high energy to the role of a Texas oil tycoon in Alejandro G. Iñárritu’s ponderous climate comedy."
+      "title": "‘The Murder of JonBenet Ramsey’ and 6 More Shows to Watch on TV This Week",
+      "link": "https://www.nytimes.com/2026/12/07/arts/television/the-murder-of-jonbenet-ramsey-watch-on-tv-this-week.html",
+      "published": "2026-12-07T06:00:05+00:00",
+      "summary": "A fictionalized version of the infamous crime premieres. And an Ariana Grande tour documentary airs."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Jamie Wyeth, Meet Uncle Winslow",
-      "link": "https://www.nytimes.com/2026/10/01/arts/design/jamie-wyeth-meet-uncle-winslow.html",
-      "published": "2026-10-01T09:01:32+00:00",
-      "summary": "Jamie Wyeth makes a pilgrimage to Portland, Maine, to view rare works by Winslow Homer, who has been a potent influence on three generations of Wyeth artists."
+      "title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
+      "link": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html",
+      "published": "2026-12-06T10:00:09+00:00",
+      "summary": "The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Andrew Scott in ‘Sea Wall’ and 26 Other Off Broadway Shows to See in October",
-      "link": "https://www.nytimes.com/2026/10/01/theater/andrew-scott-off-broadway-october.html",
-      "published": "2026-10-01T09:06:38+00:00",
-      "summary": "Andrew Scott stars in a “Sea Wall” being captured for the screen, and “In the Heights” gets a gala revival as New York City stages approach their autumn peak."
+      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+      "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+      "published": "2026-12-07T02:05:50+00:00",
+      "summary": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "26 Fun Things to Do in N.Y.C. in October",
-      "link": "https://www.nytimes.com/2026/10/01/arts/fun-things-to-do-nyc-october.html",
-      "published": "2026-10-01T09:02:02+00:00",
-      "summary": "This month brings a major manga exhibition, birthday tributes to John Coltrane and Steve Reich and a night with Michael Douglas."
+      "title": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
+      "link": "https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html",
+      "published": "2026-12-06T21:46:13+00:00",
+      "summary": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”"
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Best Movies and Shows Streaming in September 2026: ‘The Lowdown,’ “War,’ ‘Tenzing’ and More",
-      "link": "https://www.nytimes.com/2026/10/01/arts/television/movies-tv-shows-october-2026-streaming.html",
-      "published": "2026-10-01T09:02:46+00:00",
-      "summary": "“The Lowdown” is back for another season and a Tenzing Norgay biopic arrives."
+      "title": "On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried",
+      "link": "https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html",
+      "published": "2026-12-06T14:20:08+00:00",
+      "summary": "Bowen Yang returned to play the Nvidia executive and Kate McKinnon revisited her role as Senator Elizabeth Warren in a “Saturday Night Live” episode hosted by Amanda Seyfried."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘The Influencer Project’ Review: Terminally Online",
-      "link": "https://www.nytimes.com/2026/10/01/movies/the-influencer-project-review.html",
-      "published": "2026-10-01T09:02:06+00:00",
-      "summary": "A content creator receives harassing messages in this found-footage horror movie set in Copenhagen."
+      "title": "A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
+      "link": "https://www.nytimes.com/2026/12/04/arts/music/trump-billie-holiday-pardon.html",
+      "published": "2026-12-07T02:23:09+00:00",
+      "summary": "The jazz singer was at the peak of her career when federal agents found heroin in her hotel room in 1947. “It looks like I’m finished,” she said."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Atonement’ Review: Looking for Forgiveness",
-      "link": "https://www.nytimes.com/2026/10/01/movies/atonement-review.html",
-      "published": "2026-10-01T09:02:00+00:00",
-      "summary": "Based on a true story, this film centers on an American Marine trying to contact the family of the Iraqis he killed."
+      "title": "Ava DuVernay on Tackling 160 Years of History in ’14th’",
+      "link": "https://www.nytimes.com/2026/12/05/movies/ava-duvernay-14th-netflix.html",
+      "published": "2026-12-05T10:02:24+00:00",
+      "summary": "Her timely new Netflix documentary delves into the background and ramifications of the amendment. Yet she never intended to be a Constitution nerd."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Lady’ Review: The Grande Dame and the Director",
-      "link": "https://www.nytimes.com/2026/10/01/movies/lady-review-sian-clifford.html",
-      "published": "2026-10-01T09:02:13+00:00",
-      "summary": "A loopy mockumentary starring Sian Clifford as a delusional aristocrat is surprisingly moving."
+      "title": "Maira Kalman Brings High Art to the Gift Shop",
+      "link": "https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-general-store.html",
+      "published": "2026-12-06T20:26:26+00:00",
+      "summary": "The artist’s pop-up shop at the Shaker Outpost in upstate New York gels with the lived-in whimsy of her new paintings, books and films."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘April X’ Review: Before He Was Ilya",
-      "link": "https://www.nytimes.com/2026/10/01/movies/april-x-review.html",
-      "published": "2026-10-01T09:01:17+00:00",
-      "summary": "Connor Storrie (“Heated Rivalry”) plays a grifter on a search to find his sister, who disappeared after a deal gone wrong."
+      "title": "After Months of Delay, Smithsonian Submits Board Replacements to Congress",
+      "link": "https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html",
+      "published": "2026-12-05T19:21:25+00:00",
+      "summary": "The board governing the Smithsonian Institution has had several vacancies since the spring, but the incoming Democratic Congress seems to have shifted the landscape."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Late Night Is Skeptical of A.I. Leaders Self-Regulating",
-      "link": "https://www.nytimes.com/2026/10/01/arts/television/late-night-trump-ai-leaders-regulation.html",
-      "published": "2026-10-01T06:16:53+00:00",
-      "summary": "“Sure, we don’t need laws! I’m sure we could trust these guys,” Jordan Klepper said of technology executives on “The Daily Show,” after Trump asked them to police themselves."
+      "title": "In the City of Silversmiths, an Young Artisan Keeps Tradition Alive",
+      "link": "https://www.nytimes.com/2026/12/07/arts/in-the-city-of-silversmiths-a-younger-artisan-keeps-tradition-alive.html",
+      "published": "2026-12-07T10:00:57+00:00",
+      "summary": "In Ioannina, Greece, the craft is as old as the city itself, but recent decades of boom and bust have left it vulnerable to a new set of existential threats."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "How Deana Lawson, the Photographer Who Reimagined Portraiture, Came to Shift Her Own Perspective",
-      "link": "https://www.nytimes.com/2026/10/01/t-magazine/deana-lawson-gagosian-gallery.html",
-      "published": "2026-10-01T09:02:23+00:00",
-      "summary": "Why Deana Lawson, one of photography’s greatest contemporary portraitists, suddenly found herself drawn to the “wall of shame.”"
+      "title": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?",
+      "link": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
+      "published": "2026-12-07T04:30:07+00:00",
+      "summary": "A rock musical that experiments with Raúl Esparza, layering the burdens of nonstop rock star over his mantles of mathematician, theoretician and astronomer."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘You Can See Everything,’ if You Could Only Secure a Ticket",
-      "link": "https://www.nytimes.com/2026/09/30/movies/elizabeth-holmes-documentary-nathan-fielder-you-can-see-everything.html",
-      "published": "2026-09-30T21:56:01+00:00",
-      "summary": "The buzziest screening at the New York Film Festival is a three-hour documentary in which Nathan Fielder questions Elizabeth Holmes, the disgraced Theranos founder."
+      "title": "One of England’s Biggest Conductors Brings Shostakovich to La Scala",
+      "link": "https://www.nytimes.com/2026/12/06/arts/music/la-scala-soddy.html",
+      "published": "2026-12-07T03:01:00+00:00",
+      "summary": "Alexander Soddy returns to Milan in January to open its symphony concert schedule, hot on the heels of a Wagnerian triumph."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "The Most Disturbing 2000s Reality Show Doesn’t Seem So Crazy Anymore",
-      "link": "https://www.nytimes.com/2026/09/30/arts/television/the-swan-reality-show-documentary.html",
-      "published": "2026-09-30T21:35:42+00:00",
-      "summary": "Erin Lee Carr’s new documentary revisits the 2004 makeover show “The Swan,” which gave 32 women extensive plastic surgery and anticipated where beauty culture was headed."
+      "title": "As an Opera Composer, Giuseppe Verdi Reflects Italy’s History",
+      "link": "https://www.nytimes.com/2026/12/06/arts/music/la-scala-verdi-prima.html",
+      "published": "2026-12-07T02:57:43+00:00",
+      "summary": "A new production of “Otello” at La Scala will mark the 71st time that the theater’s season opens with a score by Giuseppe Verdi."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Bruno Kramm, German Goth Musician Who Moonlighted in Politics, Dies at 58",
-      "link": "https://www.nytimes.com/2026/09/30/arts/music/bruno-kramm-dead.html",
-      "published": "2026-09-30T19:54:19+00:00",
-      "summary": "When he wasn’t playing with the groundbreaking dark-wave band Das Ich, he was a prominent figure in his country’s fight for online free speech and digital privacy rights."
+      "title": "Myung-whun Chung, La Scala’s New Conductor, Is Moving With Passion",
+      "link": "https://www.nytimes.com/2026/12/06/arts/music/la-scala-chung-new-director.html",
+      "published": "2026-12-07T02:56:02+00:00",
+      "summary": "Myung-whun Chung begins his tenure as the music director for one of the world’s greatest opera houses."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘NAZA’ Review: Intimate Interviews About War’s Human Costs",
-      "link": "https://www.nytimes.com/2026/09/30/movies/naza-review.html",
-      "published": "2026-09-30T18:34:32+00:00",
-      "summary": "The haunting documentary, by Yuval Abraham and Rachel Szor, interviews anonymous Israeli intelligence officers and soldiers as they recount their military actions in Gaza."
+      "title": "La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91",
+      "link": "https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html",
+      "published": "2026-12-06T16:46:25+00:00",
+      "summary": "He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "The Good List: 6 Things to Add Delight to Your Day",
-      "link": "https://www.nytimes.com/2026/09/30/briefing/30-the-good-list-keanu-stowaway.html",
-      "published": "2026-09-30T18:48:38+00:00",
-      "summary": "Alone together, Keanu’s joy division and how to silence the doubt"
+      "title": "Michael Giles Is Dead. He Provided The Beat For Prog Rock",
+      "link": "https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html",
+      "published": "2026-12-06T10:01:54+00:00",
+      "summary": "His tenure with King Crimson, the pioneering British progressive rock band, was brief but made its mark."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Google Wants Hollywood to Stop Being So Afraid of Technology",
-      "link": "https://www.nytimes.com/2026/09/30/business/media/google-hollywood-krya-sedgwick.html",
-      "published": "2026-09-30T21:18:56+00:00",
-      "summary": "100 Zeros, a collaboration between Google and Range Media Partners, aims to give the tech giant a foothold in movies, TV and emerging forms of entertainment."
+      "title": "Puppets Bring Magic to ‘A Midsummer Night’s Dream’",
+      "link": "https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html",
+      "published": "2026-12-06T12:46:40+00:00",
+      "summary": "Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Calder Sculpture ‘Mountains and Clouds’ Is Restored in Senate Office",
-      "link": "https://www.nytimes.com/2026/09/30/arts/design/calder-mountains-clouds-restoration-senate-building.html",
-      "published": "2026-09-30T18:29:13+00:00",
-      "summary": "The effort to reunite two halves of Alexander Calder’s monumental “Mountains and Clouds” hit many snags, until donors and legislators from both parties stepped in."
+      "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
+      "link": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+      "published": "2026-12-06T04:30:28+00:00",
+      "summary": "Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”"
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Three Great Documentaries to Stream",
-      "link": "https://www.nytimes.com/2026/09/30/movies/documentaries-streaming.html",
-      "published": "2026-09-30T15:00:14+00:00",
-      "summary": "This month’s picks feature an unfinished opera, an excavation of Chilean history and teen environmental sleuths."
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "published": "2026-12-05T19:59:08+00:00",
+      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Ted Lasso’ Season 4, Episode 9 Recap: The Circle of Life",
-      "link": "https://www.nytimes.com/2026/09/30/arts/television/ted-lasso-season-4-episode-9-recap.html",
-      "published": "2026-09-30T09:06:35+00:00",
-      "summary": "A promotion, a loss and news of an impending arrival."
+      "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+      "link": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+      "published": "2026-12-06T18:39:21+00:00",
+      "summary": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Begotten’: Rubbing Your Eyes in Disbelief",
-      "link": "https://www.nytimes.com/2026/09/30/arts/begotten-ifc-center-restoration.html",
-      "published": "2026-09-30T20:31:56+00:00",
-      "summary": "E. Elias Merhige’s digitally restored, black-and-white horror film has its first New York run in decades at the IFC Center. Its power is undiminished."
+      "title": "He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.",
+      "link": "https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html",
+      "published": "2026-12-05T13:47:51+00:00",
+      "summary": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Can Trump Legally Demolish the Kennedy Center? Experts Say Not Easily.",
-      "link": "https://www.nytimes.com/2026/09/30/arts/trump-demolish-kennedy-center.html",
-      "published": "2026-09-30T12:25:02+00:00",
-      "summary": "The president has entertained the idea of tearing down the performing arts venue. Analysts say any plan would face multiple daunting challenges."
+      "title": "What Milo Ventimiglia Never Leaves Home Without",
+      "link": "https://www.nytimes.com/2026/12/05/movies/milo-ventimiglia-a-dogs-perfect-christmas.html",
+      "published": "2026-12-05T10:00:37+00:00",
+      "summary": "The actor is starring in a new Netflix holiday movie, “A Dog’s Perfect Christmas,” and will appear in the upcoming HBO documentary on “Gilmore Girls.”"
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Can Trump Demolish the Kennedy Center?",
-      "link": "https://www.nytimes.com/video/arts/100000011167965/can-trump-demolish-the-kennedy-center.html",
-      "published": "2026-10-01T10:16:27+00:00",
-      "summary": "President Trump was photographed holding a rendering of the Kennedy Center being demolished. Our reporter Julia Jacobs explains how destroying the arts venue would face legal hurdles."
+      "title": "At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast",
+      "link": "https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html",
+      "published": "2026-12-05T03:32:41+00:00",
+      "summary": "The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Critic’s Pick: ‘Degenerates’ Unmasks the Longing Disguised as Hate",
-      "link": "https://www.nytimes.com/2026/09/30/theater/degenerates-review-the-longing-beneath-the-hate-and-self-hate.html",
-      "published": "2026-09-30T09:02:17+00:00",
-      "summary": "In her play about a group of very online incels, Else Went reveals what happens to their rabid rhetoric when these people are offered love."
+      "title": "Five Horror Movies to Stream Now",
+      "link": "https://www.nytimes.com/2026/12/04/movies/horror-movies-streaming.html",
+      "published": "2026-12-04T16:00:02+00:00",
+      "summary": "This month brings a calamitous search party, a bizarre love triangle and a Christmastime slasher."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘The Widower: ’Til Death Do Us Part’ Review: More True-Crime Sensationalism",
-      "link": "https://www.nytimes.com/2026/09/30/movies/the-widower-til-death-do-us-part-review.html",
-      "published": "2026-09-30T09:02:11+00:00",
-      "summary": "A new Netflix documentary looks at the winding road to getting a conviction in a Las Vegas murder case."
+      "title": "Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis",
+      "link": "https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html",
+      "published": "2026-12-04T13:15:56+00:00",
+      "summary": "A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "20 Years Later, Sofia Coppola’s ‘Marie Antoinette’ Is Back at Versailles",
-      "link": "https://www.nytimes.com/2026/09/30/movies/marie-antoinette-versailles-sofia-coppola.html",
-      "published": "2026-09-30T13:19:44+00:00",
-      "summary": "Once criticized for its modern soundtrack and pastel aesthetics, the director’s portrait of royal ennui is now being honored in the chateau where it was filmed."
+      "title": "Russell Brand Applies to Appeal Rape Conviction and Prison Sentence",
+      "link": "https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html",
+      "published": "2026-12-04T12:59:40+00:00",
+      "summary": "It could be months before a judge decides whether Brand, the onetime comedy and movie star, has grounds to appeal his imprisonment."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Jennifer Archibald Is Bringing Fresh Moves to New York City Ballet",
-      "link": "https://www.nytimes.com/2026/09/30/arts/dance/new-york-city-ballet-fashion-gala-jennifer-archibald.html",
-      "published": "2026-09-30T16:53:55+00:00",
-      "summary": "Jennifer Archibald creates ballets for the generations who grew up on hip-hop and electronic dance music. She makes her New York City Ballet debut at the fashion gala."
+      "title": "The Real Reason Tom Cruise and ‘Digger’ Are Getting an Oscar Campaign",
+      "link": "https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html",
+      "published": "2026-12-04T10:03:57+00:00",
+      "summary": "The film was considered a major flop, but Hollywood heavyweights have turned out to support it."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Xbox’s Millennial C.E.O., Asha Sharma, Isn’t Playing Around",
-      "link": "https://www.nytimes.com/2026/09/30/arts/xbox-microsoft-asha-sharma.html",
-      "published": "2026-09-30T16:36:49+00:00",
-      "summary": "“I think the industry will require disruption,” said Asha Sharma, who has overseen layoffs and divested studios since inheriting Microsoft’s flailing video game division."
+      "title": "8 New Movies Our Critics Are Talking About This Week",
+      "link": "https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html",
+      "published": "2026-12-04T13:46:45+00:00",
+      "summary": "Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Jimmy Fallon Pokes Fun at America’s New A.I. Chatbot",
-      "link": "https://www.nytimes.com/2026/09/30/arts/television/jimmy-fallon-trump-america-ai-chatbot.html",
-      "published": "2026-09-30T05:21:14+00:00",
-      "summary": "“Yeah, everyone’s afraid of A.I., and nobody trusts the federal government, so Trump was like, ‘Let’s combine them,’” Jimmy Fallon said."
+      "title": "How Far Does a New Rockettes Dance Swing From the Norm?",
+      "link": "https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacular.html",
+      "published": "2026-12-04T10:02:57+00:00",
+      "summary": "After the departure of the Rockettes’ director, a spotlight fell on a new routine in the “Christmas Spectacular.” Our critic checked it out."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "As Mr. Belding on “Saved by the Bell,” Dennis Haskins Made Principals Your Pal",
-      "link": "https://www.nytimes.com/2026/09/29/arts/television/mr-belding-dennis-haskins-saved-by-the-bell.html",
-      "published": "2026-09-29T18:40:43+00:00",
-      "summary": "As Mr. Belding on “Saved by the Bell,” Dennis Haskins helped change an onscreen dynamic that paved the way for principals to come."
+      "title": "‘Only Murders in the Building’ Goes to London",
+      "link": "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html",
+      "published": "2026-12-04T10:02:36+00:00",
+      "summary": "Season 6 of the mystery comedy usually called “Only Murders in the Building” heads to London, with familiar British faces and a playful approach to cultural conflict."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "My Favorite Phone Songs",
-      "link": "https://www.nytimes.com/2026/09/29/arts/music/amplifier-phone-songs-rem-blondie.html",
-      "published": "2026-09-30T15:59:44+00:00",
-      "summary": "Stow your devices and listen to these telephone-themed songs from Blondie, Chuck Berry, R.E.M. and more."
+      "title": "‘P-Valley’ Creator on Making a ‘Masterpiece out of the Mud’",
+      "link": "https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html",
+      "published": "2026-12-04T21:22:42+00:00",
+      "summary": "The groundbreaking drama is back for its final season, the last chapter in “a beautiful love letter” to the Black American South, said the creator, Katori Hall."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "In ‘How Shakespeare Saved My Life,’ Tragedy Mingles With Comedy",
-      "link": "https://www.nytimes.com/2026/09/29/theater/how-shakespeare-saved-my-life-review.html",
-      "published": "2026-09-29T17:13:30+00:00",
-      "summary": "The actor Jacob Ming-Trent faced numerous rejections. But in this solo play at the Public, he tells how he found redemption through the playwright’s worlds and words."
+      "title": "How Amelia Dimoldenberg Reinvented the Celebrity Interview, and Why She’s Quitting",
+      "link": "https://www.nytimes.com/2026/12/04/arts/television/amelia-dimoldenberg-popcast-interview.html",
+      "published": "2026-12-04T10:02:22+00:00",
+      "summary": "The host and creator of the YouTube series that helped redefine the modern celebrity interview talks about ending the show after 12 years."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "MacArthur Foundation Announces 2026 ‘Genius Grant’ Winners",
-      "link": "https://www.nytimes.com/2026/09/29/arts/design/macarthur-foundation-announces-2026-genius-grant-winners.html",
-      "published": "2026-09-29T16:01:05+00:00",
-      "summary": "The 20 fellowship recipients across the arts, humanities and sciences will each receive an $800,000, no-strings-attached stipend for their work."
+      "title": "‘A Fox Under a Pink Moon’: A Young Artist Seeks a Way Out of Iran",
+      "link": "https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html",
+      "published": "2026-12-04T10:02:11+00:00",
+      "summary": "Soraya Akhlaghi, working with the director Mehrdad Oskouei, records her hopes for the future even as she’s caught in a terrible present."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Hachette Book Group Names New C.E.O.",
-      "link": "https://www.nytimes.com/2026/09/29/books/hachette-book-group-ben-sevier.html",
-      "published": "2026-09-29T15:00:06+00:00",
-      "summary": "Ben Sevier, who has led the publishing house’s Grand Central division since 2017, will succeed chief executive David Shelley in January."
+      "title": "10 Best Video Games of 2026: G.T.A. 6 and More",
+      "link": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
+      "published": "2026-12-04T10:00:46+00:00",
+      "summary": "Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "A Knockout Show Resets the Record With ‘Krasner and Pollock’",
-      "link": "https://www.nytimes.com/2026/09/29/arts/design/krasner-pollock-review-metropolitan-museum-art.html",
-      "published": "2026-09-29T21:27:32+00:00",
-      "summary": "She had to settle for the kitchen as her studio but Lee Krasner finally gets her share of the spotlight at the Metropolitan Museum of Art."
+      "title": "Ronny Chieng Cheers Jensen Huang for Repping the Culture",
+      "link": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
+      "published": "2026-12-04T06:56:47+00:00",
+      "summary": "“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”"
     },
     {
       "source_feed": "NYT Arts",
-      "title": "In ‘Incorrect,’ Sam Morril Makes Being a Loser Look Like Fun",
-      "link": "https://www.nytimes.com/2026/09/29/arts/television/sam-morril-incorrect-netflix.html",
-      "published": "2026-09-29T09:03:12+00:00",
-      "summary": "Sam Morril’s new Netflix special, “Incorrect,” is filled with lowlife stories that don’t always make him look good. That’s why they’re so funny."
+      "title": "In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives",
+      "link": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
+      "published": "2026-12-04T09:23:43+00:00",
+      "summary": "Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Maine’s Opera Houses Are the Light on Main Street",
-      "link": "https://www.nytimes.com/2026/09/29/arts/music/maine-opera-houses.html",
-      "published": "2026-09-29T14:27:48+00:00",
-      "summary": "With a distinctly American vision of communal life and entertainment, these theaters have survived fires and floods because they were always about more than classical music."
+      "title": "Art Gallery Shows to See in December",
+      "link": "https://www.nytimes.com/2026/12/03/arts/design/art-gallery-shows-to-see-in-december.html",
+      "published": "2026-12-04T13:39:51+00:00",
+      "summary": "This week in Newly Reviewed, Max Lakin covers Fergus Feehily’s knowing, pocket-size pictures and Grace Carney’s fleshy forms."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Dennis Haskins, Mr. Belding on ‘Saved by the Bell,’ Dies at 75",
-      "link": "https://www.nytimes.com/2026/09/29/arts/television/dennis-haskins-dead.html",
-      "published": "2026-09-29T18:26:51+00:00",
-      "summary": "He played the exasperated but well-meaning principal on the popular high school sitcom. He reprised the role in a long-running spinoff."
+      "title": "Stanley Wells Has Died. He Showed Us What Shakespeare Was ‘Really Like.’",
+      "link": "https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html",
+      "published": "2026-12-03T21:34:56+00:00",
+      "summary": "An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Late Night Doesn’t Buy That Xi Was Impressed by Trump’s Helipad",
-      "link": "https://www.nytimes.com/2026/09/29/arts/television/late-night-xi-jinping-white-house-visit.html",
-      "published": "2026-09-29T07:11:33+00:00",
-      "summary": "“Pretty sure he’s not blown away by ‘carved rock in shape of circle,’” Jon Stewart said, noting that China has its own “fully autonomous magnetic levitation train.”"
+      "title": "Review: At Ailey, Both Sides of Luther Vandross’s Book of Love",
+      "link": "https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html",
+      "published": "2026-12-03T18:43:56+00:00",
+      "summary": "Jamar Roberts’s “Power of Love” for Alvin Ailey American Dance Theater is part get on the dance floor, part lonely cry of pain."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Denée Benton and Patina Miller Help Give ‘School Girls’ a Broadway Glow-Up",
-      "link": "https://www.nytimes.com/2026/09/28/theater/school-girls-or-the-african-mean-girls-play-review.html",
-      "published": "2026-09-29T01:30:07+00:00",
-      "summary": "Jocelyn Bioh’s breakthrough 2017 play about cliques and colorism is just as funny — and devastating — with a sharp ensemble and direction by Whitney White."
+      "title": "‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key",
+      "link": "https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html",
+      "published": "2026-12-03T18:57:56+00:00",
+      "summary": "This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "How Phoebe Bridgers’s Phone Ban Changes the Concert Experience",
-      "link": "https://www.nytimes.com/2026/09/28/arts/music/phoebe-bridgers-phone-ban-lost-weekend-tour.html",
-      "published": "2026-09-29T15:05:22+00:00",
-      "summary": "Phoebe Bridgers banned phones from her tour, forcing — or allowing — fans to be fully present in the moment."
+      "title": "‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo",
+      "link": "https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html",
+      "published": "2026-12-03T17:59:03+00:00",
+      "summary": "The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "With Kennedy Center Closed, National Symphony Starts Life on the Road",
-      "link": "https://www.nytimes.com/2026/09/28/arts/music/national-symphony-carlos-simon-bethesda.html",
-      "published": "2026-09-29T11:53:13+00:00",
-      "summary": "The orchestra, which was to have celebrated its 40th anniversary at the Kennedy Center, started its nomadic season in Bethesda, Md."
+      "title": "‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy",
+      "link": "https://www.nytimes.com/2026/12/03/arts/television/pride-and-prejudice-review-netflix.html",
+      "published": "2026-12-03T17:03:57+00:00",
+      "summary": "Netflix’s new Jane Austen adaptation, starring Emma Corrin and Jack Lowden, is a refreshing take on a familiar favorite."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "After a Career Reshaping the Museum of Modern Art, Its Influential Curator Steps Down",
-      "link": "https://www.nytimes.com/2026/09/28/arts/design/moma-ann-tempkin-curator-duchamp-jasper-johns-retire.html",
-      "published": "2026-09-28T14:00:09+00:00",
-      "summary": "Ann Temkin, head of MoMA’s  painting and sculpture department, will transition to a new role for the museum’s 100th anniversary."
+      "title": "Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors",
+      "link": "https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html",
+      "published": "2026-12-03T15:57:53+00:00",
+      "summary": "The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "26 New Books to Read in October: Barbara Kingsolver, Bonnie Garmus, Stephen Graham Jones and More",
-      "link": "https://www.nytimes.com/2026/09/28/books/new-books-october.html",
-      "published": "2026-09-28T09:03:26+00:00",
-      "summary": "Novels by Barbara Kingsolver, Imbolo Mbue and Stephen Graham Jones; biographies of Larry David and Frank Capra; spooky season horror; and more."
+      "title": "Smithsonian Names New Director of African American History Museum",
+      "link": "https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-history-museum-director-shanita-brackett.html",
+      "published": "2026-12-04T20:32:43+00:00",
+      "summary": "The Smithsonian appointed Shanita Brackett, its acting director, to fill a prominent vacancy as the Trump administration continues to pressure the larger institution."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "At U.C.L.A., a Bollywood Dance Team Like ‘Best of the Best’",
-      "link": "https://www.nytimes.com/2026/09/28/arts/bonding-and-battling-the-college-life-of-a-bollywood-dance-team.html",
-      "published": "2026-09-29T20:46:04+00:00",
-      "summary": "“For a lot of South Asians, dance is the way we connect,” said a member of the U.C.L.A. team Nashaa. Our photographer captured glimpses of the team last year, from audition to competitions."
+      "title": "Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical",
+      "link": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
+      "published": "2026-12-03T15:48:33+00:00",
+      "summary": "An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "‘Showgirls’: The Gratuitous, Surreal Bomb That Was Maybe Brilliant",
-      "link": "https://www.nytimes.com/2026/09/28/movies/showgirls-elizabeth-berkley-verhoeven.html",
-      "published": "2026-09-29T15:07:49+00:00",
-      "summary": "The reception to Paul Verhoeven’s lurid 1995 melodrama starring Elizabeth Berkley, Kyle MacLachlan and Gina Gershon was humiliating, but it’s since become a thought-provoking camp favorite."
+      "title": "‘November 1963’ Review: What if the Mob Helped Oswald?",
+      "link": "https://www.nytimes.com/2026/12/03/movies/november-1963-review.html",
+      "published": "2026-12-03T13:00:06+00:00",
+      "summary": "John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Here’s What Fans Paid for Harry Styles Tickets at M.S.G.",
-      "link": "https://www.nytimes.com/2026/09/28/arts/music/harry-styles-msg-ticket-prices-affordability.html",
-      "published": "2026-09-28T16:42:59+00:00",
-      "summary": "We talked to 34 concertgoers about the time, money and effort they spent getting tickets for the star’s New York City residency."
+      "title": "Best TV Shows of 2026",
+      "link": "https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html",
+      "published": "2026-12-03T15:24:19+00:00",
+      "summary": "Our television critics on the best shows of the year."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "Watch Rinko Kikuchi Dance in ‘Ha-Chan, Shake Your Booty!’",
-      "link": "https://www.nytimes.com/2026/09/28/movies/rinko-kikuchi-interview-ha-chan-shake-your-booty.html",
-      "published": "2026-09-28T09:00:54+00:00",
-      "summary": "Kikuchi and the film’s director, Josef Kubota Wladyka, break down five key dance sequences from the film."
+      "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
+      "link": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
+      "published": "2026-12-04T09:25:30+00:00",
+      "summary": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine."
     },
     {
       "source_feed": "NYT Arts",
-      "title": "How ‘Glee’ Made Musical Theater Cool",
-      "link": "https://www.nytimes.com/2026/09/28/theater/glee-musical-theater-broadway.html",
-      "published": "2026-09-28T16:31:05+00:00",
-      "summary": "The TV series, our critic writes, gave us a slew of talented stage performers and used pop songs to help turn musical theater into mass entertainment."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "‘Ghost Adventures,’ and 7 More Shows to Watch on TV This Week",
-      "link": "https://www.nytimes.com/2026/09/28/arts/television/ghost-adventures-east-of-eden-tv.html",
-      "published": "2026-09-28T05:00:05+00:00",
-      "summary": "The paranormal investigation series returns, and the 1952 John Steinbeck novel “East of Eden” comes to small screens."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "Best and Worst Moments of the 2026 MTV VMAs",
-      "link": "https://www.nytimes.com/2026/09/27/arts/music/vmas-best-worst-moments.html",
-      "published": "2026-09-28T16:18:53+00:00",
-      "summary": "Madonna ruled on Sunday night as the ceremony tried to recall VMAs of the past."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "‘Lanterns’ Season 1, Episode 7 Recap: Unboxing",
-      "link": "https://www.nytimes.com/2026/09/27/arts/television/lanterns-recap-season-1-episode-7.html",
-      "published": "2026-09-28T17:01:33+00:00",
-      "summary": "This week’s installment dove deeper into Hal’s past, revealing a lot of half-buried trauma."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "Strike at Cleveland Orchestra Ends as Musicians Agree to a Deal",
-      "link": "https://www.nytimes.com/2026/09/27/arts/music/cleveland-orchestra-strike-deal.html",
-      "published": "2026-09-28T15:37:14+00:00",
-      "summary": "What was the second recent strike at a prestigious music institution had jeopardized a European tour. But “the musicians are packing their trunks,” one union rep said."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "The Mighty Sparrow, Trinidadian Titan of Calypso, Is Dead at 91",
-      "link": "https://www.nytimes.com/2026/09/27/arts/music/the-mighty-sparrow-dead.html",
-      "published": "2026-09-27T21:59:29+00:00",
-      "summary": "He was sometimes described as the last of the true calypso singers. But in fact he simultaneously preserved calypso tradition and invented it anew."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "Neil Patrick Harris to Star in ‘Damn Yankees’ Revival on Broadway",
-      "link": "https://www.nytimes.com/2026/09/27/theater/damn-yankees-broadway-neil-patrick-harris.html",
-      "published": "2026-09-27T20:08:39+00:00",
-      "summary": "The Tony- and Emmy-winning actor will portray the Devil in a new production of the 1955 musical, performing alongside Julianne Hough and Austin Scott."
-    },
-    {
-      "source_feed": "NYT Arts",
-      "title": "‘S.N.L.’ Season Premiere: Buckets of Rain, With Jalen Brunson Reigning",
-      "link": "https://www.nytimes.com/2026/09/27/arts/television/snl-season-52-premiere-jalen-brunson-mamdani.html",
-      "published": "2026-09-27T13:06:03+00:00",
-      "summary": "Brunson, captain of the N.B.A. champion New York Knicks, hosted a “Saturday Night Live” show that satirized President Trump’s recent visit to Mayor Zohran Mamdani."
+      "title": "‘14th’ Review: Forging a Multiracial Democracy",
+      "link": "https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html",
+      "published": "2026-12-03T16:25:59+00:00",
+      "summary": "Ava DuVernay’s documentary makes a timely argument about the Constitutional amendment that put the “we” in “We the People.”"
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "A la Maison Poincaré, de l’abstraction mathématique à l’approche artistique",
-      "link": "https://www.lemonde.fr/sciences/article/2026/10/01/a-la-maison-poincare-de-l-abstraction-mathematique-a-l-approche-artistique_6786489_1650684.html",
-      "published": "2026-10-01T09:30:12+00:00",
-      "summary": "A Paris, l’exposition « Abstraction en couleurs » invite à se confronter aux mystères des modèles mathématiques de la collection de l’Institut Henri-Poincaré grâce au travail photographique de deux artistes suisses, Zoë Meyer et Lena Amuat."
+      "title": "« GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se retrouver sur le Centre auto d’Emilio ? »",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html",
+      "published": "2026-12-07T09:30:09+00:00",
+      "summary": "Entre Rockstar Games et Netflix, régulièrement, le piège géopolitique se referme sur les géants du divertissement. Le drapeau taïwanais qui apparaît sur la devanture d’un garage dans le jeu vidéo phénomène a provoqué la réaction de chaînes d’Etat en Chine, constate Isabelle Chaperon, chroniqueuse au…"
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Alan Lucien Oyen, chorégraphe et metteur en scène : « J’admire Antigone, comme j’admire Jeanne d’Arc et Greta Thunberg »",
-      "link": "https://www.lemonde.fr/culture/article/2026/10/01/alan-lucien-oyen-choregraphe-et-metteur-en-scene-j-admire-antigone-comme-j-admire-jeanne-d-arc-et-greta-thunberg_6786447_3246.html",
-      "published": "2026-10-01T04:30:15+00:00",
-      "summary": "Au Théâtre de la Ville, à Paris, l’artiste norvégien livre une version entre danse et théâtre de la pièce de Sophocle. Dans un entretien au « Monde », il la juge « incroyablement pertinente » pour sa façon de questionner l’abus d’autoritarisme."
+      "title": "Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images",
+      "link": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
+      "published": "2026-12-07T06:28:25+00:00",
+      "summary": "Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Notre sélection de livres cette semaine :  « Mission de l’ombre », « Je change de nom », « Esclaves à Paris »…",
-      "link": "https://www.lemonde.fr/livres/article/2026/10/01/notre-selection-de-livres-cette-semaine-mission-de-l-ombre-je-change-de-nom-esclaves-a-paris_6786442_3260.html",
-      "published": "2026-10-01T04:00:41+00:00",
-      "summary": "Chaque jeudi, la rédaction du « Monde des livres » vous propose ses choix littéraires. Aujourd’hui, notamment, un vrai-faux polar avec un « Al Capone du fromage », signé par l’écrivain américain Thomas Pynchon."
+      "title": "Vitraux de Notre-Dame de Paris : « Réduire la culture à une patrimonialisation figée est un contresens terrible fait à notre histoire culturelle »",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/06/vitraux-de-notre-dame-de-paris-reduire-la-culture-a-une-patrimonialisation-figee-est-un-contresens-terrible-fait-a-notre-histoire-culturelle_6818843_3232.html",
+      "published": "2026-12-06T17:00:19+00:00",
+      "summary": "La controverse autour des œuvres de l’artiste Claire Tabouret pour les verrières de la cathédrale, inaugurées lundi 7 décembre, est l’occasion de rappeler qu’il n’y a pas de patrimoine sans création, estime l’éditeur et metteur en scène Alexandre Curnier, dans une tribune au « Monde »."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Rachat de Warner Bros : l’accord amiable trouvé entre Paramount Skydance et douze Etats américains validé par une juge",
-      "link": "https://www.lemonde.fr/economie/article/2026/09/30/rachat-de-warner-bros-l-accord-amiable-trouve-entre-paramount-skydance-et-douze-etats-americains-valide-par-une-juge_6786128_3234.html",
-      "published": "2026-09-30T20:57:16+00:00",
-      "summary": "Cette décision met officiellement fin à près de trois mois d’une procédure intentée au début du mois de juillet par ces Etats, pour un risque d’entorse à la concurrence. Celle-ci constituait le dernier obstacle à la création d’un géant du cinéma et de la télévision."
+      "title": "Emmanuelle Haïm, cheffe d’orchestre : « Le vin est comme la musique, il faut rester ouvert à l’inconnu »",
+      "link": "https://www.lemonde.fr/m-styles/article/2026/12/06/emmanuelle-haim-cheffe-d-orchestre-le-vin-est-comme-la-musique-il-faut-rester-ouvert-a-l-inconnu_6818841_4497319.html",
+      "published": "2026-12-06T17:00:09+00:00",
+      "summary": "Grande amatrice de champagne, la musicienne évoque les liens entre dégustation et interprétation, toutes deux empreintes d’authenticité et d’émotion."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Dans ses mémoires, Nicolas de Tavernost, ancien président de M6, continue de ferrailler avec les pouvoirs publics",
-      "link": "https://www.lemonde.fr/idees/article/2026/09/30/dans-ses-memoires-nicolas-de-tavernost-ancien-president-de-m6-continue-de-ferrailler-avec-les-pouvoirs-publics_6786106_3232.html",
-      "published": "2026-09-30T17:00:13+00:00",
-      "summary": "Figure de la télévision privée, Nicolas de Tavernost publie ses mémoires à quelques mois des 40 ans de M6. De « Loft Story » à la fusion manquée avec TF1, l’ancien patron historique du groupe revient longuement sur son combat contre le régulateur."
+      "title": "« Un hiver avec Monet », sur France Inter : Cédric Klapisch invite à entrer dans les tableaux et dans une époque",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/un-hiver-avec-monet-sur-france-inter-cedric-klapisch-invite-a-entrer-dans-les-tableaux-et-dans-une-epoque_6818839_3246.html",
+      "published": "2026-12-06T16:30:08+00:00",
+      "summary": "La biographie sonore du peintre, largement didactique et généreusement personnelle, est une vraie belle surprise."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Avec son album « Cinéma permanent », Jean Felzine se met en scène en folkeur sarcastique",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/avec-son-album-cinema-permanent-jean-felzine-se-met-en-scene-en-folkeur-sarcastique_6786105_3246.html",
-      "published": "2026-09-30T17:00:03+00:00",
-      "summary": "L’ancien meneur du groupe de rock Mustang s’épanouit en solitaire avec un deuxième disque acoustique, cachant sous ses mélodies délicates une plume décapante."
+      "title": "Le parolier Boris Bergman, partenaire de spleen d’Alain Bashung, et les fantômes de son isba montmartroise",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/le-parolier-boris-bergman-partenaire-de-spleen-d-alain-bashung-et-les-fantomes-de-son-isba-montmartrois_6818826_3246.html",
+      "published": "2026-12-06T15:00:09+00:00",
+      "summary": "Le créateur de plus de mille chansons fait visiter son antre sur la butte parisienne. Il vient de sortir une compilation, « C’est la faute à Bashung », album de reprises qui rend hommage au musicien."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "« Verity » : un thriller poussif entre trash, eau de rose et féminisme",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/verity-un-thriller-poussif-entre-trash-eau-de-rose-et-feminisme_6786097_3246.html",
-      "published": "2026-09-30T16:00:20+00:00",
-      "summary": "Malgré la présence d’Anne Hathaway, de Dakota Johnson et de Josh Hartnett, ce film adapté du best seller de Colleen Hoover, reine de la new romance, reste sans relief."
+      "title": "La Monte Young, compositeur américain pionnier du minimalisme, est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/06/la-monte-young-compositeur-americain-pionnier-du-minimalisme-est-mort_6818821_3382.html",
+      "published": "2026-12-06T13:51:37+00:00",
+      "summary": "Ce créateur hors norme, dont l’influence a dépassé le cadre de la musique contemporaine, est mort vendredi, à l’âge de 91 ans."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "« Des policiers à la fac », sur Arte.tv : quand la sociologie donne la parole aux flics",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/des-policiers-a-la-fac-sur-arte-tv-quand-la-sociologie-donne-la-parole-aux-flics_6786092_3246.html",
-      "published": "2026-09-30T15:30:13+00:00",
-      "summary": "Dorothée Prud’homme et Pierre Chassagnieux suivent le parcours d’étudiants issus de la police nationale qui préparent un nouveau diplôme universitaire en sciences sociales."
+      "title": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’offrent une nouvelle jeunesse",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
+      "published": "2026-12-06T13:01:44+00:00",
+      "summary": "Toujours à l’avant-garde des musiques émergentes, le festival rennais, qui s’achève dimanche, a accueilli une myriade d’artistes venus du monde entier et mêlant leurs racines à des influences contemporaines."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "L’humoriste Paul Mirabel se dévoile avec autodérision dans sa série « Paul »",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/l-humoriste-paul-mirabel-se-devoile-avec-autoderision-dans-sa-serie-paul_6786087_3246.html",
-      "published": "2026-09-30T15:00:06+00:00",
-      "summary": "Coécrite avec Mourad Winter, Johan Gromb et Nathanael Munnich, cette série en six épisodes est nourrie d’anecdotes réelles vécues par le faux flegmatique."
+      "title": "Au Musée Cernuschi, sur les traces de l’élite lettrée coréenne du XVIIᵉ au XIXᵉ siècle",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/au-musee-cernuschi-sur-les-traces-de-l-elite-lettree-coreenne-du-xvii-au-xix-siecle_6818793_3246.html",
+      "published": "2026-12-06T09:00:10+00:00",
+      "summary": "Une exposition présentée au Musée Cernuschi, à Paris, illustre les mœurs et l’esthétique de l’élite intellectuelle et artistique de la période Choson."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "William Marx, professeur au Collège de France : « Nous entrons peut-être dans une période où la littérature sera produite en grande partie par des machines, pour des machines »",
-      "link": "https://www.lemonde.fr/idees/article/2026/09/30/william-marx-professeur-au-college-de-france-nous-entrons-peut-etre-dans-une-periode-ou-la-litterature-sera-produite-en-grande-partie-par-des-machines-pour-des-machines_6786044_3232.html",
-      "published": "2026-09-30T10:20:50+00:00",
-      "summary": "L’intelligence artificielle bouleverse le monde littéraire alors que la tendance est aux textes sincères et rares. Dans ce contexte, le cas de Thélyson Orélien était voué à faire polémique, analyse l’historien de la littérature dans une tribune au « Monde »."
+      "title": "La face cachée des « Misérables », la comédie musicale jouée au Théâtre du Châtelet, à Paris",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
+      "published": "2026-12-06T05:30:05+00:00",
+      "summary": "Dans la salle parisienne où se donne la comédie musicale adaptée du roman de Victor Hugo, le public ignore qu’un ballet fou s’agite derrière les rideaux. Plongée dans les coulisses d’un spectacle qui n’existerait pas sans les équipes de la maison."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Mighty Sparrow, légende du calypso, est mort à l’âge de 91 ans",
-      "link": "https://www.lemonde.fr/musiques/article/2026/09/30/mighty-sparrow-legende-du-calypso-est-mort-a-l-age-de-91-ans_6786041_1654986.html",
-      "published": "2026-09-30T10:09:37+00:00",
-      "summary": "Révélé par le tube « Jean and Dinah », en 1956, le « roi mondial du calypso » a enregistré des centaines de chansons au cours d’une carrière qui s’est étendue sur six décennies."
+      "title": "Pretty Yende, chanteuse lyrique : « Sans ma voix, je n’aurais jamais pu avoir une vie aussi riche »",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/pretty-yende-chanteuse-lyrique-sans-ma-voix-je-n-aurais-jamais-pu-avoir-une-vie-aussi-riche_6818772_3246.html",
+      "published": "2026-12-06T05:00:06+00:00",
+      "summary": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. La soprano sud-africaine revient sur sa découverte fortuite de l’opéra grâce à une publicité télévisée."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Pour un théâtre de guerre, trois metteuses en scène lèvent des armées de mots",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/pour-un-theatre-de-guerre-audrey-bonnet-ruth-rosenthal-elina-kulikova-levent-des-armees-de-mots_6786029_3246.html",
-      "published": "2026-09-30T08:30:02+00:00",
-      "summary": "Chacune à sa façon, Audrey Bonnet, Ruth Rosenthal et Elina Kulikova évoquent les drames subis par les victimes du terrorisme sur le sol français, la Russie de Vladimir Poutine envahisssant l’Ukraine et le conflit israélo-palestinien."
+      "title": "Le phénomène « Los Javis », réalisateurs de « La bola negra », de Cannes à Hollywood",
+      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
+      "published": "2026-12-06T04:00:16+00:00",
+      "summary": "Leur deuxième long-métrage, prix de la mise en scène à Cannes, fait un carton au box-office ibérique. Avec cette histoire d’amour homosexuelle pendant la guerre civile espagnole, les flamboyants réalisateurs espagnols mettent un peu de baume au cœur à l’Espagne progressiste, secouée par la montée de…"
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "A La Cinémathèque française, Paul Grimault, magicien du film « Le Roi et l’Oiseau », fait son entrée dans le nouveau Musée Méliès",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/a-la-cinematheque-francaise-paul-grimault-magicien-du-film-le-roi-et-l-oiseau-inaugure-le-nouveau-musee-melies_6786017_3246.html",
-      "published": "2026-09-30T07:30:00+00:00",
-      "summary": "Après sa rénovation, le lieu expose une dizaine de pièces issues de la fabrication de ce chef-d’œuvre du cinéma d’animation français, sorti en salle en 1980."
+      "title": "Les 25 BD, mangas et comics préférés des critiques du « Monde » en 2026",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/06/les-25-bd-mangas-et-comics-preferes-des-critiques-du-monde-en-2026_6818763_3246.html",
+      "published": "2026-12-06T04:00:03+00:00",
+      "summary": "Ode à la nature, mondes cruels, moments d’adolescence, chroniques familiale ou politique… Des ouvrages pour tous les goûts sont à offrir sans modération."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "« Laponie » au Théâtre de la Renaissance, à Paris : un réveillon de Noël, avec François-Xavier Demaison, qui reste sur l’estomac",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/30/au-theatre-de-la-renaissance-a-paris-laponie-un-reveillon-de-noel-qui-reste-sur-l-estomac_6786016_3246.html",
-      "published": "2026-09-30T07:00:09+00:00",
-      "summary": "Huis clos domestique qui dérape, le nouveau spectacle du duo de la pièce « Le Prénom », Alexandre de La Patellière et Matthieu Delaporte, déçoit, desservi par une écriture poussive et des personnages sans surprise."
+      "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+      "link": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
+      "published": "2026-12-06T02:44:53+00:00",
+      "summary": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site Telethon.fr. C’est en 2006 que le compteur avait atteint son record, avec plus de 106 millions d’euros collectés."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Les films à l’affiche : « Notre salut », « Digger », « Mémoire de fille », « Un hiver russe »…",
-      "link": "https://www.lemonde.fr/cinema/article/2026/09/30/les-films-a-l-affiche-notre-salut-digger-memoire-de-fille-un-hiver-russe_6785758_3476.html",
-      "published": "2026-09-29T22:30:01+00:00",
-      "summary": "Chaque mercredi dans La Matinale, les journalistes cinéma du « Monde » livrent leurs critiques des films à découvrir en salle. Aujourd’hui, notamment, la farce apocalyptique d’Alejandro Gonzalez Iñarritu, dans laquelle il se livre à un rude jeu de massacre."
+      "title": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html",
+      "published": "2026-12-05T16:30:03+00:00",
+      "summary": "Deux ans après la chute de Bachar Al-Assad, rencontre avec les acteurs du cinéma et de l’audiovisuel qui, à l’image de la société syrienne, affrontent le passé pour le dépasser."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Dans « Notre salut », Swann Arlaud dans la peau d’un petit fonctionnaire zélé du régime de Vichy",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/29/dans-notre-salut-swann-arlaud-dans-la-peau-d-un-petit-fonctionnaire-zele-du-regime-de-vichy_6785674_3246.html",
-      "published": "2026-09-29T17:00:10+00:00",
-      "summary": "Pour son deuxième long-métrage, Emmanuel Marre a puisé dans les archives familiales et raconte l’histoire de son arrière-grand-père compromis dans le pétainisme."
+      "title": "La Rumeur affronte les désordres intérieurs et extérieurs dans l’album « Vous allez adorer » : « Les gens ont la société qu’ils méritent »",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html",
+      "published": "2026-12-05T15:00:06+00:00",
+      "summary": "Dans une nouvelle production réussie, les musiciens les plus politiques de la scène rap croisent leurs rimes avec les notes du pianiste canadien Chilly Gonzales. « Le Monde » est allé à leur rencontre."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "« Digger », d’Alejandro Gonzalez Iñarritu : Tom Cruise en vieillard misanthrope et obscène",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/29/digger-d-alejandro-gonzalez-inarritu-tom-cruise-en-vieillard-misanthrope-et-obscene_6785664_3246.html",
-      "published": "2026-09-29T16:30:03+00:00",
-      "summary": "Le réalisateur mexicain livre une farce apocalyptique en même temps qu’une charge anti-MAGA d’une verte crudité."
+      "title": "Pawel Pawlikowski, réalisateur de « Fatherland » et explorateur de mondes enfuis",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/05/pawel-pawlikowski-realisateur-de-fatherland-et-explorateur-de-mondes-enfuis_6818559_3246.html",
+      "published": "2026-12-05T13:00:17+00:00",
+      "summary": "Le cinéaste polonais, qui retrace, en noir et blanc, le voyage de l’écrivain Thomas Mann en 1949 dans l’Allemagne divisée, se sent chez lui dans le passé."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Art contemporain d’Afrique : à Paris, Hervé Yamguen explore nos « géographies intimes »",
-      "link": "https://www.lemonde.fr/afrique/article/2026/09/29/art-contemporain-d-afrique-a-paris-herve-yamguen-explore-nos-geographies-intimes_6785658_3212.html",
-      "published": "2026-09-29T16:00:34+00:00",
-      "summary": "L’artiste camerounais présente ses dernières œuvres dans la galerie Afikaris, située dans le 3ᵉ arrondissement de la capitale. Au menu de l’exposition, des peintures, dessins, sculptures et masques, reflets de ses vibrations intérieures. Jusqu’au 31 octobre."
+      "title": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+      "published": "2026-12-05T11:42:51+00:00",
+      "summary": "Le président de la République lui a rendu hommage samedi, saluant sa « direction flamboyante » des orchestres et opéras de Paris, Strasbourg et encore Bordeaux."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "Quelques œuvres d’Hervé Yamguen",
-      "link": "https://www.lemonde.fr/afrique/portfolio/2026/09/29/quelques-uvres-d-herve-yamguen_6785656_3212.html",
-      "published": "2026-09-29T16:00:20+00:00",
-      "summary": "L’artiste camerounais présente ses dernières réalisations à la galerie Afikaris, à Paris. Au menu de l’exposition « Nos géographies intimes » : peintures, dessins, sculptures et masques. Jusqu’au 31 octobre."
+      "title": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
+      "link": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
+      "published": "2026-12-05T11:02:45+00:00",
+      "summary": "La personnalité préférée des Français est intervenue en visioconférence, vendredi soir sur France 3, pour saluer Patrick Fiori, parrain de cette 40ᵉ édition, et offrir à la tombola le Grammy Award qu’il a reçu en 1997 pour un album de Céline Dion."
     },
     {
       "source_feed": "Le Monde (Culture)",
-      "title": "« Mémoire de fille » : une relecture féministe, par Judith Godrèche, du livre d’Annie Ernaux",
-      "link": "https://www.lemonde.fr/culture/article/2026/09/29/memoire-de-fille-une-relecture-feministe-par-judith-godreche-du-livre-d-annie-ernaux_6785655_3246.html",
-      "published": "2026-09-29T16:00:16+00:00",
-      "summary": "Tess Barthélemy, fille de l’actrice et réalisatrice, incarne l’écrivaine dans une adaptation un peu trop cérébrale du roman."
+      "title": "Julien Elie, réalisateur des « Horizons disparus » : « Le ciel n’est plus celui que j’ai connu, gamin »",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/05/julien-elie-realisateur-des-horizons-disparus-le-ciel-n-est-plus-celui-que-j-ai-connu-gamin_6818548_3246.html",
+      "published": "2026-12-05T11:00:01+00:00",
+      "summary": "Le réalisateur canadien a filmé au Texas la lente disparition du petit village de Boca Chica au profit de la « Starbase » de SpaceX. Il raconte les difficultés du tournage et sa prise de conscience de la colonisation du ciel par les satellites."
     }
   ]
 }
