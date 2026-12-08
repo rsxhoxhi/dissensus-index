@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 734
  },
  "cases": [
   {
@@ -7364,6 +7364,42 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-103-E",
+   "entry_id": "103-E",
+   "seq": 825,
+   "title": "Palestine Uprooted: CMHR chief executive Isha Khan to resign amid board rift over Nakba exhibition",
+   "artist": "Multiple (Palestinian Canadian artists, video testimonies, photography)",
+   "institution": "Canadian Museum for Human Rights, Winnipeg, Manitoba",
+   "country": "Canada",
+   "governance_type": "Democracy",
+   "date_controversy": "Resignation announced December 3, 2026; effective December 31, 2026",
+   "date_discovered": "2026-12-08",
+   "sort_date": "2026-12-03",
+   "description": "Al Jazeera reported that Isha Khan, chief executive of the Canadian Museum for Human Rights (CMHR), announced on December 3, 2026 that she will resign, effective December 31, after what she described as a breakdown in her relationship with the museum's board following the dispute over its exhibition Palestine Uprooted: Nakba Past and Present (ACI-103). Khan, appointed in 2020 and the first woman and first person of colour to lead the federal Crown corporation, wrote to staff that she was disappointed the exhibition “was the subject of so much conjecture and discord at the board table and in the media.” Jewish Canadian organisations including the Centre for Israel and Jewish Affairs (CIJA) had said the museum did not meaningfully consult Jewish groups and that the exhibition gave an incomplete account of the history; CIJA's chief executive, Noah Shack, said, per Al Jazeera, that Khan's departure was a chance to rebuild public trust. Defenders, including Ramsey Zeid of the Canadian Palestinian Association of Manitoba and the museum's advisory board, said Khan had faced sustained and organised pressure. Marc Miller, the minister of Canadian identity and culture, thanked Khan for her service.",
+   "outcome": "Khan will step down at the end of 2026; the museum has said it will search for a new chief executive, and the exhibition has remained on display without alteration (ACI-103). [FOLLOW-UP PENDING: the appointment of a new CEO and any change to the exhibition or the museum's direction under new leadership.]",
+   "tags": [
+    "Institutional crisis",
+    "Community objection",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "source": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash",
+   "additional_sources": [],
+   "themes": [
+    3,
+    4,
+    5
+   ],
+   "notes": "Sub-entry of ACI-103 (Palestine Uprooted, CMHR). Development: the museum's chief executive resigns amid a board rift over the exhibition, following trustee Mark Berlin's June 2026 resignation (ACI-103) and the Asper family's funding pause (ACI-103-D). Describe-don't-judge: the Index records the resignation and the stated positions -- the critics' consultation/accuracy objections and the defenders' pressure account -- attributed to the parties per Al Jazeera, none adopted as the Index's own view; Al Jazeera's own characterisation of the Nakba is not carried into the Index's voice. Reference source Al Jazeera (full text); Khan quote verbatim from Al Jazeera. Single-source English entry, flagged for enrichment with Canadian outlets (CBC, CTV, The Globe and Mail) on the relevant trawl. Themes inherited from parent.",
+   "interested_parties": "Isha Khan (outgoing CMHR CEO); CMHR board of trustees; Centre for Israel and Jewish Affairs (Noah Shack); Canadian Palestinian Association of Manitoba (Ramsey Zeid); Marc Miller (Minister of Canadian Identity and Culture)",
+   "coverage_geography": "Canada, International",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-102",
    "entry_id": "102",
    "seq": 226,
@@ -12093,6 +12129,45 @@
    ],
    "notes": "Backfill sub-entry of ACI-050 (CLAUDE.md sec 13), dated to the bill's introduction and the Post's same-day report (Jonathan Edwards & Dan Diamond, 4 Dec 2025; maintainer-supplied full text, logged 'maintainer'/'success'). The Post is the reference source for the news event, Blumenthal's quotes (verbatim) and the White House and preservationist positions. The bill's provisions, sponsor, introduction date and referral follow the primary bill text (GovInfo HTML, fetched in full) per CLAUDE.md sec 8: the Post summarized them as an NCPC demolition trigger, congressional authorization for private funds, 'other restrictions' and injunctions by members of Congress; the text adds the NCPC-approval / 60-day joint-resolution-of-disapproval regime and gives standing to the NCPC, its members and either House as well, before a three-judge panel with direct Supreme Court appeal. Status check 2026-09-28 (private, not cited publicly): the congressional bill-status record (GovInfo BILLSTATUS, machine-readable XML: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3361.xml) shows 0 cosponsors and the 4 Dec 2025 referral as the latest action as of its 2026-09-08 update. It is not linked in the entry because it is raw XML, and congress.gov's human-readable page is 403 to the scan's tools; re-check status on the follow-up sweep. Blumenthal's press release was seen only as a search result and is not cited. govinfo.gov added to check_provenance DOMAIN_TO_OUTLET. Cross-refs: ACI-050-L (same Post article: the architect change); ACI-050-B and ACI-050-E (Senate $1B provision and the congressional-authorization strategy); ACI-050-H and ACI-050-J (litigation over whether the project needs Congress's approval). [FOLLOW-UP PENDING: committee action, cosponsors or vote on S. 3361.]",
    "interested_parties": "Sen. Richard Blumenthal (D-Conn.; sponsor); Senate Committee on Environment and Public Works; National Capital Planning Commission; White House; historic preservationists",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-050-R",
+   "entry_id": "050-R",
+   "seq": 824,
+   "title": "White House ballroom: public money, including a $300m TikTok settlement, funds DC projects, NYT reports",
+   "artist": "N/A",
+   "institution": "White House (East Wing site), Washington, DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Reporting published December 6-7, 2026 (The New York Times)",
+   "date_discovered": "2026-12-08",
+   "sort_date": "2026-12-07",
+   "description": "The New York Times reported on December 6-7, 2026 that the Trump administration has financed its remake of official Washington -- including the White House ballroom (ACI-050) and the proposed triumphal arch (ACI-038) -- with public money and funds from legal settlements rather than solely the private donations the White House has cited, and that a $300 million settlement paid by TikTok was directed toward the projects, drawing on revenue streams the Times characterised as increasingly hard to track. The reporting speaks to the undisclosed $300 million boost to the account funding the ballroom and arch recorded at ACI-050-Q. Earlier reporting by Scripps News and CBS News had documented taxpayer money flowing to the projects, including transfers from the US Secret Service budget to the ballroom and a National Endowment for the Humanities allocation toward the arch.",
+   "outcome": "The funds behind the DC projects the White House has described as privately financed are now reported to include public money and legal-settlement revenue. [FOLLOW-UP PENDING: a full public accounting of the account funding the ballroom (ACI-050) and arch (ACI-038), and any congressional or legal response to the use of settlement and appropriated funds.]",
+   "tags": [
+    "Funding dispute",
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "New York Times",
+    "Scripps News",
+    "CBS News"
+   ],
+   "source": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
+   "additional_sources": [
+    "https://www.scrippsnews.com/politics/the-president/us-taxpayers-set-to-provide-millions-for-trumps-beautification-efforts-in-dc",
+    "https://www.cbsnews.com/news/trump-dc-reflecting-pool-renovation-white-house-ballroom-triumphal-arch/"
+   ],
+   "themes": [
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-050 (White House ballroom / East Wing). Development on the funding thread: reporting identifies public money and legal-settlement revenue -- including a $300m TikTok settlement -- behind the DC projects the White House has described as privately funded, responsive to the undisclosed $300m boost at ACI-050-Q. Thin/metadata grade: drafted from NYT Article Search API abstracts (metadata only; the NYT body is paywalled) for the December 6-7 reveal, corroborated by Scripps News and CBS News search results documenting taxpayer transfers (Secret Service budget to the ballroom; NEH to the arch). No direct quotations used. Cross-ref ACI-038 (arch) and ACI-050-Q. Flagged for full-text enrichment from the NYT article on a subscription read. Domain scrippsnews.com added to check_provenance DOMAIN_TO_OUTLET this run. NB: ACI-050-Q sits in an unmerged backlog PR, not on origin/main, so its follow-up flag cannot be cleared on this branch -- reconcile at merge.",
+   "interested_parties": "Trump administration; White House Office of Management and Budget; US Secret Service; National Endowment for the Humanities; TikTok",
    "coverage_geography": "US",
    "follow_up_pending": true
   },
@@ -23915,6 +23990,72 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-510",
+   "entry_id": "510",
+   "seq": 826,
+   "title": "Nan Goldin disputes Southbank Centre disclaimer placed beside her Gaza film at the Hayward Gallery",
+   "artist": "Nan Goldin",
+   "institution": "Hayward Gallery / Southbank Centre, London",
+   "country": "United Kingdom",
+   "governance_type": "Democracy",
+   "date_controversy": "Dispute reported December 4, 2026 (exhibition opened late November 2026)",
+   "date_discovered": "2026-12-08",
+   "sort_date": "2026-12-04",
+   "description": "ArtReview reported that Nan Goldin objected to a disclaimer the Southbank Centre placed outside the screening room showing her film Gaza: Notes on a Genocide, part of her Hayward Gallery exhibition You Never Did Anything Wrong in London. The notice warns that the film contains graphic images documenting the human impact of the conflict in Gaza, gives a 15+ age guidance and advises viewer discretion, and states that the views expressed are those of the artist and contributors and not those of the Southbank Centre, which it says supports open cultural dialogue. Goldin, quoted by ArtReview, called the disclaimer “outrageous and unnecessary” and said everything in the film is fact rather than opinion; she said the work had been “pushed to the side and behind a wall to make it less noticeable – almost like a peep show,” shown in a small curtained screening room on the gallery's second floor, and that she had had to push hard to have it included. ArtReview reported that the Southbank Centre's chief executive, Elaine Bedell, said in a statement that the centre supports artists' freedom of expression and had consulted Goldin and her team to ensure it followed well-established due diligence and safeguarding processes.",
+   "outcome": "The film remained on display within the exhibition with the disclaimer in place, while the artist and the institution publicly disagreed over the notice and the work's placement. [FOLLOW-UP PENDING: whether the Southbank Centre alters or removes the disclaimer or changes the film's placement, and the run of the exhibition.]",
+   "tags": [
+    "Censorship",
+    "Political art",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "ArtReview"
+   ],
+   "source": "https://artreview.com/news-nan-goldin-calls-hayward-gallerys-disclaimer-about-gaza-film-outrageous-and-unnecessary/",
+   "additional_sources": [],
+   "themes": [
+    2,
+    3,
+    4
+   ],
+   "notes": "New parent. Southbank Centre / Hayward Gallery, London -- same institution as the Misan Harriman affair (ACI-086), but a distinct controversy. Contested claim over the conditions of display: the artist objects to an institutional disclaimer and to the placement of a politically charged film; the institution frames the notice as safeguarding and due diligence. Describe-don't-judge: the disclaimer's wording, Goldin's objections, and Bedell's response are all attributed per ArtReview; the Index takes no position on the film's content or the Gaza conflict. Drafted narrowly from ArtReview (full text); Goldin quotes verbatim as carried by ArtReview (which relays Guardian reporting). Single-source entry, flagged for enrichment (The Guardian, The Art Newspaper). The tag 'Censorship' is flagged for review -- the work was not removed; the dispute concerns a disclaimer and placement rather than suppression. Cross-ref ACI-086 (Southbank Centre).",
+   "interested_parties": "Nan Goldin; Southbank Centre (chief executive Elaine Bedell); Hayward Gallery",
+   "coverage_geography": "UK, US, International",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-511",
+   "entry_id": "511",
+   "seq": 827,
+   "title": "Guido Reni painting scratched with a key at Bologna's Pinacoteca Nazionale",
+   "artist": "Guido Reni",
+   "institution": "Pinacoteca Nazionale di Bologna",
+   "country": "Italy",
+   "governance_type": "Democracy",
+   "date_controversy": "December 6, 2026",
+   "date_discovered": "2026-12-08",
+   "sort_date": "2026-12-06",
+   "description": "Quotidiano Nazionale reported that on Sunday, December 6, 2026, a man scratched Guido Reni's oil-on-copper painting San Francesco consolato da un angelo musicante (St Francis Comforted by a Music-Playing Angel, 1606-1607) with a key at the Pinacoteca Nazionale di Bologna, where it was on display in the exhibition San Francesco e Bologna tra Cinque e Seicento. According to the paper, museum guards noticed the man, followed him through the galleries and stopped him after he marked the painting in an area without faces using the key of a visitor locker; the damage was still being assessed, and the museum said the work would need restoration, with its director, Luigi Gallo, saying it could be restored quickly and returned to display. The man, described as a 29-year-old Moroccan national and legal resident of Italy with prior convictions, told guards he had been trying to clean what he took to be a stain, an account the paper reported as his own. The museum alerted the Carabinieri, who took him into custody; the duty prosecutor ordered that he be charged with damaging cultural property but not detained. The incident occurred on a free-admission day, for which the paper gave visitor figures of about 1,000 and, elsewhere, over 1,800. The culture undersecretary, Lucia Borgonzoni, praised the guards and questioned the decision not to arrest him.",
+   "outcome": "The painting was marked but is reported restorable and expected to return to display; the suspect was charged with damaging cultural property and released pending proceedings. [FOLLOW-UP PENDING: the extent of damage confirmed after assessment, the restoration, and the outcome of any prosecution.]",
+   "tags": [
+    "Vandalism"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "Quotidiano Nazionale"
+   ],
+   "source": "https://www.quotidiano.net/cronaca/sfregio-alla-pinacoteca-bznsk6b5",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent. Vandalism of a recognised Old Master (Guido Reni, 1606-1607) in a national gallery. Logged under Vandalism rather than the Cultural-property-destruction umbrella: the reported damage is a key-scratch in an area without faces, said to be restorable quickly, not serious destruction (CLAUDE.md §4 cluster discipline -- the umbrella's floor is serious damage). No ideological motive is established; the suspect's stated account (attempting to clean a perceived stain) is reported as his own claim, so no Iconoclasm tag. Describe-don't-judge: the suspect's nationality and record and the undersecretary's criticism of the no-arrest decision are reported as facts attributed to Quotidiano Nazionale, with no inference drawn. Drafted narrowly from Quotidiano Nazionale (full text); single-source, with English pickup in ARTnews (fetch blocked by the outlet's bot-wall this run, not cited). Domain quotidiano.net added to check_provenance DOMAIN_TO_OUTLET this run.",
+   "interested_parties": "Pinacoteca Nazionale di Bologna (director Luigi Gallo); Carabinieri; Lucia Borgonzoni (culture undersecretary)",
+   "coverage_geography": "Italy, International",
    "follow_up_pending": true
   }
  ]
