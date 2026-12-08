@@ -175,6 +175,8 @@ DOMAIN_TO_OUTLET = {
     "cornyn.senate.gov": "Office of Senator John Cornyn",  # added 2026-09-30 scan (ACI-391-A Reif v. Republic of Austria amicus)
     "biobiochile.cl": "BioBioChile",  # added 2026-10-08 (ACI-411 backfill, 2020 San Francisco de Borja fire)
     "centrolatinoamericanodelvitral.org": "Centro Latinoamericano del Vitral",  # added 2026-10-08 (ACI-411/-A heritage corroboration)
+    "quotidiano.net": "Quotidiano Nazionale",  # added 2026-12-08 scan (ACI-511 Bologna / Guido Reni vandalism)
+    "scrippsnews.com": "Scripps News",  # added 2026-12-08 scan (ACI-050-R DC-projects public funding)
 }
 
 ALIASES = {
