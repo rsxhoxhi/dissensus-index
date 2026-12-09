@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 734
  },
  "cases": [
   {
@@ -14837,6 +14837,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-012-W",
+   "entry_id": "012-W",
+   "seq": 771,
+   "title": "Smithsonian: board replacements submitted to Congress after months of delay",
+   "artist": "N/A",
+   "institution": "Smithsonian Institution; Board of Regents; US Congress",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Reported December 5, 2026",
+   "date_discovered": "2026-12-09",
+   "sort_date": "2026-12-05",
+   "description": "The New York Times reported on December 5, 2026 that the board governing the Smithsonian Institution, which had had several vacancies since the spring, had submitted replacement nominees to Congress, and that the incoming Democratic Congress appeared to have shifted the political landscape around the long-delayed appointments. The Smithsonian's citizen regents are seated by Congress. The development sits within the wider dispute over the Trump administration's pressure on the institution tracked at ACI-012.",
+   "outcome": "Replacement nominees submitted to Congress; seating pending. [FOLLOW-UP PENDING: whether Congress seats the nominees and the composition of the reconstituted Board of Regents.]",
+   "tags": [
+    "Political interference",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html",
+   "additional_sources": [],
+   "themes": [
+    2,
+    4,
+    5
+   ],
+   "notes": "Sub-entry of ACI-012 (Smithsonian governance cluster). THIN / METADATA-GRADE: drafted from the New York Times article's abstract via the NYT API (metadata only; the body is paywalled and was not retrieved), so there are no quotations - enrich from full text on a US trawl day. Cross-ref ACI-012-U and -V (the leaked 'Renewal Plan').",
+   "interested_parties": "Smithsonian Board of Regents; US Congress",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-011",
    "entry_id": "011",
    "seq": 10,
@@ -17045,6 +17080,43 @@
    "notes": "Sub-entry of ACI-038; follows ACI-038-R (Sept 9, administration targets November for final approval) and the excavation litigation at ACI-038-Q. THIN / SNIPPET-GRADE: drafted from search-result snippets of NBC News, NPR, and The Washington Post; direct fetches of NPR and Axios were blocked this run, so there is no full-text retrieval and no quotations. Enrich on a US-local trawl day.",
    "interested_parties": "President Trump; Interior Secretary Doug Burgum; Rep. Don Beyer; Vietnam veterans plaintiffs (see ACI-038-R)",
    "coverage_geography": "US, Europe",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-038-AA",
+   "entry_id": "038-AA",
+   "seq": 772,
+   "title": "Trump Triumphal Arch: administration appeals Chutkan injunction to DC Circuit",
+   "artist": "N/A",
+   "institution": "Memorial Circle, Arlington Memorial Bridge approach, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Notice of appeal filed December 4, 2026",
+   "date_discovered": "2026-12-09",
+   "sort_date": "2026-12-04",
+   "description": "A day after US District Judge Tanya S. Chutkan issued a preliminary injunction on December 3, 2026 blocking construction of the roughly 250-foot triumphal arch at Memorial Circle (ACI-038-Z), Justice Department attorneys filed a notice of appeal on December 4, 2026 asking the US Court of Appeals for the DC Circuit to review the December 3 injunction order and opinion and a November 4 order that imposed notice requirements on the federal defendants, according to the Associated Press as carried by Fox 5 DC. Chutkan, who wrote in her order that 'The Arch is likely unlawful,' had denied the government's request to pause enforcement of the injunction while an appeal proceeds. DC Attorney General Brian L. Schwalb, Virginia Attorney General Jay Jones and Virginia Governor Abigail Spanberger announced the ruling on December 4. A separate preliminary injunction issued November 20 by Judge Leonie Brinkema in Alexandria, Virginia (ACI-038-Y) remains in effect and is being appealed to the Fourth Circuit, so construction stays blocked on both fronts unless both orders are lifted. White House spokesperson Davis Ingle said, 'We will continue making the case for this beautiful and fitting monument.'",
+   "outcome": "The project remains blocked by preliminary injunctions in both the DC and Virginia cases; the administration is appealing both, and its request to stay the DC injunction was denied. [FOLLOW-UP PENDING: the DC Circuit and Fourth Circuit appeals, any emergency stay, and the merits rulings in both cases.]",
+   "tags": [
+    "Design controversy",
+    "Legal challenge",
+    "Landmark dispute",
+    "Political art"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "Associated Press"
+   ],
+   "source": "https://fox5dc.com/news/federal-judge-blocks-trumps-250-foot-arch-memorial-circle-administration-files-appeal",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-038; follows the December 3 DC preliminary injunction (ACI-038-Z) and the November 20 Virginia injunction (ACI-038-Y). Drafted from an Associated Press dispatch carried by Fox 5 DC (full text; quotes verified verbatim); fox5dc.com is mapped to Associated Press in check_provenance as a wire carrier (added this run, cf. spokesman.com -> Reuters). NOTE: ACI-038-Z and -Y are in open daily-scan PRs not yet merged to main.",
+   "interested_parties": "Judge Tanya S. Chutkan; Justice Department; DC AG Brian L. Schwalb; Virginia AG Jay Jones; Gov. Abigail Spanberger; White House spokesperson Davis Ingle; Judge Leonie Brinkema",
+   "coverage_geography": "US",
    "follow_up_pending": true
   },
   {
@@ -23915,6 +23987,76 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-461-A",
+   "entry_id": "461-A",
+   "seq": 773,
+   "title": "Section 106 bill: 'American Affordability and Jobs Act' signed into law",
+   "artist": "N/A",
+   "institution": "US Congress; National Historic Preservation Act (Section 106)",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "House passed December 1, 2026; signed December 3, 2026",
+   "date_discovered": "2026-12-09",
+   "sort_date": "2026-12-03",
+   "description": "The Bipartisan American Affordability and Jobs Act, the Senate bill against which about 800 people rallied at the US Capitol on November 9, 2026 (ACI-461), was passed by the House of Representatives 249 to 176 on December 1, 2026 and signed into law by President Donald Trump on December 3, 2026, The Art Newspaper reported. According to The Art Newspaper, the law streamlines federal permitting for infrastructure developers and rewrites rules under Section 106 of the National Historic Preservation Act; critics say the changes alter what counts as a historic site, weaken consultation with tribal nations and public input, and restrict judicial review. The 106 Strong coalition, which the paper described as representing more than 1,350 tribal nations and organisations, says the law will undermine tribal sovereignty and protections for historic, cultural and spiritual sites. Greg Werkheiser of Cultural Heritage Partners, a 106 Strong leader, said 'Congress squandered 60 years of bipartisan wisdom' about protecting the country's history and culture; the National Trust for Historic Preservation said the law 'threatens and outright removes safeguards' for landmarks, museums and historic sites; and Lawrence MacDonald of Third Act DC called it 'a kick in the gut for democracy.' The Art Newspaper noted the law also weakens the DC Preservation League's Section 106-based case against the renaming and demolition of the Kennedy Center (see ACI-005), which a federal judge allowed to proceed on December 4, 2026.",
+   "outcome": "Signed into law on December 3, 2026. [FOLLOW-UP PENDING: implementation of the Section 106 changes, the legislative and legal avenues opponents said they would pursue in the new Congress, and effects on pending historic-preservation cases.]",
+   "tags": [
+    "Historic preservation",
+    "Political interference",
+    "Indigenous rights",
+    "Legal challenge"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/07/trump-congress-bipartisan-american-affordability-jobs-act-passage-reactions",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "Sub-entry of ACI-461; resolves the parent's pending 'Senate action on S.5653' item (the bill became the American Affordability and Jobs Act and was signed into law). Drafted from The Art Newspaper (full text; quotes verified verbatim). Cross-ref ACI-005 (Kennedy Center). NOTE: the ACI-461 parent is currently in an open daily-scan PR not yet merged to main; its [FOLLOW-UP PENDING] flag should be cleared when the branches reconcile.",
+   "interested_parties": "106 Strong coalition; Greg Werkheiser (Cultural Heritage Partners); National Trust for Historic Preservation; Lawrence MacDonald (Third Act DC); President Trump; US Congress",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-505-A",
+   "entry_id": "505-A",
+   "seq": 774,
+   "title": "Pioneer Works to donate Palantir rental fee as book fair and shows are canceled",
+   "artist": "N/A",
+   "institution": "Pioneer Works, Red Hook, Brooklyn",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "December 5-8, 2026",
+   "date_discovered": "2026-12-09",
+   "sort_date": "2026-12-08",
+   "description": "After Pioneer Works hosted a December 3, 2026 holiday party for the defense-technology company Palantir (ACI-505), the Brooklyn arts nonprofit's founder, Dustin Yellin, said the organisation would donate the $85,000 rental fee to a charitable cause, telling a reporter 'We made a mistake, and we are not going to keep the money,' The Art Newspaper reported on December 8, 2026. According to The Art Newspaper, chief operating officer Stephanie Hemshrot said 'rental implies no endorsement of a client's business or views,' and a leadership statement said the event's mission was 'misaligned with ours' and that most staff did not know the client's identity until after the party began. The paper reported that the center's Press Play book fair, scheduled for December 12-13, was canceled after exhibitors withdrew, among them Elastic Magazine, which said 'We will not table in a room where Palantir parties'; the musician Son Lux canceled December 18-19 performances; and artists Finnegan Shannon and LaJuné McMillian closed their exhibitions early. Pioneer Works said it would publish a new rental policy in mid-January and, per its website, was closed until further notice. In an open letter that Hyperallergic reported had drawn more than 100 signatures from artists-in-residence, alumni and cultural workers, signatories accused the center of the 'artwashing' of its relationship with a 'war profiteer' and set a December 21 deadline for the organisation to meet their demands, which include removing the board members who approved the rental.",
+   "outcome": "Pioneer Works said it would donate the rental fee and publish a new rental policy, and closed until further notice; the Press Play book fair and several performances and exhibitions were canceled. [FOLLOW-UP PENDING: the organisation's response to the artists' December 21 deadline and demands, and the promised mid-January rental policy.]",
+   "tags": [
+    "Boycott",
+    "Protest",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper",
+    "Hyperallergic"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/08/pioneer-works-palantir-holiday-party-scandal-cancelations",
+   "additional_sources": [
+    "https://hyperallergic.com/100-artists-demand-action-from-pioneer-works-as-palantir-fallout-continues/"
+   ],
+   "themes": [
+    4
+   ],
+   "notes": "Sub-entry of ACI-505; resolves the parent's pending items (Pioneer Works' response, and whether the Press Play fair proceeded - it was canceled). Drafted from The Art Newspaper (full text, December 8, 2026; quotes verified verbatim), with the open-letter signature count and December 21 deadline from Hyperallergic (full text). The Art Newspaper attributes Yellin's quote to the New York Times and Hemshrot's to Hell Gate; both are carried verbatim in The Art Newspaper's text and attributed to its reporting here. NOTE: the ACI-505 parent is in an open daily-scan PR not yet merged to main; its flag should be cleared when the branches reconcile.",
+   "interested_parties": "Dustin Yellin (founder); Stephanie Hemshrot (COO); Palantir; Elastic Magazine; Son Lux; Finnegan Shannon; LaJuné McMillian; artists-in-residence signatories",
+   "coverage_geography": "US, UK",
    "follow_up_pending": true
   }
  ]
