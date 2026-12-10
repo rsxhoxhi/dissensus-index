@@ -37,6 +37,8 @@ DOMAIN_TO_OUTLET = {
     "artforum.com": "Artforum",
     "hyperallergic.com": "Hyperallergic",
     "theartnewspaper.com": "The Art Newspaper",
+    "africanews.com": "Africanews",  # added 2026-12-10 scan (ACI-512 La Scala Otello)
+    "smithsonianmag.com": "Smithsonian Magazine",  # added 2026-12-10 scan (ACI-398-A Pissarro)
     "sanfernandosun.com": "San Fernando Valley Sun",
     "middleeasteye.net": "Middle East Eye",
     "nytimes.com": "New York Times",

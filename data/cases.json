@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 734
  },
  "cases": [
   {
@@ -22570,7 +22570,7 @@
    "date_discovered": "2026-09-08",
    "sort_date": "2026-09-08",
    "description": "Greece's Central Archaeological Council rejected, on September 8, 2026, a request from Frankfurt's Liebieghaus Sculpture Collection to borrow nine fragments of the Parthenon sculptures from Athens for the exhibition 'Athena, the Stage is Yours: the Parthenon Puzzle,' which opens on November 18, 2026, according to The Art Newspaper. The Art Newspaper reports that the council refused the loan because the Greek-held fragments would have been displayed alongside two Parthenon fragments the Liebieghaus had secured on loan from the British Museum — pieces removed from the Acropolis by Lord Elgin in the 19th century — and that showing them together risked being read as tacit recognition of British ownership, which Greece contests as it seeks the sculptures' reunification in Athens. A Liebieghaus spokesperson, Elisabeth Pallentin, said 'The cancellation of the loans from Greece does not detract from the exhibition's concept, or its scholarly significance,' and the curator Vinzenz Brinkmann likened the project to 'putting together a jigsaw puzzle without having all the pieces,' per The Art Newspaper, which reports the British Museum said it would still lend its fragments.",
-   "outcome": "Greece declined the loan; the Liebieghaus exhibition is set to proceed with British Museum loans but without the Athens fragments. The underlying reunification dispute over the Parthenon sculptures remains unresolved. [FOLLOW-UP PENDING: the exhibition's November 18 opening and any further Greek, German, or British response.]",
+   "outcome": "Greece declined the loan; the Liebieghaus exhibition proceeded from 18 November 2026 with the British Museum's fragments but without the Athens fragments (ACI-380-A). The underlying reunification dispute over the Parthenon sculptures remains unresolved.",
    "tags": [
     "Repatriation",
     "Geopolitics"
@@ -22589,7 +22589,41 @@
    "notes": "Connects to the Index's Parthenon Marbles thread (see ACI-361; ACI-117-A) — universal-museum standing and the Greek reunification claim.",
    "interested_parties": "Greek Central Archaeological Council; Acropolis Museum; Liebieghaus Sculpture Collection (Elisabeth Pallentin; Vinzenz Brinkmann); British Museum",
    "coverage_geography": "Greece, Germany, UK, international",
-   "follow_up_pending": true
+   "follow_up_pending": false
+  },
+  {
+   "id": "ACI-380-A",
+   "entry_id": "380-A",
+   "seq": 773,
+   "title": "Frankfurt Parthenon show proceeds with British Museum fragments after Greece withholds its loan",
+   "artist": "N/A",
+   "institution": "Liebieghaus Sculpture Collection, Frankfurt; Acropolis Museum, Athens; British Museum, London",
+   "country": "Germany",
+   "governance_type": "Democracy",
+   "date_controversy": "Exhibition opened 18 November 2026",
+   "date_discovered": "2026-12-10",
+   "sort_date": "2026-11-18",
+   "description": "The Liebieghaus Sculpture Collection in Frankfurt was due to open 'Athena, the Stage is Yours: the Parthenon Puzzle' on 18 November 2026, proceeding with two Parthenon fragments loaned by the British Museum but without the nine Acropolis Museum fragments that Greece had declined to lend, The Art Newspaper reported. The exhibition, running to 25 July 2027, reconstructs the Parthenon's east pediment - depicting the birth of Athena, about 80% of it lost - by matching surviving fragments to reliefs on Roman sarcophagus lids. The museum's head of antiquities, Vinzenz Brinkmann, likened the work to 'putting together a jigsaw puzzle without having all the pieces.' After Greece's withdrawal, a British Museum spokesperson said the museum 'will still be loaning'; a Liebieghaus spokesperson, Elisabeth Pallentin, said the cancellation did not affect the show's concept or scholarly significance.",
+   "outcome": "The exhibition proceeded with the British Museum's two fragments and without the Athens loan Greece withheld; the underlying Parthenon reunification dispute remains unresolved.",
+   "tags": [
+    "Repatriation",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/11/17/parthenon-east-pediment-recreated-in-frankfurt-exhibition",
+   "additional_sources": [],
+   "themes": [
+    5,
+    12
+   ],
+   "notes": "Sub-entry of ACI-380; resolves the pending item (the 18 November opening and any further Greek, German, or British response). Drafted from The Art Newspaper (Catherine Hickley, 17 Nov 2026; full text; quotes verbatim). The TAN piece is a preview dated 17 Nov, the day before the scheduled 18 Nov opening; it confirms the British Museum loan proceeds and the nine Greek fragments are absent. Cross-ref ACI-361, ACI-117-A.",
+   "interested_parties": "Liebieghaus (Vinzenz Brinkmann; Elisabeth Pallentin); Acropolis Museum / Greek Central Archaeological Council; British Museum",
+   "coverage_geography": "Germany, Greece, UK, International",
+   "follow_up_pending": false
   },
   {
    "id": "ACI-381",
@@ -23251,7 +23285,7 @@
    "date_discovered": "2026-09-21",
    "sort_date": "2026-09-20",
    "description": "Brussels Minister-President Boris Dilliès, of the center-right francophone Mouvement Reformateur, moved to dismiss Yves Goldstein, the founding general director of Kanal-Centre Pompidou — the Belgian capital's forthcoming major modern and contemporary art museum — amid criticism that the institution is too large and costly for taxpayers, according to ARTnews. ARTnews reports that after left-leaning political leaders opposed the dismissal, Dillies backed down but gave Goldstein an ultimatum to either leave immediately or remain until the museum's opening with sharply reduced powers. Goldstein, who has led the project for over a decade, had already announced in May 2026 that he would step down once the institution was operational. ARTnews reports the museum, built in a former Citroen factory, cost the regional government over $290 million and is due to open in November 2026.",
-   "outcome": "As reported, Goldstein remained in place under the ultimatum pending the museum's November 2026 opening, with no formal dismissal enacted at the time of reporting. [FOLLOW-UP PENDING: whether Goldstein is removed or his powers curtailed, and the museum's November 2026 opening.]",
+   "outcome": "The museum opened on 28 November 2026 and Goldstein stepped down on 30 November, framed as an announced departure amid a difference of opinion rather than a dismissal (ACI-393-A).",
    "tags": [
     "Institutional crisis",
     "Political interference",
@@ -23270,7 +23304,39 @@
    "notes": "New parent (provisional ACI-393). THIN / SINGLE-SOURCE: drafted from ARTnews's search-result snippet; a direct fetch of ARTnews was bot-walled (402/tollbit) this run. The Brussels Times article retrieved this run covers Goldstein's earlier May 2026 planned departure, not the September ouster move, so it is not cited. The exact date of the ouster move was not established from the snippet — needs enrichment on the Europe (Wednesday) trawl. Fits the pattern of political pressure on publicly funded cultural institutions.",
    "interested_parties": "Minister-President Boris Dillies (Mouvement Reformateur); director Yves Goldstein; Brussels regional government",
    "coverage_geography": "Belgium, US",
-   "follow_up_pending": true
+   "follow_up_pending": false
+  },
+  {
+   "id": "ACI-393-A",
+   "entry_id": "393-A",
+   "seq": 774,
+   "title": "Brussels's Kanal-Centre Pompidou opens; director Goldstein to depart days later",
+   "artist": "N/A",
+   "institution": "Kanal-Centre Pompidou, Brussels",
+   "country": "Belgium",
+   "governance_type": "Democracy",
+   "date_controversy": "Museum opened 28 November 2026; Goldstein due to leave 30 November 2026",
+   "date_discovered": "2026-12-10",
+   "sort_date": "2026-11-28",
+   "description": "Brussels's €230m Kanal-Centre Pompidou, housed in a restored 1930s Citroën garage, opened on 28 November 2026, and its director-general, Yves Goldstein, was due to leave his post on 30 November, The Art Newspaper reported. The newspaper said Goldstein had announced earlier in 2026 that he would step down and did not describe the move as a dismissal. A statement from the regional government, whose recently appointed leader is Boris Dilliès, said: 'The parties acknowledge a difference of opinion regarding the future of Kanal.'",
+   "outcome": "The museum opened on 28 November 2026 and Goldstein was due to leave on 30 November, in what was presented as an announced step-down amid a stated difference of opinion over Kanal's future rather than a dismissal.",
+   "tags": [
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/11/27/brusselss-expansive-kanal-art-complex-set-to-open-in-former-citroen-garage",
+   "additional_sources": [],
+   "themes": [
+    2
+   ],
+   "notes": "Sub-entry of ACI-393; resolves the pending item (whether Goldstein was removed; the November 2026 opening). Drafted from The Art Newspaper (Sarah Belmont, 27 Nov 2026; full text; quote verbatim). This source frames the departure as an announced step-down amid a stated 'difference of opinion,' not a dismissal by the minister-president (Boris Dilliès, regional-government leader); the parent's ARTnews-sourced 'ouster' framing is not corroborated here - flagged for review. Successor expected early 2027.",
+   "interested_parties": "Yves Goldstein (departing director-general); Boris Dilliès (Brussels regional-government leader); Kanal-Centre Pompidou",
+   "coverage_geography": "Belgium, Europe",
+   "follow_up_pending": false
   },
   {
    "id": "ACI-394",
@@ -23427,7 +23493,7 @@
    "date_discovered": "2026-09-25",
    "sort_date": "2026-09-24",
    "description": "Camille Pissarro's Darse de pêche et bassin Duquesne (1902), a view of the port of Dieppe, is the subject of a Nazi-loot dispute before a Paris court, The Art Newspaper reported. Seven heirs of the Jewish banker Salomon Flavian contend the painting was looted from his collection in Nazi-occupied Paris in 1941, and the work was recorded in France's 1947 official repertory of looted art. It was sold at Sotheby's in London on 25 June 2024 for £1.2m; per The Art Newspaper, the catalogue acknowledged the work's looted history but stated it was being offered under a settlement. The Art Newspaper reported that only two relatives had signed that settlement with Mondex Corporation, and that the plaintiffs argue they were not consulted before the sale and are seeking to annul it, while Sotheby's and Mondex maintain the painting was not in fact seized by the Nazis. According to the report, a verdict is expected on 5 November 2026.",
-   "outcome": "The case is pending before the Paris court; a verdict is expected on 5 November 2026. [FOLLOW-UP PENDING: the Paris court's ruling on the annulment claim, expected 5 November 2026.]",
+   "outcome": "The Paris Judicial Court annulled the Sotheby's sale on 5 November 2026 and ordered the painting returned to the Flavian heirs (ACI-398-A).",
    "tags": [
     "Repatriation",
     "Legal challenge"
@@ -23445,6 +23511,39 @@
    "notes": "New parent. Nazi-era restitution dispute now in litigation over a work already sold under a partial settlement (Dissensus theme 12). Drafted in reported speech from The Art Newspaper full text; no direct quotes. Dated verdict (5 Nov 2026) flagged for follow-up.",
    "interested_parties": "Heirs of Salomon Flavian (incl. Gilles and Nicolas Flavian, per TAN); Sotheby's; Mondex Corporation; Corinne Hershkovitch (plaintiffs' lawyer); Rémi Sermier (Sotheby's lawyer)",
    "coverage_geography": "France, UK",
+   "follow_up_pending": false
+  },
+  {
+   "id": "ACI-398-A",
+   "entry_id": "398-A",
+   "seq": 772,
+   "title": "Pissarro Dieppe painting: Paris court annuls Sotheby's sale and orders return to Flavian heirs",
+   "artist": "Camille Pissarro",
+   "institution": "Sotheby's (London); Mondex Corporation; Paris Judicial Court",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Ruling 5 November 2026",
+   "date_discovered": "2026-12-10",
+   "sort_date": "2026-11-05",
+   "description": "The Paris Judicial Court on 5 November 2026 annulled Sotheby's London's 2024 sale of Camille Pissarro's 1902 painting 'Darse de pêche et bassin Duquesne, Dieppe, après-midi ensoleillée' and ordered it returned to the descendants of Salomon Flavian, a Jewish banker whose collection German forces seized in 1941, Smithsonian Magazine reported. Sotheby's London had sold the work on 25 June 2024 for roughly $1.6 million to an anonymous buyer; the court ordered Sotheby's to disclose the buyer's identity within two months or pay $1,115 for each additional day. According to Smithsonian Magazine, the court found 'no direct and convincing evidence' of the prewar sales that Sotheby's and the Toronto art-recovery firm Mondex Corporation had asserted, and concluded that the family had presented 'a set of precise, serious and concurring elements' showing the work was looted during the war. The court ordered Mondex - which brokered a 2024 settlement that seven descendants said two relatives signed without consulting the family - to pay $11,000 to the heirs. Mondex's founder, James Palmer, said the firm would appeal; the judgment applies immediately.",
+   "outcome": "The sale was annulled and the painting ordered returned to the Flavian heirs; the judgment applies immediately and Mondex said it will appeal. [FOLLOW-UP PENDING: Mondex's appeal and Sotheby's disclosure of the anonymous buyer's identity.]",
+   "tags": [
+    "Repatriation",
+    "Legal challenge"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "International",
+   "outlets": [
+    "Smithsonian Magazine"
+   ],
+   "source": "https://www.smithsonianmag.com/smart-news/a-french-court-annuls-the-sale-of-this-camille-pissarro-painting-allegedly-looted-during-world-war-ii-180989875/",
+   "additional_sources": [],
+   "themes": [
+    12
+   ],
+   "notes": "Sub-entry of ACI-398; resolves the pending ruling expected 5 November 2026 - the court ruled that day. Drafted from Smithsonian Magazine (Soumya Sagar, 16 Nov 2026; full text; quoted phrases verbatim).",
+   "interested_parties": "Salomon Flavian descendants; Sotheby's; Mondex Corporation (James Palmer); Corinne Hershkovitch (claimants' lawyer); Paris Judicial Court",
+   "coverage_geography": "France, US, International",
    "follow_up_pending": true
   },
   {
@@ -23916,6 +24015,38 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-512",
+   "entry_id": "512",
+   "seq": 771,
+   "title": "La Scala stages Verdi's 'Otello' without blackface for the first time, ending an 1887 tradition",
+   "artist": "N/A",
+   "institution": "Teatro alla Scala, Milan",
+   "country": "Italy",
+   "governance_type": "Democracy",
+   "date_controversy": "Premiere 7 December 2026 (decision announced May 2026)",
+   "date_discovered": "2026-12-10",
+   "sort_date": "2026-12-07",
+   "description": "For the first time in Teatro alla Scala's history, the title role of Verdi's 'Otello' was performed without blackface when the production opened on 7 December 2026, Africanews reported; the American tenor Brian Jagde sang the role. Africanews reported that the decision, announced in May 2026, was controversial in Italy, where white tenors had sung the role in makeup since 1887, most recently Plácido Domingo. Eleonora Buratto, who sings Desdemona, defended blackface as a 'theatrical trick,' arguing that the problem stemmed from the United States' history of racism, which she said Italy does not share; Africanews named no critics of the decision.",
+   "outcome": "The production opened on 7 December 2026 as the first La Scala 'Otello' staged without blackface.",
+   "tags": [
+    "Racial/ethnic sensitivity"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Africanews"
+   ],
+   "source": "https://www.africanews.com/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/",
+   "additional_sources": [],
+   "themes": [
+    8
+   ],
+   "notes": "New parent (provisional ACI-512). Drafted from Africanews (3 Dec 2026; full text; the quoted phrase 'theatrical trick' is verbatim). NYT (not retrieved this run; nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html) reports worker walkouts over conditions and protests over ticket-price increases at the 7 December premiere, and Le Monde (9 Dec 2026) carries Italian-language context - both are leads for enrichment. Racial/ethnic-sensitivity tag applied because the racial representation of the title role is the overt, explicit subject of the debate.",
+   "interested_parties": "Teatro alla Scala; Brian Jagde (tenor, title role); Eleonora Buratto (soprano, Desdemona)",
+   "coverage_geography": "Italy, Europe, US, International",
+   "follow_up_pending": false
   }
  ]
 }
