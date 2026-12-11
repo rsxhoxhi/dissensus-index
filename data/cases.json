@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 734
  },
  "cases": [
   {
@@ -6837,6 +6837,45 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-110-C",
+   "entry_id": "110-C",
+   "seq": 773,
+   "title": "Notre-Dame: Marine Le Pen vows to restore Viollet-le-Duc windows and remove Tabouret glass if elected",
+   "artist": "Eugène Viollet-le-Duc (19th-century originals); Claire Tabouret / Atelier Simon Marq (commissioned replacements)",
+   "institution": "Notre-Dame Cathedral, Paris, France",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "December 8, 2026",
+   "date_discovered": "2026-12-11",
+   "sort_date": "2026-12-08",
+   "description": "Days after President Emmanuel Macron inaugurated Claire Tabouret's six contemporary stained-glass windows at Notre-Dame on 7 December 2026 (ACI-110-B), Brussels Signal reported that Marine Le Pen, the National Rally (RN) presidential candidate, pledged on X to reverse the commission if she came to power. According to the outlet, Le Pen wrote, \"We will restore the historic stained-glass windows and, more broadly, we will protect our heritage without personal whims,\" and called the replacement of the six 19th-century Viollet-le-Duc windows a \"€4 million whim.\" Fox News similarly reported Le Pen's pledge to restore the historic windows. The newly installed Tabouret windows, produced by the Atelier Simon-Marq workshop in Reims, had drawn opposition from heritage groups, art historians and a petition with more than 355,000 signatures, and face legal challenges from preservation associations (ACI-110).",
+   "outcome": "Le Pen's pledge is conditional on a future election win; the installed Tabouret windows remain in place. No removal has occurred. [FOLLOW-UP PENDING: whether Le Pen or RN pursue removal should they take power (next French presidential election due 2027), and any ruling on the heritage groups' pending legal challenges.]",
+   "tags": [
+    "Political interference",
+    "Design controversy",
+    "Historic preservation"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "International",
+   "outlets": [
+    "Brussels Signal",
+    "Fox News"
+   ],
+   "source": "https://brusselssignal.eu/2026/12/backlash-as-macron-unveils-contested-modern-windows-at-notre-dame/",
+   "additional_sources": [
+    "https://www.foxnews.com/world/backlash-may-shatter-president-macrons-plans-leave-mark-notre-dame-windows"
+   ],
+   "themes": [
+    5,
+    1,
+    9
+   ],
+   "notes": "Sub-entry of ACI-110 (Notre-Dame stained-glass windows); follows ACI-110-B (Macron's 7 December 2026 inauguration). Development: the opposition RN presidential candidate pledges to remove the new windows and restore the Viollet-le-Duc glass if elected, turning the heritage dispute into an electoral issue. Reference source Brussels Signal is a smaller Brussels-based outlet (not on the excluded list); Le Pen's X pledge is corroborated by Fox News and widely across the French and international press (Le Temps, SCMP, infovaticana). Quote verbatim from Brussels Signal (full text). Parent ACI-110-B is in an unmerged PR (daily-2026-12-07); this sub-entry should merge after it. [FOLLOW-UP PENDING: whether removal is pursued after a future election.]",
+   "interested_parties": "Marine Le Pen (National Rally); President Emmanuel Macron; Archbishop Laurent Ulrich; Claire Tabouret (artist); Atelier Simon-Marq",
+   "coverage_geography": "France, Europe, US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-109",
    "entry_id": "109",
    "seq": 238,
@@ -7361,6 +7400,42 @@
    "notes": "Sub-entry of ACI-103 (Palestine Uprooted, CMHR). Development: the museum's founding family pauses funding over the exhibition. Describe-don't-judge: the Index records the funding pause and the stated objections (context/accuracy; lack of consultation; the omission of Jewish expulsions from Arab countries) attributed to Asper and to critical organizations per CBC — none adopted as the Index's own assessment. Reference source CBC News; The Globe and Mail corroborating. Snippet grade. Themes inherited from parent. Domains cbc.ca and theglobeandmail.com added to check_provenance DOMAIN_TO_OUTLET this run. On PR review: corrected the Asper/CMHR founding detail (Israel Asper championed the museum but died in 2003; Gail Asper led the campaign to build it, opened 2014) and added the museum's curatorial defense (Gaudes). Gaudes quote verbatim from CBC, maintainer-verified on review (automated re-fetch returned 403).",
    "interested_parties": "Gail Asper / Asper Foundation; Canadian Museum for Human Rights; Jewish Canadian organizations critical of the exhibition; curators of Palestine Uprooted",
    "coverage_geography": "Canada",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-103-F",
+   "entry_id": "103-F",
+   "seq": 772,
+   "title": "Palestine Uprooted: CMHR says Nakba exhibition stays on view to November 2028 after CEO's exit",
+   "artist": "Multiple (Palestinian Canadian artists, video testimonies, photography)",
+   "institution": "Canadian Museum for Human Rights, Winnipeg, Manitoba",
+   "country": "Canada",
+   "governance_type": "Democracy",
+   "date_controversy": "December 10, 2026",
+   "date_discovered": "2026-12-11",
+   "sort_date": "2026-12-10",
+   "description": "The Art Newspaper reported on 10 December 2026 that, following the announced resignation of chief executive Isha Khan (ACI-103-E), the Canadian Museum for Human Rights (CMHR) said its exhibition Palestine Uprooted: Nakba Past and Present will remain in the \"Rights Today\" gallery until 30 November 2028, as originally planned, and that admission will stay free. A CMHR spokesperson told the paper, \"That commitment remains unchanged,\" and the museum also posted a statement on social media. According to the report, a joint statement from six community groups called on the board to recognise Khan's service, protect staff and keep the exhibition open, and asked Heritage Minister Marc Miller to ensure the successor search and board appointments protect the museum's independence and to commission an independent governance review; a petition circulated by Centre for Human Rights Research scholars had more than 150 signatures, and former employee Sandra Bender asked the minister to disband the current board. The paper reported no response from Miller or the board.",
+   "outcome": "CMHR confirmed Palestine Uprooted will stay on view until 30 November 2028 with free admission; the search for a new chief executive continues and community groups are pressing the board and Heritage Minister over governance. [FOLLOW-UP PENDING: the appointment of a new CEO, any governance review, and whether the board or minister responds to the community groups' demands.]",
+   "tags": [
+    "Institutional crisis",
+    "Community objection",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/10/canadian-museum-human-rights-isha-khan-resignation-palestine-uprooted-exhibition-continues",
+   "additional_sources": [],
+   "themes": [
+    3,
+    4,
+    5
+   ],
+   "notes": "Sub-entry of ACI-103 (Palestine Uprooted, CMHR); follows ACI-103-E (CEO Isha Khan's announced resignation). Development: after the resignation, the museum commits to keeping the exhibition on view to 30 November 2028 as planned, as community groups press the board. Drafted from The Art Newspaper (Hadani Ditmars, 10 December 2026; full text; spokesperson quote verbatim). Parent ACI-103-E is in an unmerged PR (daily-2026-12-08); this sub-entry should merge after it. [FOLLOW-UP PENDING: new CEO and governance outcomes.]",
+   "interested_parties": "CMHR board; Heritage Minister Marc Miller; Gail Asper / Asper Foundation; Sandra Bender (former employee); six community groups; Centre for Human Rights Research scholars",
+   "coverage_geography": "Canada, UK",
    "follow_up_pending": true
   },
   {
@@ -23915,6 +23990,74 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-513",
+   "entry_id": "513",
+   "seq": 771,
+   "title": "Doris Salcedo accuses Colombian government of defunding her Fragmentos memorial",
+   "artist": "Doris Salcedo",
+   "institution": "Fragmentos, Espacio de Arte y Memoria (Bogotá); Colombian Ministry of Culture / Museo Nacional de Colombia",
+   "country": "Colombia",
+   "governance_type": "Democracy (trajectory: far-right administration of President Abelardo de la Espriella)",
+   "date_controversy": "December 2026",
+   "date_discovered": "2026-12-11",
+   "sort_date": "2026-12-10",
+   "description": "Hyperallergic reported on 10 December 2026 that the artist Doris Salcedo accused Colombia's government of trying to defund Fragmentos, her Bogotá installation space, as part of what she described as a broader hostility toward art and cultural institutions under the right-wing administration of President Abelardo de la Espriella. According to Hyperallergic, the Ministry of Culture decided not to approve funds for the space. In a phone call with the outlet, Salcedo said: \"The removal of artworks at the Museo Nacional was a first step. Economically suffocating Fragmentos is a second step,\" linking the funding decision to the administration's earlier order to remove several works from the Museo Nacional de Colombia, including pieces addressing the country's political violence and LGBTQ+ activism (see ACI-437, ACI-439). Fragmentos is an \"anti-monument\" created under Colombia's 2016 peace accord with the FARC, which mandated melting down roughly 37 tons of surrendered weapons — nearly 9,000 firearms — for commemorative works; its floor tiles were shaped by survivors of conflict-related sexual violence.",
+   "outcome": "Per Hyperallergic, the Ministry of Culture declined to approve operating funds for Fragmentos; the article did not include a response from the ministry or specify a funding figure, and did not report whether the space has closed. [FOLLOW-UP PENDING: the ministry's final funding decision, any formal ministry response, and the operational fate of Fragmentos.]",
+   "tags": [
+    "Funding dispute",
+    "Political interference",
+    "Political art"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/artist-doris-salcedo-accuses-colombian-government-of-suffocating-her-installation/",
+   "additional_sources": [],
+   "themes": [
+    2
+   ],
+   "notes": "New parent. Drafted narrowly from Hyperallergic (Silvia Benedetti, 10 December 2026; full text; Salcedo quote verbatim from a phone call reported by the outlet). Part of the de la Espriella-administration cultural-intervention pattern tracked at ACI-200 (Museo de Memoria), ACI-280 (Cali Monumento a la Resistencia) and ACI-437 / ACI-439 / ACI-439-A (Museo Nacional work removals). Governance trajectory: Colombia is a democracy; the column flags the far-right administration. A Colombian outlet (Cambio) reported the ministry responded that it is not obligated to operate Fragmentos, but that article could not be retrieved this run (HTTP 403) and is not cited. [FOLLOW-UP PENDING: ministry decision and fate of the space.]",
+   "interested_parties": "Doris Salcedo (artist); Colombian Ministry of Culture; President Abelardo de la Espriella; Museo Nacional de Colombia",
+   "coverage_geography": "Colombia, US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-505-B",
+   "entry_id": "505-B",
+   "seq": 774,
+   "title": "Pioneer Works fallout: vendors and sponsors launch rival PLAYBACK fair after Press Play canceled",
+   "artist": "N/A (multiple publishers and artists)",
+   "institution": "Pioneer Works (Red Hook, Brooklyn); PLAYBACK / Please Space Studio",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "December 9, 2026 (PLAYBACK announced); fair 12–13 December 2026",
+   "date_discovered": "2026-12-11",
+   "sort_date": "2026-12-09",
+   "description": "Hyperallergic reported on 9 December 2026 that former vendors of Press Play, the arts-and-books fair that Pioneer Works canceled amid the backlash over its Palantir holiday party (ACI-505, ACI-505-A), had launched an alternative fair called PLAYBACK. According to the outlet, PLAYBACK will run at Please Space Studio in Red Hook on 12 and 13 December 2026 — the same dates as the scrapped sixth edition of Press Play, which had more than 130 exhibitors scheduled — with over 70 exhibitors confirmed. Feeld, the dating app, and its magazine A Fucking Magazine, described as Press Play's main sponsors, redirected their funds to PLAYBACK, with Feeld approaching the organising vendors to sponsor the new event. Haley Mlotek, co-editor of A Fucking Magazine, was quoted saying the decision by Pioneer Works to host Palantir was \"fundamentally at odds with the values underpinning the fair.\" Hyperallergic also noted that other former vendors planned a separate market at CUE Art in Manhattan the same weekend, and that Pioneer Works had said it would donate the $85,000 Palantir rental fee to a charity not yet determined.",
+   "outcome": "Former Press Play vendors and sponsors established the independent PLAYBACK fair (12–13 December 2026, 70+ exhibitors) after Pioneer Works canceled Press Play; sponsors Feeld and A Fucking Magazine redirected funding. [FOLLOW-UP PENDING: how PLAYBACK proceeds, and Pioneer Works' response to the artists' 21 December 2026 deadline and its promised new rental policy.]",
+   "tags": [
+    "Boycott",
+    "Protest",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/former-press-play-sponsors-follow-vendors-to-playback-fair/",
+   "additional_sources": [],
+   "themes": [
+    4
+   ],
+   "notes": "Sub-entry of ACI-505 (Pioneer Works / Palantir); follows ACI-505-A (fee donation, cancellations, closure). Development: the canceled Press Play fair effectively reconstitutes itself as the independent PLAYBACK fair, with sponsors and vendors defecting. Drafted from Hyperallergic (Anna Lee, 9 December 2026; full text; Mlotek quote verbatim). IMPORTANT: parent ACI-505 and ACI-505-A are in unmerged PRs (daily-2026-12-05 and daily-2026-12-09); this sub-entry must merge after them, and the provisional parent number ACI-505 may change at finalize. [FOLLOW-UP PENDING: PLAYBACK outcome and Pioneer Works' 21 December response.]",
+   "interested_parties": "Pioneer Works (Dustin Yellin, founder); PLAYBACK organisers; Feeld / A Fucking Magazine (Haley Mlotek); Palantir",
+   "coverage_geography": "US",
    "follow_up_pending": true
   }
  ]
