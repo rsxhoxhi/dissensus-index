@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -17317,6 +17317,36 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-219-B",
+   "entry_id": "219-B",
+   "seq": 829,
+   "title": "MuCEM: culture minister dismisses president Pierre-Olivier Costa amid harassment allegations",
+   "artist": "N/A",
+   "institution": "Musée des Civilisations de l'Europe et de la Méditerranée (MuCEM), Marseille; French culture ministry",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Dismissal announced 11 December 2026",
+   "date_discovered": "2026-12-12",
+   "sort_date": "2026-12-11",
+   "description": "On 11 December 2026 France's culture minister removed Pierre-Olivier Costa as president of the MuCEM in Marseille, The Art Newspaper reported, announcing an \"end to Mr Costa's function\" after \"several complaints led to an administrative investigation,\" and naming Anne-Marie Le Guével of the General Inspectorate of Cultural Affairs (IGAC) as interim replacement. The removal makes permanent a four-month suspension the minister had imposed on 30 June 2026 (see ACI-219): according to The Art Newspaper, Costa announced his return on 2 November without consulting the minister and publicly criticised her silence, after which the city of Marseille, the department and the region suspended their participation in the museum's board, staff went on strike, and unions triggered an emergency procedure that kept Costa off the premises. Costa, who faces accusations of moral and sexual harassment that he strongly denies, said he had learned of his dismissal from the media and would reserve his comments for the criminal investigation; his lawyer, Marie Geoffroy, said the departure stemmed not from any fault but from tensions around accusations she called \"unfounded and unresolved.\" Léonore Branche of the Sud union welcomed the decision and said the museum \"is now headless.\"",
+   "outcome": "Costa's removal is permanent and Le Guével remains interim president; the Marseille prosecutor's criminal investigation into the harassment allegations continues and Costa denies wrongdoing. [FOLLOW-UP PENDING: the outcome of the criminal investigation, any appeal by Costa, and the appointment of a permanent MuCEM president.]",
+   "tags": [
+    "Institutional crisis"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/11/president-mucem-marseille-pierre-olivier-costa-dismissed",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "Sub-entry of ACI-219; follows ACI-219-A (IGAC report, August 2026). Development: the four-month suspension (ACI-219) has been made a permanent dismissal. Drafted from The Art Newspaper (full text; quotes verified verbatim). The culture minister is not named here to avoid an unverified attribution — the parent entry likewise does not name the minister. The allegations remain contested: Costa denies them and the criminal investigation is unresolved.",
+   "interested_parties": "Pierre-Olivier Costa (dismissed president); Marie Geoffroy (Costa's lawyer); Anne-Marie Le Guével (IGAC, interim president); French culture ministry; Léonore Branche (Sud union); Marseille prosecutor's office",
+   "coverage_geography": "France",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-220",
    "entry_id": "220",
    "seq": 474,
@@ -19983,15 +20013,18 @@
    "date_discovered": "2026-08-03",
    "sort_date": "2026-08-03",
    "description": "According to Hyperallergic, the long-delayed, Frank Gehry-designed Guggenheim Abu Dhabi has been given an opening date of 11 December 2026 and will be one of eight cultural institutions on Saadiyat Island. The announcement has revived boycott calls tied to the Gulf Labor Coalition (GLC), which for roughly 16 years has documented allegations of migrant-worker abuse and labour-law violations connected to the project; in 2015 an offshoot group, G.U.L.F., staged protest occupations at the Guggenheim Museum in New York and at the Peggy Guggenheim Collection in Venice during the Venice Biennale. GLC co-founder Andrew Ross said none of the initial reasons for the action had been adequately resolved over the years despite the coalition's efforts. Hyperallergic reported that the Guggenheim had not responded to a request for comment on the labour concerns or the opening announcement.",
-   "outcome": "Museum scheduled to open 11 December 2026; the Gulf Labor Coalition says worker-treatment concerns remain unresolved and activists are calling on artists to boycott the opening; no formal decision or institutional response is documented in the coverage retrieved. [FOLLOW-UP PENDING: whether an artist boycott materialises around the December 2026 opening and any Guggenheim or Abu Dhabi response.]",
+   "outcome": "Museum scheduled to open 11 December 2026; the Gulf Labor Coalition says worker-treatment concerns remain unresolved and activists are calling on artists to boycott the opening; no formal decision or institutional response is documented in the coverage retrieved. Update (scan 12 December 2026): the museum opened on 11 December 2026 as scheduled, per a New York Times report on the opening; no organised artist boycott action at the opening was found in coverage retrieved this run. [FOLLOW-UP PENDING: whether an artist boycott materialises following the December 2026 opening and any Guggenheim or Abu Dhabi response.]",
    "tags": "Labor dispute, Community objection",
    "court_case": "No",
    "coverage_tier": "International",
    "outlets": [
-    "Hyperallergic"
+    "Hyperallergic",
+    "New York Times"
    ],
    "source": "https://hyperallergic.com/long-contested-guggenheim-abu-dhabi-gets-opening-date/",
-   "additional_sources": [],
+   "additional_sources": [
+    "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html"
+   ],
    "themes": [
     4
    ],
@@ -23915,6 +23948,79 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-514",
+   "entry_id": "514",
+   "seq": 828,
+   "title": "Lubaina Himid's 'Attendre ensemble' damaged by Catholic group at Paris chapel",
+   "artist": "Lubaina Himid (with Magda Stawarska)",
+   "institution": "Chapelle Saint-Louis de la Salpêtrière, Paris; Festival d'Automne; Musée d'Art Moderne de Paris; AP-HP",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "Act carried out Sunday 6 December 2026; reported 11 December 2026",
+   "date_discovered": "2026-12-12",
+   "sort_date": "2026-12-06",
+   "description": "On a Sunday in early December 2026, members of a group that said it was defending the church entered the Chapelle Saint-Louis de la Salpêtrière in Paris and damaged Lubaina Himid's installation Attendre ensemble (Waiting Together), made with Magda Stawarska, Artlyst reported. The work — on view from 6 November to 20 December 2026 as part of the Festival d'Automne, curated by Clément Dirié and co-produced with the Musée d'Art Moderne de Paris and the AP-HP hospital authority — comprises wax-print spirals suspended from the chapel dome, images of organs and body parts drawn from a medical textbook, about 100 painted chairs inscribed with women's names, and recorded women's voices counting from one to sixty in different languages. According to Artlyst, the group called the work \"an affront to Christianity,\" took exception to its \"huge phalluses and vaginas,\" and uploaded footage of the act to Instagram; Artlyst said the extent of the damage could not be determined. French press coverage, including ARTnews, identified the group as the traditionalist Catholic collective Défendons nos églises and dated the act to Sunday 6 December 2026; ARTnews reported that the installation was only lightly damaged and had since been reinstalled, that the Festival d'Automne had filed a complaint, and that security had been reinforced.",
+   "outcome": "The installation remained on view toward its scheduled 20 December 2026 close; the Festival d'Automne filed a complaint over the incident (ARTnews). [FOLLOW-UP PENDING: any police or judicial action following the complaint, and any statement from the Festival d'Automne, the Musée d'Art Moderne de Paris, Lubaina Himid, or AP-HP.]",
+   "tags": [
+    "Vandalism",
+    "Religious objection"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "Artlyst",
+    "ARTnews"
+   ],
+   "source": "https://artlyst.com/lubaina-himid-installation-vandalised-by-religious-extremists-in-paris/",
+   "additional_sources": [
+    "https://www.artnews.com/art-news/news/religious-extremists-vandalize-lubaina-himid-installation-paris-1234810430/"
+   ],
+   "themes": [
+    6,
+    8
+   ],
+   "notes": "New parent. Religiously-motivated attack on a contemporary art installation sited in a working chapel; a governance-hypothesis data point (religious-objection controversy in a diverse democracy, cf. CLAUDE.md §13). Drafted from Artlyst (full text; the quoted phrases \"an affront to Christianity\" and \"huge phalluses and vaginas\" are Artlyst's rendering of the group's stated position). The group's name (Défendons nos églises), the exact date (Sunday 6 December 2026), the light-damage/reinstallation detail and the Festival d'Automne complaint are attributed to French press coverage including ARTnews, seen as a search result (the ARTnews article was not retrieved in full and Le Monde was blocked this run) — THIN on those points; enrich and reverify against full ARTnews/Le Monde text.",
+   "interested_parties": "Lubaina Himid; Magda Stawarska; Défendons nos églises (collective); Festival d'Automne; Clément Dirié (curator); Musée d'Art Moderne de Paris; AP-HP",
+   "coverage_geography": "France, UK, US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-505-C",
+   "entry_id": "505-C",
+   "seq": 830,
+   "title": "Pioneer Works stays closed as dozens protest over Palantir party",
+   "artist": "N/A",
+   "institution": "Pioneer Works, Red Hook, Brooklyn, New York",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Venue closed from early December 2026; protest 11 December 2026",
+   "date_discovered": "2026-12-12",
+   "sort_date": "2026-12-11",
+   "description": "The Brooklyn arts nonprofit Pioneer Works remained closed \"until further notice\" as of 11 December 2026, when dozens of people — staffers, artists, cultural workers, former artists-in-residence and Red Hook locals — protested outside its Red Hook building over the organisation's decision to host a holiday party for the data-analytics company Palantir on 3 December, Hyperallergic reported. Protesters carried signs reading \"Pioneer Works for Palantir,\" \"Palantir Murders,\" and \"Pioneer Works Puts the AI in FAIL.\" Jacqueline Coston, associate director of Pioneer Works' Learn & Engage program, said staff were \"deeply hurt and betrayed by the decision to bring this organization to our doors\" and, of the closure, \"It's just the building. We are the ones who make this place what it is.\" Hyperallergic reported that the venue had been closed since the party was first reported, that one employee had resigned, that three artists had pulled their works — ending the nonprofit's current exhibitions early — and that seven artists and musicians had withdrawn from upcoming performances and shows; the article carried no statement from Pioneer Works.",
+   "outcome": "Pioneer Works remained closed as of 11 December 2026 and had not publicly responded in the coverage retrieved. [FOLLOW-UP PENDING: whether and when Pioneer Works reopens, any institutional response to the protesters' and artists' demands, and the 21 December 2026 deadline set by the artists' open letter (see ACI-505 / ACI-505-A).]",
+   "tags": [
+    "Boycott",
+    "Protest",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/dozens-protest-outside-pioneer-works-amid-palantir-fallout/",
+   "additional_sources": [
+    "https://hyperallergic.com/pioneer-works-is-closed-until-further-notice/"
+   ],
+   "themes": [
+    4
+   ],
+   "notes": "Sub-entry of ACI-505 (Pioneer Works / Palantir holiday party); follows ACI-505-B (PLAYBACK fair). Development: the 11 December 2026 protest outside the still-closed venue. Drafted from Hyperallergic (full text; quotes verified verbatim). NOTE FOR REVIEW: the ACI-505 parent and ACI-505-A/-B live in open, not-yet-merged daily-scan PRs, so this sub-entry depends on that chain merging first.",
+   "interested_parties": "Pioneer Works; Dustin Yellin (founder); Jacqueline Coston (associate director, Learn & Engage); Palantir; protesting staff and artists",
+   "coverage_geography": "US",
    "follow_up_pending": true
   }
  ]
