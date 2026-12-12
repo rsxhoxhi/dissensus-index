@@ -35,6 +35,7 @@ LEDGER_PATH = Path(__file__).parent / "retrieval_log.json"
 DOMAIN_TO_OUTLET = {
     "artnews.com": "ARTnews",
     "artforum.com": "Artforum",
+    "artlyst.com": "Artlyst",  # added 2026-12-12 scan (ACI-514 Himid vandalism)
     "hyperallergic.com": "Hyperallergic",
     "theartnewspaper.com": "The Art Newspaper",
     "sanfernandosun.com": "San Fernando Valley Sun",
