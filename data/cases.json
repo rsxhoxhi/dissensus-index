@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -14837,6 +14837,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-012-X",
+   "entry_id": "012-X",
+   "seq": 836,
+   "title": "Smithsonian: Pingree, set to chair House subcommittee, pledges interference hearings",
+   "artist": "N/A",
+   "institution": "Smithsonian Institution; House Appropriations Subcommittee on the Interior, Environment, and Related Agencies",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Reported December 14, 2026",
+   "date_discovered": "2026-12-15",
+   "sort_date": "2026-12-14",
+   "description": "ARTnews reported on December 14, 2026 that Representative Chellie Pingree of Maine, the ranking Democrat on the House Appropriations subcommittee on the interior and environment, is set to become the subcommittee's chair and said Democrats would hold hearings on the administration's interference with the Smithsonian Institution (ACI-012). THIN ENTRY drafted from the ARTnews headline and one-line summary only: the article body was not retrievable this run (artnews.com redirected the scan's tools to a paywall), so the scope, timing, and exact framing of the planned hearings are unconfirmed and await enrichment.",
+   "outcome": "Pingree, reported as the incoming subcommittee chair, has signaled hearings into Smithsonian interference; no hearing appears in the public record retrieved this run. [FOLLOW-UP PENDING: whether and when interference hearings are scheduled and held, and confirmation of the reported subcommittee leadership change.]",
+   "tags": [
+    "Political interference",
+    "Institutional risk"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "ARTnews"
+   ],
+   "source": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
+   "additional_sources": [],
+   "themes": [
+    2,
+    4,
+    5
+   ],
+   "notes": "Sub-entry of ACI-012; advances the congressional-oversight thread (cf. ACI-012-V, a Democrat vowing to probe the leaked oversight plan; ACI-012-W, board replacements submitted to Congress). THIN / headline-sourced — enrich from the ARTnews body or the subcommittee's own record, and confirm the reported leadership change. No quotations used because only metadata was retrieved this run.",
+   "interested_parties": "Rep. Chellie Pingree; House Appropriations Subcommittee on the Interior, Environment, and Related Agencies; Smithsonian Institution",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-011",
    "entry_id": "011",
    "seq": 10,
@@ -23916,6 +23951,77 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-518",
+   "entry_id": "518",
+   "seq": 834,
+   "title": "Artists project protest onto MoMA's facade over its OpenAI holiday party",
+   "artist": "N/A",
+   "institution": "Museum of Modern Art (MoMA), New York",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "OpenAI party December 10, 2026; facade projection December 11, 2026",
+   "date_discovered": "2026-12-15",
+   "sort_date": "2026-12-11",
+   "description": "Hyperallergic reported that on December 11, 2026 the activist collectives the Illuminator and the Department of Class Solidarity projected protest messages onto the facade of the Museum of Modern Art (MoMA) in Manhattan, condemning the museum for hosting a holiday party for the artificial-intelligence company OpenAI the previous evening. According to Hyperallergic, the projections criticized MoMA for accepting money from OpenAI and invoked concerns that AI tools scrape artists' work without credit or compensation. The outlet reported that the action came two days after a similar projection series targeted Pioneer Works over its Palantir party (ACI-505), amid wider scrutiny of art institutions' ties to technology companies. Hyperallergic, which first reported the party, said MoMA had not responded to its request for comment on the booking.",
+   "outcome": "The projection protest took place on December 11, 2026; the party proceeded on December 10. No change to MoMA's arrangement with OpenAI has been reported.",
+   "tags": [
+    "Protest art",
+    "AI"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/artists-protest-momas-openai-party-with-guerrilla-projection-on-museum-facade/",
+   "additional_sources": [
+    "https://hyperallergic.com/moma-to-host-openai-holiday-party-as-scrutiny-grows-over-tech-artwashing/"
+   ],
+   "themes": [
+    4,
+    11
+   ],
+   "notes": "Cross-ref ACI-505 (Pioneer Works / Palantir party and projection protest): part of a December 2026 wave of art-world protests over institutions' ties to AI and surveillance-tech firms. Theme 11 for the AI-training-data/scraping objection. Drafted from Hyperallergic (full text); the December 10 party date is corroborated by Hyperallergic's earlier report (retrieved as a snippet).",
+   "interested_parties": "The Illuminator; Department of Class Solidarity; Museum of Modern Art (MoMA); OpenAI",
+   "coverage_geography": "US",
+   "follow_up_pending": false
+  },
+  {
+   "id": "ACI-519",
+   "entry_id": "519",
+   "seq": 835,
+   "title": "Museum of the City of New York declines to host 'Israel's Lobby' book town hall",
+   "artist": "N/A",
+   "institution": "Museum of the City of New York",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Reported December 8, 2026",
+   "date_discovered": "2026-12-15",
+   "sort_date": "2026-12-08",
+   "description": "The Intercept reported on December 8, 2026 that the Museum of the City of New York, a privately operated museum, had declined to host a privately organized town-hall event built around the book Israel's Lobby: America in the Grip of a Foreign Power (2026) by Eli Clifton and Ian Lustick, which the organizers were finalizing as a venue booking when museum staff said it would not go ahead. The event was to feature Clifton and Lustick in a conversation moderated by Peter Beinart of Jewish Currents and Representative Delia Ramirez. According to The Intercept, the museum told the organizers it was \"not the right venue for this particular event\" and that the program \"falls outside the scope of the Museum's programming,\" and a museum spokesperson said the museum \"reviews every request to use its space\" and that its programs explore \"the people, places, and ideas that shape New York's iconic character.\" Clifton told The Intercept the decision reflected the chilling effect he and Lustick describe in the book, contending that pro-Israel events were acceptable while events examining Israel's influence were not. Hyperallergic reported on December 11 that the event was relocated to another Manhattan venue.",
+   "outcome": "The museum declined to host the event, which was moved to a different venue; the organizers characterized the decision as content-based while the museum cited its programming scope.",
+   "tags": [
+    "Censorship"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Intercept",
+    "Hyperallergic"
+   ],
+   "source": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book/",
+   "additional_sources": [
+    "https://hyperallergic.com/nyc-museum-withdraws-as-host-of-book-event-about-israel-lobby/"
+   ],
+   "themes": [
+    4
+   ],
+   "notes": "Analytical frame: anticipatory obedience / externalised censorship (CLAUDE.md §14) — the museum frames the decision as programming scope while the authors call it content-based suppression; the entry logs the dispute, not the Index's own verdict. The 'Censorship' tag is flagged for review (see PR 'For your review'). Drafted from The Intercept (full text, reference source); quotes are the museum's statements as carried by The Intercept; the relocation detail is from Hyperallergic.",
+   "interested_parties": "Museum of the City of New York; Eli Clifton; Ian Lustick; Peter Beinart (Jewish Currents); Rep. Delia Ramirez",
+   "coverage_geography": "US",
+   "follow_up_pending": false
   }
  ]
 }
