@@ -36,6 +36,7 @@ DOMAIN_TO_OUTLET = {
     "artnews.com": "ARTnews",
     "artforum.com": "Artforum",
     "hyperallergic.com": "Hyperallergic",
+    "theintercept.com": "The Intercept",  # added 2026-12-15 scan (ACI-519 MCNY)
     "theartnewspaper.com": "The Art Newspaper",
     "sanfernandosun.com": "San Fernando Valley Sun",
     "middleeasteye.net": "Middle East Eye",
