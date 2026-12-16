@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 735
  },
  "cases": [
   {
@@ -12097,6 +12097,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-050-S",
+   "entry_id": "050-S",
+   "seq": 775,
+   "title": "White House ballroom: Senate Democrats probe $300m TikTok settlement routed to DC projects",
+   "artist": "N/A",
+   "institution": "White House; US Department of Justice / National Park Service (Donations account), Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "11 December 2026",
+   "date_discovered": "2026-12-16",
+   "sort_date": "2026-12-11",
+   "description": "Al Jazeera reported on 11 December 2026 that four Democratic US senators -- Patty Murray, Chris Van Hollen, Jeff Merkley and Jack Reed -- released a letter opening an inquiry into the Trump administration's use of a $300m settlement paid by TikTok, which the senators said was meant to go to the Treasury Department but was instead routed, without congressional oversight, to the National Park Service Donations account and used for construction in Washington, including the president's proposed triumphal arch. According to Al Jazeera, the senators called it a \"corrupt scheme,\" sought a full accounting of how the money was used and under what authority, and asked for information on other legal-settlement funds diverted to the same account; a separate letter to TikTok asked whether the administration's intended use of the money was discussed during settlement negotiations. Al Jazeera reported that the White House said the use of the funds had been \"thoroughly vetted and found to be legal by the Department of Justice,\" and that Trump said he was \"entitled to use\" the settlement funds \"for the enhancement of Washington\"; TikTok did not immediately respond to a request for comment.",
+   "outcome": "A Senate Democratic inquiry was opened into the settlement's routing and use; the administration maintains the spending is legal. [FOLLOW-UP PENDING: the administration's and TikTok's responses to the senators' records request, and any further congressional oversight action.]",
+   "tags": [
+    "Funding dispute",
+    "Political interference",
+    "Legal challenge"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "source": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects",
+   "additional_sources": [],
+   "themes": [
+    2,
+    9
+   ],
+   "notes": "Advances ACI-050-R (NYT reporting that public money and a $300m TikTok settlement funded the DC projects) and relates to the triumphal arch (ACI-038). [FOLLOW-UP PENDING: administration and TikTok responses to the senators' records request.]",
+   "interested_parties": "Sens. Patty Murray, Chris Van Hollen, Jeff Merkley, Jack Reed; TikTok; National Park Service; White House",
+   "coverage_geography": "US, international",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-035-C",
    "entry_id": "035-C",
    "seq": 82,
@@ -23915,6 +23950,150 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-520",
+   "entry_id": "520",
+   "seq": 771,
+   "title": "Russian strikes destroy Khortytsia maritime museum and its 18th-century Dnipro-raised boats",
+   "artist": "N/A",
+   "institution": "Maritime (Shipping) Museum, Khortytsia National Reserve, Zaporizhzhia",
+   "country": "Ukraine",
+   "governance_type": "Democracy",
+   "date_controversy": "13 December 2026",
+   "date_discovered": "2026-12-16",
+   "sort_date": "2026-12-13",
+   "description": "The Art Newspaper reported on 15 December 2026 that Russian drone strikes destroyed the maritime (shipping) museum of the Khortytsia National Reserve in Zaporizhzhia on 13 December 2026. According to the paper, the building held three boats from a fleet sunk at Khortytsia in 1738 that reserve specialists had excavated and conserved; it said the museum was destroyed but did not state what became of the boats. The Art Newspaper reported that Ukraine's culture ministry said Russian drones kept rescuers from arriving promptly and that repeated direct hits caused a large fire, and that the National Maritime Historical Society called the strike deliberate and said the museum was hit five times; Russia's defence ministry did not directly comment, having earlier said it was targeting \"enemy positions\" in the region. Liga.net reported on 13 December 2026 that the museum held the largest collection of ancient anchors in Ukraine and named among its exhibits a Cossack boat of 1736-1739, a Dnieper dowel boat of 1737, an 18th-century brigantine and a 19th-century cargo ship, adding that the extent of the losses was not yet known; it reported that part of the collection, including one boat, had been evacuated from Zaporizhzhia in summer 2026, while the other vessels could not be moved because of their size and fragility.",
+   "outcome": "The museum building was destroyed; the full extent of damage to the vessels and collection was not yet established in initial reporting. Ukraine's culture ministry condemned the strike and called for stronger international support for protecting Ukrainian cultural heritage. [FOLLOW-UP PENDING: confirmation of which vessels and objects were destroyed and the full extent of the losses.]",
+   "tags": [
+    "Cultural property destruction",
+    "Conflict zone",
+    "Russia-Ukraine war"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper",
+    "Liga.net",
+    "NV (The New Voice of Ukraine)",
+    "Odessa Journal"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/15/russian-strikes-destroy-ukrainian-maritime-museum-home-to-rare-18th-century-cossack-boats",
+   "additional_sources": [
+    "https://news.liga.net/en/war/news/russia-destroyed-the-maritime-museum-on-khortytsia-which-housed-a-unique-collection-of-boats",
+    "https://english.nv.ua/nation/russian-drone-strikes-reduce-ukrainian-maritime-museum-to-ashes-50667841.html",
+    "https://odessa-journal.com/khortytsias-museum-of-navigation-destroyed-by-russian-strikes"
+   ],
+   "themes": [],
+   "notes": "War-destruction cluster: cross-references ACI-303 (Russian strike on Beryslav Cossack church) and ACI-346 (Russian strike on Kherson Regional Art Museum). Named-conflict tag: Russia-Ukraine war. [FOLLOW-UP PENDING: full accounting of destroyed vessels.]",
+   "interested_parties": "Khortytsia National Reserve; Ukraine Ministry of Culture; National Maritime Historical Society",
+   "coverage_geography": "Ukraine, international (The Art Newspaper)",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-521",
+   "entry_id": "521",
+   "seq": 772,
+   "title": "Chinchero airport construction near Machu Picchu threatens Sacred Valley Inca heritage",
+   "artist": "N/A",
+   "institution": "Chinchero International Airport project, Cusco region (Peru Ministry of Transport and Communications)",
+   "country": "Peru",
+   "governance_type": "Democracy",
+   "date_controversy": "2019 - ongoing",
+   "date_discovered": "2026-12-16",
+   "sort_date": "2026-12-15",
+   "description": "In a 15 December 2026 feature, The Art Newspaper reported that the under-construction Chinchero International Airport, about 30km from Cusco in the Sacred Valley, risks lasting damage to the surrounding Inca landscape, framing the project as a clash between modernising infrastructure and heritage conservation. According to the paper, construction began in 2019 with a planned 2021 opening; the pandemic pushed it to 2025 and further delays now put the earliest opening at 2028, and the project has faced legal disputes, investigations of officials over contract irregularities, and pressure on local farmers over land acquisition. The Art Newspaper reported that UNESCO has called the project a \"massive bottleneck\" that would increase pressure on Machu Picchu and has asked for a complete cross-border assessment of flight routes, noise and urban growth, calling Peru's submitted assessments partial and late; that ICOMOS warned aircraft vibration could threaten the stability of Inca walls; and that Peru has said UNESCO's recommendations are not binding and issued a certificate stating there are no archaeological remains at the excavation site. Tourism minister Rogers Martin Valencia Espinoza defended the project, the paper reported, while anthropologist Elias Mujica was among the critics quoted. The project has drawn objection since construction began: The Art Newspaper reported in May 2019 that a petition started by art historian Natalia Majluf opposed the airport, and in February 2021 that the World Monuments Fund urged the government to halt the next earth-moving phase pending a heritage impact assessment reviewed by UNESCO.",
+   "outcome": "Construction continues, with the earliest projected opening now 2028. UNESCO and ICOMOS have sought a full heritage-impact assessment; Peru's government maintains the recommendations are non-binding and the project will proceed. [FOLLOW-UP PENDING: the 2028 projected opening; the outcome of UNESCO's requested cross-border impact assessment; the contract-irregularity investigations.]",
+   "tags": [
+    "Historic preservation",
+    "UNESCO World Heritage Site",
+    "Archaeological site",
+    "Indigenous rights"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/15/construction-of-airport-in-peruvian-andes-puts-inca-sites-at-risk",
+   "additional_sources": [
+    "https://www.theartnewspaper.com/2019/05/22/opposition-flares-as-perus-government-makes-way-for-airport-near-machu-picchu",
+    "https://www.theartnewspaper.com/2021/02/10/world-monuments-fund-pleads-with-perus-government-to-delay-airport-construction-work-in-the-sacred-valley-of-the-incas"
+   ],
+   "themes": [],
+   "notes": "Threat-to-heritage case (tagged Historic preservation, not Cultural property destruction, per CLAUDE.md: a threat of destruction is Historic preservation + follow-up, flipping to the destruction umbrella only if damage occurs). Parent anchored to the 2019 origin of the controversy; drafted from The Art Newspaper's 15 December 2026 feature, with origin and WMF developments attributed to its 2019 and 2021 reporting. [FOLLOW-UP PENDING: construction milestones and any confirmed damage to Inca sites.]",
+   "interested_parties": "UNESCO; ICOMOS; World Monuments Fund; anthropologist Elias Mujica; art historian Natalia Majluf; Peru tourism minister Rogers Martin Valencia Espinoza",
+   "coverage_geography": "Peru, international (The Art Newspaper)",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-522",
+   "entry_id": "522",
+   "seq": 773,
+   "title": "Ukraine names three suspects, including Moscow-linked clergy, over Scythian gold taken to Spain",
+   "artist": "N/A",
+   "institution": "N/A (antiquities-trafficking case; investigated by Ukraine's Bureau of Economic Security)",
+   "country": "Ukraine",
+   "governance_type": "Democracy",
+   "date_controversy": "14 December 2026 (suspicions announced; items allegedly smuggled 2014-2020, seized in Spain 2023)",
+   "date_discovered": "2026-12-16",
+   "sort_date": "2026-12-14",
+   "description": "The Kyiv Independent reported on 14 December 2026 that Ukraine's Bureau of Economic Security (BEB), with the Security Service of Ukraine and the prosecutor's office, announced suspicions against three Ukrainian citizens over the theft and smuggling of Scythian gold to Spain. According to the report, the three -- described as current and former clergy of the Moscow-linked Ukrainian Orthodox Church (UOC-MP) and a businessman from southern Ukraine -- allegedly stole and smuggled a collection of 82 ancient gold items into the EU between 2014 and 2020, including pectorals, earrings, pendants and medallions dated from the 8th to 4th centuries BCE and attributed to the Scythians. The Kyiv Independent reported that the suspects allegedly used forged documents claiming a UOC-MP church in Zhytomyr Oblast had transferred ownership of the collection -- which the church never owned -- and then transferred the items to a European company as a capital contribution to legitimise ownership and enable a sale. It reported that Spanish law enforcement and Ukrainian detectives seized 13 of the artifacts, valued at over 1 million euros (about $1.07m), in Madrid in 2023, and that the suspects face up to 12 years in prison for suspected theft and smuggling of Ukrainian cultural heritage. The bureau said \"Kyiv is currently working to return these items to Ukraine,\" per the Kyiv Independent.",
+   "outcome": "Ukrainian authorities announced the suspicions and said the investigation continues, with efforts to recover the remaining items and return the seized artifacts to Ukraine; the suspects face up to 12 years in prison. [FOLLOW-UP PENDING: formal charging and prosecution; recovery of the other items; return of the seized gold to Ukraine.]",
+   "tags": [
+    "Repatriation",
+    "Cultural patrimony claim",
+    "Archaeological site",
+    "Legal challenge",
+    "Geopolitics"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "Kyiv Independent",
+    "ARTnews"
+   ],
+   "source": "https://kyivindependent.com/ukraine-charges-3-with-smuggling-scythian-gold-worth-over-1-million-euros-to-spain/",
+   "additional_sources": [
+    "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/"
+   ],
+   "themes": [
+    12
+   ],
+   "notes": "Antiquities-trafficking / source-nation claim (theme 12). Valuation to be reconciled on enrichment: 2023 coverage of the Madrid seizure cited figures as high as ~60m euros, while the December 2026 reporting values the 13 seized items at over 1m euros -- flagged rather than silently merged. [FOLLOW-UP PENDING: prosecution outcome and return of artifacts.]",
+   "interested_parties": "Ukraine Bureau of Economic Security (BEB); Security Service of Ukraine; Ukrainian Orthodox Church (Moscow Patriarchate); Spanish law enforcement",
+   "coverage_geography": "Ukraine, Spain, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-523",
+   "entry_id": "523",
+   "seq": 774,
+   "title": "RN-run Bagnols-sur-Cèze takes over Musée Albert-André management, prompting concern",
+   "artist": "N/A",
+   "institution": "Musée Albert-André, Bagnols-sur-Cèze (Gard), France",
+   "country": "France",
+   "governance_type": "Democracy",
+   "date_controversy": "December 2026",
+   "date_discovered": "2026-12-16",
+   "sort_date": "2026-12-15",
+   "description": "Le Monde reported on 15 December 2026 that the Rassemblement National-led municipality of Bagnols-sur-Cèze, in the Gard, is taking over the management of the Musée Albert-André, a move the paper's headline says has prompted concern. This entry is drawn from the article's headline and abstract; the full body was not retrieved this run (lemonde.fr was not reachable by the scan's tools), so the specific management changes, the parties objecting, and the city's and museum's responses are not yet detailed here.",
+   "outcome": "Thin entry pending enrichment from the full Le Monde text and local Gard coverage. [FOLLOW-UP PENDING: the specific changes to the museum's management under the RN municipality, who is objecting and why, and any response from the city or the museum.]",
+   "tags": [
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Le Monde"
+   ],
+   "source": "https://www.lemonde.fr/culture/article/2026/12/15/dans-le-gard-a-bagnols-sur-ceze-la-reprise-de-la-gestion-du-musee-albert-andre-par-la-mairie-rn-suscite-l-inquietude_6821859_3246.html",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "Thin dragnet entry from Le Monde headline/abstract (snippet-grade; full text not retrieved this run). Flag for enrichment on a Francophone trawl with local Gard outlets. [FOLLOW-UP PENDING: full detail of the management change and objections.]",
+   "interested_parties": "",
+   "coverage_geography": "France",
    "follow_up_pending": true
   }
  ]
