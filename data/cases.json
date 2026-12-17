@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 735
  },
  "cases": [
   {
@@ -16756,6 +16756,43 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-046-V",
+   "entry_id": "046-V",
+   "seq": 772,
+   "title": "Lincoln Memorial: planning commission moves to exempt Trump's riverfront promenade from its review",
+   "artist": "N/A",
+   "institution": "National Capital Planning Commission; Lincoln Memorial grounds, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "NCPC special meeting December 15, 2026",
+   "date_discovered": "2026-12-17",
+   "sort_date": "2026-12-15",
+   "description": "The National Capital Planning Commission (NCPC) is moving to waive its review authority over President Trump's planned promenade connecting the Lincoln Memorial and the Potomac River, a step the Associated Press reported would likely remove a hurdle for a project Trump has called personally important. According to the AP, the commission held a special meeting on Tuesday to discuss exempting the promenade, acting on a motion from its chairman, Mark Paoletta — a White House Office of Management and Budget lawyer whom Trump appointed chairman in the summer — that relies on a century-old report to Congress stating that projects authorized under a 1925 law do not require the commission's approval, and that declares the promenade is not a \"building\" and so does not trigger the commission's authority over \"federal public buildings.\" The AP reported that the promenade and a planned luxury golf course in East Potomac Park were scheduled for review at a special planning-commission meeting on 31 December, set to take place just before the Democratic Party takes control of Congress in early January.",
+   "outcome": "The NCPC is moving to exempt the promenade from its approval authority ahead of a 31 December special meeting and the change of control in Congress. [FOLLOW-UP PENDING: whether the exemption is adopted, the outcome of the 31 December meeting, and any legal challenge.]",
+   "tags": [
+    "Architectural preservation",
+    "Landmark dispute",
+    "Design controversy",
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Associated Press"
+   ],
+   "source": "https://ktar.com/national-news/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-046; develops the \"Trump Promenade\" announced at ACI-046-F. Drafted from the Associated Press (via KTAR, 15 December 2026; full text). ktar.com mapped to Associated Press (wire carrier) in check_provenance this run. The AP text carries no named-speaker quotes; the quoted terms are the motion's own language. Cross-ref the arch exemption/approval thread at ACI-038.",
+   "interested_parties": "Mark Paoletta (NCPC chairman; White House OMB); National Capital Planning Commission; President Trump",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-038-L",
    "entry_id": "038-L",
    "seq": 465,
@@ -17045,6 +17082,43 @@
    "notes": "Sub-entry of ACI-038; follows ACI-038-R (Sept 9, administration targets November for final approval) and the excavation litigation at ACI-038-Q. THIN / SNIPPET-GRADE: drafted from search-result snippets of NBC News, NPR, and The Washington Post; direct fetches of NPR and Axios were blocked this run, so there is no full-text retrieval and no quotations. Enrich on a US-local trawl day.",
    "interested_parties": "President Trump; Interior Secretary Doug Burgum; Rep. Don Beyer; Vietnam veterans plaintiffs (see ACI-038-R)",
    "coverage_geography": "US, Europe",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-038-AB",
+   "entry_id": "038-AB",
+   "seq": 771,
+   "title": "Trump Triumphal Arch: Justice Department appeal casts the arch as a national-security necessity",
+   "artist": "N/A",
+   "institution": "Columbia Island / Arlington Memorial Bridge approach, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Filing December 14, 2026",
+   "date_discovered": "2026-12-17",
+   "sort_date": "2026-12-14",
+   "description": "In a court filing on 14 December 2026, the US Department of Justice pressed its appeal of the early-December decision halting work on President Trump's proposed 250-foot triumphal arch near Arlington National Cemetery, framing the structure as a national-security necessity, The Art Newspaper reported. According to The Art Newspaper, the filing cites a national-security emergency, asserting that \"ongoing and developing threats will subject the public to dramatic risks of harm and death,\" and argues that the military needs the arch \"for purposes of drone and countersniper fire,\" and that Washington, DC — including Arlington National Cemetery and the Pentagon — is \"totally vulnerable to attack\" without it; the outlet says the filing offers no supporting evidence. The Art Newspaper reports that the bulk of the filing argues the plaintiffs — who include a Vietnam War veteran, members of the Kennedy family and the local governments of Virginia and the District of Columbia — lack standing, and disputes that the arch would cast a shadow over Arlington. US District Judge Tanya Chutkan, who blocked the arch earlier in the month (see ACI-038-Z), had found the government's national-security concerns \"vague and inchoate.\" Norm Eisen of the Democracy Defenders Fund, quoted by The Art Newspaper, called the motion \"untethered from the law and reality\" and said he was confident the DC Circuit would uphold the district court's order.",
+   "outcome": "The project remains blocked by preliminary injunctions in the DC and Virginia cases; the administration's appeal, now resting substantially on a national-security argument, is pending before the appellate courts. [FOLLOW-UP PENDING: the DC Circuit and Fourth Circuit rulings on the appeals and any stay, and the merits decisions in both cases.]",
+   "tags": [
+    "Design controversy",
+    "Political art",
+    "Landmark dispute",
+    "Legal challenge"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/16/department-justice-appeals-trump-arch-construction-halt-washington-dc",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-038; follows the notice of appeal at ACI-038-AA and the Chutkan injunction at ACI-038-Z. Drafted from The Art Newspaper (Helen Stoilas, 16 December 2026; full text; quoted phrases verified verbatim). The appellate venue (DC Circuit) is named via Eisen's statement, consistent with ACI-038-AA. The Associated Press and The Guardian carried the same 14 December filing (seen in search results, not cited here).",
+   "interested_parties": "US Department of Justice; Judge Tanya Chutkan; Norm Eisen (Democracy Defenders Fund); plaintiffs: a Vietnam War veteran, Kennedy family members, the Commonwealth of Virginia and the District of Columbia",
+   "coverage_geography": "US",
    "follow_up_pending": true
   },
   {
@@ -21065,6 +21139,39 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-331-E",
+   "entry_id": "331-E",
+   "seq": 773,
+   "title": "Gwangju Biennale: Taiwan Pavilion row spreads to cancelled China exchanges; pressure grows on CEO",
+   "artist": "N/A",
+   "institution": "Gwangju Biennale Foundation; Gwangju / South Jeolla Province, South Korea",
+   "country": "South Korea",
+   "governance_type": "Democracy",
+   "date_controversy": "Exchange cancellations reported December 15, 2026",
+   "date_discovered": "2026-12-17",
+   "sort_date": "2026-12-15",
+   "description": "The dispute over the \"Taiwan Pavilion\" naming at the 16th Gwangju Biennale has spread well beyond culture, into youth, agricultural and academic exchanges between Gwangju and South Jeolla Province and their Chinese counterpart governments, the Herald Business (Korea Herald) reported on 15 December 2026. Per the report, a string of exchanges was cancelled or postponed after Chinese artists withdrew from the biennale in early September (see ACI-331-D): Zhoushan withdrew its booth from the Yeosu World Islands Expo; a Guangzhou municipal delegation (6-7 September), a Shanghai women's federation exchange (16-19 September), a Jiangsu instrumental ensemble performance (11-14 September), a Shanxi youth tour (18-24 October), a social-science academy delegation (20-23 October) and a Shanghai culinary team for the Namdo Food Culture Festival (23-25 October) were all cancelled, and a joint exhibition marking 30 years of exchange between the South Jeolla Province Museum of Art and Shanghai (20 October to 6 January 2027) was postponed indefinitely; the paper noted that some exchanges still went ahead, including a Zhejiang youth exchange, an agricultural exchange and a Korea-China ceramics exchange with Jingdezhen. The Herald reported that Chinese Ambassador Dai Bing said on 26 November that public sentiment was not yet ready for China to send pandas to Gwangju, leaving a roughly 35 billion won (about $26.3m) plan for more pandas and a Korea-China panda centre in jeopardy, and that a Gwangju arts-community figure said restoring exchange would require resuming official communication with the Chinese side and that foundation chief executive Yoon Bum-mo must explain his decision-making and responsibility.",
+   "outcome": "Multiple China-South Korea local exchanges have been cancelled or postponed and a panda-cooperation plan left in doubt, as pressure grows on the Biennale Foundation's leadership to account for the naming decision. [FOLLOW-UP PENDING: whether the exchanges and panda cooperation resume, and any accountability action regarding CEO Yoon Bum-mo.]",
+   "tags": [
+    "Geopolitics",
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Korea Herald"
+   ],
+   "source": "https://biz.heraldcorp.com/article/10969707",
+   "additional_sources": [],
+   "themes": [
+    3
+   ],
+   "notes": "Sub-entry of ACI-331; follows the Chinese withdrawal at ACI-331-D. Drafted from the Herald Business / Korea Herald (Seo In-ju, 15 December 2026; full Korean text; the named exchanges, dates and figures verified in source). Statements rendered as reported speech because the source is in Korean. The ARTnews (\"lawmakers call for CEO to resign,\" 16 December) and Artforum (\"foundation faces audit\" / \"Chinese exchange programs in doubt\") items on this fallout were bot-walled and could not be retrieved this run, so the audit and lawmaker-resignation angles are not asserted here — flagged for enrichment. biz.heraldcorp.com mapped to The Korea Herald this run.",
+   "interested_parties": "Gwangju Biennale Foundation; CEO Yoon Bum-mo; Chinese Ambassador to South Korea Dai Bing; Gwangju and South Jeolla provincial governments; South Jeolla Province Museum of Art",
+   "coverage_geography": "South Korea, China",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-333",
    "entry_id": "333",
    "seq": 636,
@@ -23915,6 +24022,71 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-524",
+   "entry_id": "524",
+   "seq": 774,
+   "title": "Rome city government and culture ministry clash over MrBeast's 'Beast Games' Colosseum shoot",
+   "artist": "N/A (Jimmy Donaldson / 'MrBeast' production)",
+   "institution": "Colosseum Archaeological Park / Italian Ministry of Culture; City of Rome",
+   "country": "Italy",
+   "governance_type": "Democracy",
+   "date_controversy": "Dispute surfaced December 10, 2026 (filming summer 2026)",
+   "date_discovered": "2026-12-17",
+   "sort_date": "2026-12-10",
+   "description": "Rome's city government and Italy's Ministry of Culture are at odds over the permission granted for the YouTuber Jimmy Donaldson, known as MrBeast, to film the finale of the reality competition 'Beast Games' inside the Colosseum, the Associated Press reported. According to the AP, Rome's culture councillor Massimiliano Smeriglio said the city was not consulted and learned of the shoot only when a teaser aired, arguing that a monument that so strongly represents Rome to the world should have been discussed with the city. The Ministry of Culture, which manages the Colosseum, defended the decision, calling the programme \"an expression of contemporary global popular culture\" and saying it was not a commercial activity; Simone Quilici, director of the Colosseum Archaeological Park, said the filming took place at night after closing hours during the summer, did not interfere with visitor access, was \"carried out under careful supervision,\" and complied with rules on lighting, noise and protection of the monument. The AP reported that the ministry said the shoot brought in two million euros (about $2.15m) toward a new museum, and that the Colosseum segment is expected to air on 13 January.",
+   "outcome": "The permitting of the shoot has opened a jurisdictional dispute between the City of Rome and the national Ministry of Culture; the Colosseum episode is set to air 13 January 2027. [FOLLOW-UP PENDING: any formal city action, review of the permitting process, or ministry response.]",
+   "tags": [
+    "UNESCO World Heritage Site",
+    "Financialization"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Associated Press"
+   ],
+   "source": "https://www.cp24.com/news/entertainment/2026/12/10/beast-games-comes-to-romes-colosseum-and-the-city-of-rome-and-culture-ministry-clash-over-filming/",
+   "additional_sources": [],
+   "themes": [
+    10
+   ],
+   "notes": "New parent. Drafted from the Associated Press (via CP24, 10 December 2026; full text). cp24.com mapped to Associated Press (wire carrier) this run. Quoted phrases are the AP's English rendering of the ministry's and Quilici's statements; Smeriglio's objection is given as reported speech. The Colosseum sits within the 'Historic Centre of Rome' UNESCO World Heritage property. The New York Times also covered the dispute (not cited). TAG/THEME CALL flagged for review: logged as a contested-use / heritage-commercialisation case (city vs. ministry jurisdiction over a monument), tags and theme 10 provisional.",
+   "interested_parties": "Jimmy Donaldson ('MrBeast') / Beast Industries; Italian Ministry of Culture; Simone Quilici (Colosseum Archaeological Park); Massimiliano Smeriglio (Rome culture councillor)",
+   "coverage_geography": "Italy, US, Europe",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-525",
+   "entry_id": "525",
+   "seq": 775,
+   "title": "Santa Monica designates Route 66 Googie diner Mel's Drive-In a city landmark",
+   "artist": "Armet & Davis (architects, 1960)",
+   "institution": "Santa Monica Landmarks Commission",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Landmarks Commission vote December 14, 2026",
+   "date_discovered": "2026-12-17",
+   "sort_date": "2026-12-14",
+   "description": "The Santa Monica Landmarks Commission voted 6-0 on the night of 14 December 2026 to designate Mel's Drive-In — the former Penguin Coffee Shop, a 1960 Googie-style building by the firm Armet & Davis at the corner of Lincoln and Olympic, at the western end of Route 66 — a city landmark, LAist reported. According to LAist, the designation protects the building, its soaring roof and penguin-topped sign and the parcel, and adds a requirement that the angled plate-glass windows stay transparent; a 1962 addition and the 2018 interior recreation were left unprotected. The owner, ValueRock, which bought the property in 2020, floated plans in October for an eight-story apartment building on the site and did not oppose the designation, and can still develop the property provided the protected features are preserved. The Santa Monica Conservancy and the Los Angeles Conservancy, which nominated the building, said they support housing on the site as long as the diner is kept; Nina Fresco of the Santa Monica Conservancy said, \"The right thing is to build housing and keep the penguin.\"",
+   "outcome": "The diner is a city landmark; the owner may still redevelop the site but must preserve the protected features, and a City Council appeal — not expected, as the owner did not object — remains possible. [FOLLOW-UP PENDING: ValueRock's formal development application and any appeal of the designation.]",
+   "tags": [
+    "Historic preservation",
+    "Landmark dispute",
+    "Adaptive reuse"
+   ],
+   "court_case": "No",
+   "coverage_tier": "Regional",
+   "outlets": [
+    "LAist"
+   ],
+   "source": "https://laist.com/news/food/mels-drive-in-gets-landmark-status-in-santa-monica-although-apartments-could-still-come",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent. Drafted from LAist (Gab Chabran, 15 December 2026; full text; Fresco quote verified verbatim). Googie coffee-shop architecture by Armet & Davis; the building opened as the Penguin Coffee Shop in 1960 and reopened as Mel's in 2018. BORDERLINE, flagged for review: the landmark designation was not opposed by the owner, but it answers organised preservation advocacy against an eight-story redevelopment proposal (the Santa Monica and Los Angeles Conservancies, ~200 letters of support, a public rally). The Los Angeles Times also covered the vote (not cited).",
+   "interested_parties": "Santa Monica Landmarks Commission; ValueRock (owner); Santa Monica Conservancy (Nina Fresco); Los Angeles Conservancy (Andrew Salimian)",
+   "coverage_geography": "US",
    "follow_up_pending": true
   }
  ]
