@@ -50,6 +50,9 @@ DOMAIN_TO_OUTLET = {
     "akp.gov.kh": "Agence Kampuchea Presse",  # added 2026-09-11 scan (ACI-385 Preah Vihear)
     "elespanol.com": "El Español",  # added 2026-09-11 scan (ACI-386 Valladolid)
     "apnews.com": "Associated Press",
+    "ktar.com": "Associated Press",  # added 2026-12-17 scan (AP wire carrier; ACI-046-V promenade)
+    "cp24.com": "Associated Press",  # added 2026-12-17 scan (AP wire carrier; ACI-524 Colosseum)
+    "biz.heraldcorp.com": "The Korea Herald",  # added 2026-12-17 scan (Herald Business; ACI-331-E)
     "npr.org": "NPR",
     "kclu.org": "NPR",
     "livingnewdeal.org": "Living New Deal",
