@@ -103,6 +103,8 @@ DOMAIN_TO_OUTLET = {
     "notus.org": "NOTUS",
     "prospect.org.uk": "Prospect",
     "newsweek.com": "Newsweek",
+    "theweek.com": "The Week",
+    "smithsonianmag.com": "Smithsonian Magazine",
     "theglobeandmail.com": "The Globe and Mail",
     "cbc.ca": "CBC News",
     "tribune.com.pk": "The Express Tribune",

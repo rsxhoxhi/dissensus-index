@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -14837,6 +14837,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-012-Y",
+   "entry_id": "012-Y",
+   "seq": 771,
+   "title": "Smithsonian: Air and Space's Christopher Browne named acting secretary as Bunch retires",
+   "artist": "N/A",
+   "institution": "Smithsonian Institution, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "2026-12-17",
+   "date_discovered": "2026-12-18",
+   "sort_date": "2026-12-17",
+   "description": "On December 17, 2026, the Smithsonian Institution announced that Christopher U. Browne, director of the National Air and Space Museum since 2022, will serve as the institution's acting secretary effective January 14, 2027, according to Smithsonian Magazine, the institution's own publication. Browne joined the Smithsonian in 2017 as a deputy director and previously managed Reagan National and Dulles airports after serving as a U.S. Navy flight officer. He succeeds Lonnie G. Bunch III, who announced his retirement in September 2026 after 38 years at the institution. The appointment was made by Chief Justice John G. Roberts Jr., the Smithsonian's chancellor, and Browne will lead until the Board of Regents selects a permanent 15th secretary, a search the board said it plans to begin in the coming months. The Washington Post and other outlets reported that the leadership transition comes amid the Trump administration's campaign to reshape the Smithsonian's exhibits; the Smithsonian's own announcement did not reference that pressure.",
+   "outcome": "Browne is to assume the acting secretary role on January 14, 2027; the Board of Regents' search for a permanent successor is to begin in the coming months. [FOLLOW-UP PENDING: selection of the permanent 15th secretary and the conduct of Browne's interim tenure amid administration pressure.]",
+   "tags": "Political interference, Institutional risk",
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Smithsonian Magazine",
+    "Washington Post"
+   ],
+   "source": "https://www.smithsonianmag.com/smithsonian-institution/the-smithsonian-institution-has-announced-its-next-acting-secretary-christopher-u-browne-director-of-the-air-and-space-museum-will-succeed-lonnie-g-bunch-iii-180990070/",
+   "additional_sources": [
+    "https://www.washingtonpost.com/style/2026/12/17/smithsonian-names-interim-leader-amid-trumps-push-reshape-its-museums/"
+   ],
+   "themes": [
+    2,
+    4,
+    5
+   ],
+   "notes": "Sub-entry of ACI-012 (Smithsonian exhibitions). Follows ACI-012-P (Bunch's departure announced). Browne steps up from the National Air and Space Museum, one of the eight museums named in the White House review of the Smithsonian.",
+   "interested_parties": "Christopher U. Browne (incoming acting secretary); Lonnie G. Bunch III (outgoing secretary); Chief Justice John G. Roberts Jr. (Smithsonian chancellor); Smithsonian Board of Regents",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-011",
    "entry_id": "011",
    "seq": 10,
@@ -23915,6 +23950,67 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-526",
+   "entry_id": "526",
+   "seq": 772,
+   "title": "'Stop Arming Israel' bomb sculpture installed on the National Mall",
+   "artist": "Hazami Barmada",
+   "institution": "N/A",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "2026-12-16",
+   "date_discovered": "2026-12-18",
+   "sort_date": "2026-12-16",
+   "description": "On December 16, 2026, activist Hazami Barmada installed a bomb-shaped sculpture on the National Mall in Washington, DC, Hyperallergic reported. The sculpture was covered in photographs of Palestinian children killed in Gaza, surrounded by rubble wrapped in red ribbon, and bore large white letters reading 'Stop Arming Israel'; it was built from rubble, foam, chicken wire, and wood. Hyperallergic reported that the piece was installed in response to a display in the office of Republican Senator James Lankford, who had shared a video on X of an MK-82 general-purpose bomb casing decorated as a Christmas tree. The sculpture stood for about three hours before high winds began tearing it apart.",
+   "outcome": "The sculpture stood for roughly three hours before being destroyed by high winds; Hyperallergic reported no official objection or removal.",
+   "tags": "Protest art, Political art",
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/bomb-shaped-stop-arming-israel-artwork-installed-on-national-mall/",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "Temporary unauthorized protest installation on federal parkland; destroyed by weather within hours. Part of the cluster of Gaza-related protest art (cf. ACI-100, ACI-510). Single-source (Hyperallergic) at logging; thin, flagged for enrichment and editorial judgment on inclusion (whether a one-off protest installation with no reported objection or removal rises above ordinary activism). No Dissensus theme fits cleanly; themes left empty.",
+   "interested_parties": "Hazami Barmada (artist); Sen. James Lankford (R-OK)",
+   "coverage_geography": "US",
+   "follow_up_pending": false
+  },
+  {
+   "id": "ACI-527",
+   "entry_id": "527",
+   "seq": 773,
+   "title": "Hitler's Eagle's Nest gutted by fire; Germany debates whether to rebuild the Nazi retreat",
+   "artist": "N/A",
+   "institution": "Kehlsteinhaus (Eagle's Nest), Obersalzberg, Bavaria",
+   "country": "Germany",
+   "governance_type": "Democracy",
+   "date_controversy": "2026-10-23",
+   "date_discovered": "2026-12-18",
+   "sort_date": "2026-10-23",
+   "description": "The Kehlsteinhaus, the Alpine retreat above Obersalzberg built in 1938 and known in English as the Eagle's Nest, was largely destroyed by an apparently deliberate fire in late October 2026, The Week reported. A 33-year-old German national was detained on suspicion of arson and temporarily held in a psychiatric institution, Newsweek reported, adding that authorities later completed an emergency roof over the ruin to protect it over winter while no decision had been made on whether to rebuild. The Week reported that the fire reopened a long-running debate over how Germany should treat the site: Bavarian Interior Minister Joachim Herrmann said authorities would consult historians, local officials, and preservationists to find a solution that continues the work of remembrance, while Nazi-era historian Felix Bohr argued the structure should remain a ruin and that attention should focus on confronting Nazi ideology rather than restoring its settings. Sven Keller of the Obersalzberg Documentation Centre argued that keeping the site open would aid transparency and that fencing it off risked inviting rumor and unwanted pilgrims. Newsweek reported that Bavarian arts minister Markus Blume said taxpayer money should not fund any reconstruction. The Week reported that commentators framed the decision against the resurgence of the far right in Germany and the risk of creating a site of neo-Nazi pilgrimage.",
+   "outcome": "As of reporting in November–December 2026, an emergency roof had been installed over the ruin but no decision had been taken on whether, or how, to rebuild; the site's future remained under debate. [FOLLOW-UP PENDING: Bavaria's decision on reconstruction versus preservation as a ruin, and the funding question.]",
+   "tags": "Vandalism, Historic preservation",
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Week",
+    "Newsweek"
+   ],
+   "source": "https://theweek.com/politics/the-row-over-hitlers-eagles-nest",
+   "additional_sources": [
+    "https://www.newsweek.com/adolf-hitlers-fire-ravaged-eagles-nest-begins-renovation-12770326"
+   ],
+   "themes": [
+    6
+   ],
+   "notes": "Backfill-anchored to the late-October 2026 fire (date_controversy 2026-10-23, the blaze reported by police; Newsweek cites an Oct 24 post-fire webcam image); surfaced via The Art Newspaper's 17 December 2026 coverage of the ongoing debate. The contested claim is over reconstruction of a site whose status as heritage is itself disputed, so per CLAUDE.md tagging discipline the 'Cultural property destruction' umbrella is deliberately NOT applied (contested political/ideological site). 'Vandalism' tags the arson (suspect's motive undetermined, so not 'Iconoclasm'); 'Historic preservation' tags the live reconstruction fight. Theme [6] reflects the preserve-versus-erase debate as an iconoclasm question, not the arson itself. Flagged in review.",
+   "interested_parties": "Joachim Herrmann (Bavarian interior minister); Markus Blume (Bavarian arts minister); Felix Bohr (historian); Sven Keller (Obersalzberg Documentation Centre); Gerald Steinacher (historian)",
+   "coverage_geography": "Germany, UK, US",
    "follow_up_pending": true
   }
  ]
