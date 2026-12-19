@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 734
  },
  "cases": [
   {
@@ -9511,6 +9511,38 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-075-C",
+   "entry_id": "075-C",
+   "seq": 772,
+   "title": "Eisenhower building: new lawsuit challenges Trump's plan to paint the granite landmark white",
+   "artist": "N/A",
+   "institution": "Eisenhower Executive Office Building; Executive Office of the President",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "December 2026",
+   "date_discovered": "2026-12-19",
+   "sort_date": "2026-12-18",
+   "description": "A new lawsuit challenges President Trump's plans to remake sites around the capital, among them the lesser-known Eisenhower Executive Office Building, the 19th-century granite building beside the White House that the administration has proposed painting white, The New York Times reported on 18 December 2026 in a piece by Michael Kimmelman. The filing is the latest turn in litigation over the administration's alterations to the federal monumental core (cf. ACI-075, ACI-075-A, ACI-075-B).",
+   "outcome": "A new legal challenge to the capital-remake plans, including the EEOB repainting, was reported on 18 December 2026; details of the suit were not retrievable this scan. [FOLLOW-UP PENDING: the lawsuit's plaintiffs, scope and court, any ruling, and the status of the EEOB repainting.]",
+   "tags": "Historic preservation, Legal challenge, Political interference, Design controversy, Landmark dispute",
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "The New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-075 (EEOB exterior painting proposal); follows ACI-075-B (paint tests permitted, August 2026). Thin entry drafted from NYT API metadata only (full text not retrieved this run) - needs enrichment to capture the suit's plaintiffs, scope and court. Part of the DC federal-cultural alteration cluster (cf. ACI-046, ACI-005, ACI-038, ACI-050). [FOLLOW-UP PENDING]",
+   "interested_parties": "Trump administration; plaintiffs not identified in retrieved metadata",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-074",
    "entry_id": "074",
    "seq": 155,
@@ -15505,6 +15537,39 @@
    ],
    "notes": "[FOLLOW-UP PENDING] Museum-labor cluster; Theme 4 (Institutional Risk). Same union (UAW Local 2110) as the Whitney unit tracked at ACI-128, but a distinct bargaining unit at a different institution — not a duplicate. Cross-references ACI-096 / 096-F (Seattle Art Museum / SAMWU), ACI-073 (American Folk Art Museum gala picket) and ACI-128 (Whitney / Local 2110 second contract): the second-contract campaigns and strike-authorization tactic recur across the New York and Seattle museum-labor landscape.",
    "interested_parties": "UAW Local 2110 (union representing Guggenheim staff); Solomon R. Guggenheim Museum administration",
+   "coverage_geography": "US, international arts press",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-211-B",
+   "entry_id": "211-B",
+   "seq": 771,
+   "title": "Guggenheim lays off 36 New York staff a week after Abu Dhabi opening; union says it got no notice",
+   "artist": "N/A (museum labor dispute)",
+   "institution": "Solomon R. Guggenheim Museum, New York (UAW Local 2110)",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "December 18, 2026",
+   "date_discovered": "2026-12-19",
+   "sort_date": "2026-12-18",
+   "description": "On 18 December 2026 the Solomon R. Guggenheim Museum in New York laid off 36 employees, about 14 percent of its roughly 250-person New York staff, a week after the opening of the 1-billion-dollar Guggenheim Abu Dhabi, The Art Newspaper reported. A museum spokesperson attributed the cuts to longstanding financial challenges in New York and described them as part of a restructuring, and the first comprehensive strategic planning process in more than a decade, intended to strengthen the institution's finances. Foundation director Mariet Westermann told The New York Times, as cited by The Art Newspaper, that the Guggenheim was about to begin the first serious capital campaign in its 89-year history; the museum had recently paid 4.4 million dollars to exit a Lower Manhattan office lease early. UAW Local 2110, which said it represents 21 of the 36 laid-off workers, said it received no advance notice of the layoffs and no opportunity to bargain, and its chair, Drew Reynolds, said the approach ran counter to the museum's stated mission. Under the contract ratified earlier in 2026, affected workers receive severance of three weeks or one week per year of service, whichever is greater, plus an additional week.",
+   "outcome": "36 employees laid off as of 18 December 2026; UAW Local 2110 said it was given no notice or chance to bargain. [FOLLOW-UP PENDING: any union grievance or bargaining response over the lack of notice, and whether further restructuring or capital-campaign plans follow.]",
+   "tags": "Labor dispute, Institutional crisis",
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper",
+    "The New York Times"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
+   "additional_sources": [
+    "https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html"
+   ],
+   "themes": [
+    4
+   ],
+   "notes": "Sub-entry of ACI-211 (Guggenheim / UAW Local 2110 second-contract campaign); follows ACI-211-A (second contract ratified, October 2026). Cross-references ACI-296 (Guggenheim Abu Dhabi opening / Gulf Labor boycott) - the layoffs were widely framed as the New York consequence of the institution's Gulf expansion. Museum-labor cluster; Theme 4 (Institutional Risk). [FOLLOW-UP PENDING]",
+   "interested_parties": "UAW Local 2110; Drew Reynolds (Local 2110 chair); Mariet Westermann (Solomon R. Guggenheim Foundation director); Solomon R. Guggenheim Museum administration",
    "coverage_geography": "US, international arts press",
    "follow_up_pending": true
   },
@@ -23915,6 +23980,66 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-528",
+   "entry_id": "528",
+   "seq": 773,
+   "title": "Suspected forgeries of Picasso, Dali and Matisse seized in European investigation",
+   "artist": "Pablo Picasso; Salvador Dali; Henri Matisse (works allegedly forged)",
+   "institution": "N/A (law-enforcement investigation)",
+   "country": "Multiple (Europe)",
+   "governance_type": "Democracy",
+   "date_controversy": "December 2026",
+   "date_discovered": "2026-12-19",
+   "sort_date": "2026-12-18",
+   "description": "Authorities in three European countries are investigating a network suspected of forging works by Pablo Picasso, Salvador Dali and Henri Matisse, and thousands of artworks suspected to be forgeries have been seized, The New York Times reported on 18 December 2026. This entry is drafted from the Times's headline and abstract retrieved via its developer API; the full article was not available to this scan, so the specific countries involved, the number of works, any arrests or indictments, and whether the seizures relate to a particular exhibition or dealer are not yet captured.",
+   "outcome": "An international forgery investigation and seizure reported on 18 December 2026; specifics beyond the headline and abstract were not retrievable this scan. [FOLLOW-UP PENDING: the countries and authorities involved, the scale of the seizure, any arrests or charges, and the works and sellers implicated.]",
+   "tags": "Art market fraud, Authenticity, Legal challenge",
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "The New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+   "additional_sources": [],
+   "themes": [
+    10
+   ],
+   "notes": "New parent (art-market fraud / forgery cluster; cf. ACI-071, ACI-259, ACI-371, ACI-385/-A, ACI-456). Thin entry drafted from NYT API metadata only - the full report and corroborating coverage (also carried by The Guardian and ARTnews, both bot-walled to this scan) could not be read this run; needs enrichment. Possible relationship to prior European forgery-network investigations (e.g. the 2024 'Operation Cariatide' Italy/Spain/France/Belgium case) should be checked on review before confirming this as a distinct event. [FOLLOW-UP PENDING]",
+   "interested_parties": "European law-enforcement authorities (not identified in retrieved metadata)",
+   "coverage_geography": "Europe, international arts press",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-529",
+   "entry_id": "529",
+   "seq": 774,
+   "title": "King George V statue, beheaded in 2024, restored in Melbourne with explanatory signage",
+   "artist": "Leslie Bowles (original 1952 statue); Louis Laumen (replacement head)",
+   "institution": "City of Melbourne; Kings Domain",
+   "country": "Australia",
+   "governance_type": "Democracy",
+   "date_controversy": "Statue beheaded June 10, 2024; restored December 2026",
+   "date_discovered": "2026-12-19",
+   "sort_date": "2026-12-18",
+   "description": "A bronze statue of King George V in Kings Domain, Melbourne - a 3.7-metre seated figure sculpted by Leslie Bowles and unveiled in 1952 - was beheaded in an overnight attack on 10 June 2024, the King's Birthday public holiday in Victoria, when activists used ladders and an angle grinder to remove the head, The Art Newspaper reported. The attack was described as part of a wave of actions against statues linked to British colonisation; the severed head later appeared on stage at a March 2025 Melbourne concert by the hip-hop group Kneecap. Because the original moulds were lost when the Galizia foundry closed in 1984, the City of Melbourne commissioned sculptor Louis Laumen to model a replacement head from archival photographs and 3D scans; it was cast by the Fundere foundry, reattached by Sculpture Co., and the memorial was reinstalled earlier in December 2026 alongside new signage explaining its history. Melbourne's Lord Mayor, Nick Reece, said the signage allowed changing attitudes to be acknowledged without rewarding vandalism. In January 2026 Victoria Police charged a man with criminal damage and handling stolen goods over the 2024 attack, and the case remains before the courts.",
+   "outcome": "The restored statue was reinstalled in December 2026 with new interpretive signage; a man charged in January 2026 over the 2024 beheading remains before the courts. [FOLLOW-UP PENDING: the outcome of the criminal case over the beheading.]",
+   "tags": "Vandalism, Iconoclasm, Conservation, Historical erasure",
+   "court_case": "Pending",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+   "additional_sources": [],
+   "themes": [
+    6
+   ],
+   "notes": "New parent, backfill-dated to the 10 June 2024 beheading (origin) but drafted from The Art Newspaper's December 2026 restoration report - contemporaneous 2024 coverage (e.g. SBS News) was not retrieved this run and is needed for enrichment per the backfill-dating rule. Part of an Australian anti-colonial statue-attack pattern (Captain Cook and Queen Victoria memorials, January-February 2024, per TAN) - check for an existing parent before confirming as standalone. Contested political monument: tagged Vandalism/Iconoclasm/Historical erasure, not the cultural-property-destruction umbrella (heritage status itself contested). [FOLLOW-UP PENDING]",
+   "interested_parties": "City of Melbourne; Lord Mayor Nick Reece; Victoria Police; Louis Laumen (sculptor of replacement head)",
+   "coverage_geography": "Australia, UK/international arts press",
    "follow_up_pending": true
   }
  ]
