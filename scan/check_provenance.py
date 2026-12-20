@@ -92,6 +92,7 @@ DOMAIN_TO_OUTLET = {
     "thelocal.fr": "The Local",
     "lemonde.fr": "Le Monde",
     "aljazeera.com": "Al Jazeera",
+    "thewrap.com": "TheWrap",
     "newschannel5.com": "NewsChannel5",
     "usnews.com": "U.S. News & World Report",
     "fox17.com": "Fox 17 Nashville",

@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -23916,6 +23916,106 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-530",
+   "entry_id": "530",
+   "seq": 771,
+   "title": "Belgium seizes up to 6,500 artworks in forgery probe tied to fake-Picasso show in Brittany",
+   "artist": "N/A (seized works falsely attributed to Picasso, Monet, Dalí and others)",
+   "institution": "Liège public prosecutor's office (Belgium); Château de Kerouzère exhibition, Brittany (France)",
+   "country": "Belgium",
+   "governance_type": "Democracy",
+   "date_controversy": "Seizure announced 18 December 2026 (searches earlier in December 2026)",
+   "date_discovered": "2026-12-20",
+   "sort_date": "2026-12-18",
+   "description": "Belgian police seized thousands of artworks in an investigation into a suspected international forgery network, Al Jazeera reported on 18 December 2026. Prosecutors in the eastern city of Liège said in a statement that between 5,500 and 6,500 pieces were taken during searches of homes and storage facilities earlier in December. According to Al Jazeera, the network allegedly sold counterfeits as works by celebrated artists including Pablo Picasso, Claude Monet and Salvador Dalí, among others, and investigators also recovered blank certificates of authenticity, stamps and seals that could have been used to falsify artworks' provenance. The investigation began early in 2026 after Italian authorities alerted their Belgian counterparts to suspicious exhibitions, and French police later helped uncover the network's activities; prosecutors said the operation stretched across Belgium, France, Italy and Türkiye. Al Jazeera reported that the activity surfaced around an exhibition at the Château de Kerouzère in Brittany, western France, which was shut down after experts found that \"nearly every piece inspected was fake.\" Belgian prosecutors did not name the main suspect; Al Jazeera noted that the French newspaper Ouest-France had earlier in 2026 identified him as Jean-Christophe Hubert, a Belgian art enthusiast described as the curator of the Brittany Picasso exhibition, and that French prosecutors in Brest had opened an investigation into his death earlier in December. Belgian prosecutors said he had died by suicide, which ended criminal proceedings against him, while the wider investigation remained open.",
+   "outcome": "Between 5,500 and 6,500 works and provenance-faking materials were seized; the named suspect is dead and proceedings against him are closed, but the broader cross-border investigation continues. [FOLLOW-UP PENDING: whether further suspects are charged, the scale of confirmed forgeries, and any recovery or destruction of the seized works.]",
+   "tags": [
+    "Art market fraud",
+    "Authenticity",
+    "Market opacity",
+    "Legal challenge"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "International",
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "source": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
+   "themes": [
+    10
+   ],
+   "notes": "New parent; art-market-fraud/authenticity cluster (theme 10). Cross-references other forgery/counterfeiting cases: ACI-385 (alleged $6.7M fake-Warhol ring), ACI-456 (French court investigates fraud claim over Picasso silver plates), ACI-071 (Bankowski counterfeit scheme). Drafted narrowly from the Al Jazeera report (18 Dec 2026, full-text this run); the one quoted phrase (\"nearly every piece inspected was fake\") is verbatim from that article. The 5,500–6,500 count and the Brittany-exhibition trigger are Al Jazeera's; the suspect's name is attributed to Ouest-France as carried by Al Jazeera, not independently retrieved this run. The seizure was widely reported internationally (Euronews, Brussels Times, OCCRP and others seen in search but not fetched full-text this run); those outlets are not cited as sources. [FOLLOW-UP PENDING] flag set for the ongoing investigation.",
+   "interested_parties": "Liège public prosecutor's office; Jean-Christophe Hubert (named suspect, deceased, per Ouest-France via Al Jazeera); Brest prosecutors (France); Italian authorities",
+   "coverage_geography": "Belgium, France, Italy, Türkiye, International",
+   "follow_up_pending": true,
+   "additional_sources": []
+  },
+  {
+   "id": "ACI-531",
+   "entry_id": "531",
+   "seq": 772,
+   "title": "China cancels 'Dune: Part Three' advance screenings over costume designer's Dalai Lama remark",
+   "artist": "Jacqueline West (costume designer); Denis Villeneuve (director)",
+   "institution": "China's Film Bureau / film regulators; Legendary East; Warner Bros.",
+   "country": "China",
+   "governance_type": "Authoritarian",
+   "date_controversy": "Advance screenings cancelled; reported 18 December 2026",
+   "date_discovered": "2026-12-20",
+   "sort_date": "2026-12-18",
+   "description": "Advance Chinese screenings of \"Dune: Part Three\" were cancelled after the film's costume designer linked one of its garments to the Dalai Lama, TheWrap reported on 18 December 2026. According to unnamed sources cited by TheWrap, China's Film Bureau told theaters the screenings would be cancelled and that a \"red line\" had been crossed; no official explanation was issued publicly. The reported trigger was an interview the costume designer Jacqueline West gave to W magazine about the robe worn by Timothée Chalamet's Paul Atreides. West said, as quoted by TheWrap, that it was \"inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy.\" Warner Bros. distributes the film in most territories, while Legendary Pictures' Chinese subsidiary, Legendary East, handles the China rollout; Legendary did not immediately respond to TheWrap's request for comment. TheWrap reported that the planned 31 December theatrical release in China was in jeopardy, though not confirmed cancelled, and that director Denis Villeneuve was still scheduled to be in Beijing the following week for promotional events. TheWrap noted historical precedent: in 1997 Beijing barred domestic companies from working with the studios behind Martin Scorsese's Dalai Lama biopic \"Kundun\" and the Brad Pitt film \"Seven Years in Tibet.\"",
+   "outcome": "Advance screenings were cancelled with no stated official reason; the 31 December wide release and the director's Beijing promotional events were reported as uncertain. [FOLLOW-UP PENDING: whether the 31 December China release proceeds, any official Chinese statement, and whether the studios respond.]",
+   "tags": [
+    "Censorship",
+    "Geopolitics",
+    "Political interference"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "TheWrap"
+   ],
+   "source": "https://thewrap.com/creative-content/movies/dune-part-three-chinese-screenings-canceled-dalai-lama-controversy",
+   "themes": [],
+   "notes": "New parent. BORDERLINE (flagged for review): a film-censorship case rather than a gallery/museum/public-art dispute — logged on the censorship + geopolitics axis (cf. ACI-498, the Florence/Netflix Michelangelo 'David' case, which the Index already tracks film). Drafted narrowly from TheWrap (18 Dec 2026, full-text this run); the Film Bureau action is attributed to TheWrap's unnamed sources, and West's quote is attributed to W magazine as carried by TheWrap. Le Monde and the NYT also covered it but were not retrievable full-text this run (Le Monde blocked; NYT metadata-only). Themes left empty — no Dissensus theme fits state censorship of a film cleanly. [FOLLOW-UP PENDING] for the 31 December release.",
+   "interested_parties": "China's Film Bureau / film regulators; Jacqueline West (costume designer); Denis Villeneuve (director); Legendary East; Warner Bros.",
+   "coverage_geography": "US, China, International",
+   "follow_up_pending": true,
+   "additional_sources": []
+  },
+  {
+   "id": "ACI-532",
+   "entry_id": "532",
+   "seq": 773,
+   "title": "German business arts association recalls 150+ loaned works from museums to sell its collection",
+   "artist": "Various (Hans Purrmann, Karl Hartung, Werner Heldt, Horst Antes, Peter Brüning and others)",
+   "institution": "Kulturkreis der deutschen Wirtschaft; Suermondt-Ludwig-Museum (Aachen); Kunstmuseum Bonn; Neue Nationalgalerie (Berlin)",
+   "country": "Germany",
+   "governance_type": "Democracy",
+   "date_controversy": "Loans recalled ahead of Lempertz auctions (4–5 December; online to 11 December 2026); reported 18 December 2026",
+   "date_discovered": "2026-12-20",
+   "sort_date": "2026-12-18",
+   "description": "The Kulturkreis der deutschen Wirtschaft (Association of Arts and Culture of the German Economy), founded in 1951, is selling its entire collection of more than 600 works and has recalled more than 150 publicly accessible pieces that had been on long-term loan to German museums, The Art Newspaper reported on 18 December 2026. Managing director Rodger Masou told the paper the proceeds would fund the association's programmes for emerging artists, saying \"the collection was never an end in itself for us.\" Among the recalled works, according to The Art Newspaper, were Hans Purrmann's \"Tessiner Landschaft\" (1948) and Karl Hartung's bronze \"Liegende\" (c. 1947–48), on loan to the Suermondt-Ludwig-Museum in Aachen since the 1950s; works by Horst Antes and Peter Brüning at the Kunstmuseum Bonn, on loan since 1962; and Werner Heldt's \"Pfingsttag\" (1952), formerly on permanent loan to the Neue Nationalgalerie in Berlin, which sold for €57,150 at Lempertz. The auction house held live sales on 4–5 December and an online sale closing 11 December, alongside a fixed-price \"ART TO GO\" event in Berlin. Curators objected to the short notice and the absence of a chance to buy the works first: Wibke Birth of the Aachen museum said it \"would have appreciated the opportunity to explore the possibility of acquiring them,\" and the Kunstmuseum Bonn's director Claudia Emmert said the recall \"came at very short notice and was a complete surprise to us,\" adding that purchase was not feasible at the expected prices and that the trend of ending permanent loans in economic downturns is \"regrettable.\" The Kulturkreis said it had informed museums months ahead within the required notice periods and did not offer them a separate chance to buy; one museum later reacquired a painting through a foundation and returned it to display.",
+   "outcome": "About 90% of the more than 600 works had been sold as of the 18 December 2026 report; more than 150 loaned works were recalled from museums, which publicly objected to the short notice and lack of a first-refusal option.",
+   "tags": [
+    "Deaccessioning",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/18/german-association-recalls-works-from-museums-as-it-sells-collection",
+   "themes": [
+    10
+   ],
+   "notes": "New parent; deaccessioning / loan-recall dispute (theme 10, art-as-asset). Drafted narrowly from The Art Newspaper (Anzhela Khachaturova, 18 Dec 2026, full-text this run); the quotes from Masou, Birth and Emmert are verbatim from that article. Not a sale by a public museum but by a private business-funded association recalling long-term loans from public museums, which is the contested element (museums lost access without a chance to acquire). follow_up_pending false — the sale is substantially complete and no specific future development is named.",
+   "interested_parties": "Kulturkreis der deutschen Wirtschaft (Rodger Masou, managing director); Wibke Birth (Suermondt-Ludwig-Museum, Aachen); Claudia Emmert (Kunstmuseum Bonn); Neue Nationalgalerie (Berlin); Lempertz (auction house)",
+   "coverage_geography": "Germany, International",
+   "follow_up_pending": false,
+   "additional_sources": []
   }
  ]
 }
