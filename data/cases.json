@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 732
  },
  "cases": [
   {
@@ -23916,6 +23916,77 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-533",
+   "entry_id": "533",
+   "seq": 837,
+   "title": "LACMA names theater for trustee Steve Tisch; film partners withdraw over his Epstein ties",
+   "artist": "N/A",
+   "institution": "Los Angeles County Museum of Art (LACMA)",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Theater naming announced 15 December 2026; partners withdrew mid-December 2026",
+   "date_discovered": "2026-12-21",
+   "sort_date": "2026-12-17",
+   "description": "The Los Angeles County Museum of Art (LACMA) announced on 15 December 2026 that it would name its new theater after board member Steve Tisch, the Oscar-winning producer, New York Giants co-owner and Escape Artists principal, Hyperallergic reported. Shortly afterward, the fashion house Miu Miu pulled a planned film series at the Steve Tisch Theater and Film Independent pulled its partnership, with Hyperallergic reporting that Film Independent was reconsidering its programming. The withdrawals followed a New York Times investigation, published 12 December 2026, into Jeffrey Epstein's network, which described connections between Tisch and Epstein; Hyperallergic reported that the investigation said Epstein referred to Tisch as a shared-interest friend and that Tisch had met four women through Epstein, one of whom, the model Emilie Payet, alleges Tisch sexually assaulted her at his Manhattan apartment. That allegation is unproven and Tisch has not been charged with any crime. Hyperallergic reported that Tisch's representatives at Escape Artists did not respond to its request for comment and that LACMA's only stated action was the theater-naming announcement.",
+   "outcome": "LACMA proceeded with the Tisch naming; Miu Miu and Film Independent withdrew their planned programming at the theater. [FOLLOW-UP PENDING: whether LACMA responds to the withdrawals or revisits the naming, whether other partners withdraw, and the status of the theater's scheduled early-2027 programming.]",
+   "tags": [
+    "Institutional crisis",
+    "Boycott"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic",
+    "The New York Times"
+   ],
+   "source": "https://hyperallergic.com/partners-drop-lacma-over-trustee-steve-tischs-epstein-ties/",
+   "themes": [
+    4
+   ],
+   "notes": "New parent. BORDERLINE (flagged for review): an institutional honoring/naming dispute with organized partner withdrawal, rather than a dispute over a specific artwork -- logged on the institutional-risk axis. Drafted narrowly from Hyperallergic (Anna Lee, 17 December 2026, full text this run), which attributes the partner withdrawals to the Hollywood Reporter and the Epstein connections to a New York Times investigation (12 December 2026, 'Jeffreyland', metadata-only this run and listed in additional_sources). The sexual-assault claim is an unproven allegation; Tisch has not been charged. Hollywood Reporter and the Los Angeles Times also carry the withdrawal reporting but were not retrieved this run. No verbatim quotes used.",
+   "interested_parties": "Steve Tisch (LACMA trustee/producer); Los Angeles County Museum of Art; Miu Miu; Film Independent; Emilie Payet; Jeffrey Epstein (deceased)",
+   "coverage_geography": "US",
+   "follow_up_pending": true,
+   "additional_sources": [
+    "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html"
+   ]
+  },
+  {
+   "id": "ACI-534",
+   "entry_id": "534",
+   "seq": 838,
+   "title": "14th-century Sienese panels nearly sold for 200 euros found to be Nazi-looted Fuld works",
+   "artist": "Attributed to Andrea Vanni (c. 1332-1414)",
+   "institution": "Christie's; Augsburg auction house",
+   "country": "Germany",
+   "governance_type": "Democracy",
+   "date_controversy": "Provenance identified June 2026; panels withdrawn from German sale; NYT report 20 December 2026",
+   "date_discovered": "2026-12-21",
+   "sort_date": "2026-12-20",
+   "description": "Two 14th-century wooden panels depicting scenes from the Passion of Christ, attributed to the Sienese painter Andrea Vanni (c. 1332-1414), were nearly sold for about 200 euros (around $214) at an auction house in Augsburg, Germany, where they had been catalogued as 19th-century works, according to the Seoul Economic Daily's account of reporting by The New York Times. Oliver Rordorf, a Christie's Old Master specialist, spotted the listing on his phone during a June 2026 trip to London and recognised the works as Sienese; archival black-and-white photographs linked them to the Frankfurt Jewish collector Harry Fuld and carried the name Barna da Siena. Christopher Daly, a curator at the Metropolitan Museum of Art, and Emanuele Zappasodi, an associate professor at the University for Foreigners of Siena, concluded the panels were made in 14th-century Siena by Vanni. The collection of Harry Fuld Sr. (1879-1932) passed to his son Harry Fuld Jr., who stored it and left Germany in 1937; the Nazis seized the collection and sold it at auction in 1943. The panels had been kept since that 1943 sale by the family of an elderly couple who later consigned them; their lawyer said the couple knew neither the works' value nor that the Nazis had seized them. After Christie's contacted lawyers for the Fuld side, the Augsburg auction house withdrew the panels, and Christie's plans to sell them in New York in February 2027, with The New York Times reporting a combined estimate of about $1 million. Proceeds are to be divided among the consigning couple, Christie's, the Augsburg auction house and the UK fundraising branch of Magen David Adom, which inherited Fuld Jr.'s estate after he died childless in 1963 and left it to his housekeeper; a lawyer for the charity said roughly 100 items from the Fuld collection seized by the Gestapo remain unaccounted for.",
+   "outcome": "The panels were withdrawn from the German sale after their provenance was established and are to be auctioned by Christie's in New York in February 2027, with proceeds shared with the estate that inherited the Fuld collection. [FOLLOW-UP PENDING: the February 2027 Christie's sale and whether any of the roughly 100 still-missing Fuld works resurface.]",
+   "tags": [
+    "Repatriation"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Seoul Economic Daily",
+    "The New York Times"
+   ],
+   "source": "https://en.sedaily.com/world/2026/12/21/paintings-nearly-sold-for-200-euros-revealed-as-14th",
+   "themes": [
+    12
+   ],
+   "notes": "New parent, Nazi-era restitution/provenance recovery. The New York Times (Catherine Hickley) broke the story on 20 December 2026 but nytimes.com was retrievable only as metadata this run; drafted from the Seoul Economic Daily's English account (21 December 2026, full text, AI-translated from Korean), which summarises the NYT reporting, cross-checked against the NYT abstract for the ~$1M estimate (both URLs cited). Flagged for enrichment/verification against the NYT original. Connects to the broader Nazi-loot restitution thread (cf. ACI-478). The Augsburg auction house was not named in the retrieved full-text account; 'Barna da Siena' was the historic catalogue attribution, superseded by the Vanni attribution. No verbatim quotes used.",
+   "interested_parties": "Harry Fuld Sr. and Harry Fuld Jr. (original owners' estate); Oliver Rordorf (Christie's); Christopher Daly (Metropolitan Museum of Art); Emanuele Zappasodi (University for Foreigners of Siena); Magen David Adom UK",
+   "coverage_geography": "US, Germany",
+   "follow_up_pending": true,
+   "additional_sources": [
+    "https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html"
+   ]
   }
  ]
 }
