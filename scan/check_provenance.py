@@ -92,6 +92,7 @@ DOMAIN_TO_OUTLET = {
     "thelocal.fr": "The Local",
     "lemonde.fr": "Le Monde",
     "aljazeera.com": "Al Jazeera",
+    "finestresullarte.info": "Finestre sull'Arte",  # added 2026-12-22 scan (ACI-535 Villa Albani Torlonia)
     "newschannel5.com": "NewsChannel5",
     "usnews.com": "U.S. News & World Report",
     "fox17.com": "Fox 17 Nashville",

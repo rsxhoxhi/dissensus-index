@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 731
  },
  "cases": [
   {
@@ -23915,6 +23915,38 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-535",
+   "entry_id": "535",
+   "seq": 771,
+   "title": "Intruder decapitates sculptures at Rome's Villa Albani Torlonia; 25-year-old arrested",
+   "artist": "N/A",
+   "institution": "Villa Albani Torlonia, Rome (Torlonia family; Albani antiquities collection)",
+   "country": "Italy",
+   "governance_type": "Democracy",
+   "date_controversy": "18 December 2026",
+   "date_discovered": "2026-12-22",
+   "sort_date": "2026-12-18",
+   "description": "On the evening of 18 December 2026, a man climbed over the perimeter wall of the Villa Albani Torlonia in Rome's Salario district and damaged several works of art in its gardens, decapitating some sculptures and marking others with a pen, before reportedly trying to enter the villa and damaging a window, Finestre sull'Arte reported. The villa, built in the 18th century for Cardinal Alessandro Albani, is one of Rome's most important monumental complexes and is known for its collection of ancient and neoclassical sculpture. Alerted by a report from the Torlonia family, police detained a 25-year-old Italian man from Acerra as he tried to flee. At a hearing a judge upheld the arrest and ordered him held in custody, and granted a defence request for a psychiatric evaluation of his mental capacity; according to Finestre sull'Arte the man identified himself at the hearing as an \"anarchist,\" and his lawyer, Raffaele Magliaro, said his client showed \"obvious distress.\" The article says the full extent of the damage had not yet been determined.",
+   "outcome": "The suspect faces charges of attempted theft and of damaging and defacing cultural property, and was ordered held in custody. A psychiatric evaluation was scheduled for 22 December 2026, and an inspection of the damaged works is to determine the restoration required. [FOLLOW-UP PENDING: the psychiatric evaluation, the criminal proceedings, and the assessed extent of damage and restoration.]",
+   "tags": [
+    "Vandalism",
+    "Cultural property destruction",
+    "Legal challenge"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "Finestre sull'Arte"
+   ],
+   "source": "https://www.finestresullarte.info/en/news/rome-a-25-year-old-man-was-arrested-after-trespassing-in-the-gardens-of-villa-albani-torlonia-and-damaging-works-of-art",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent (provisional ID; finalized at merge). Drafted narrowly from Finestre sull'Arte (English edition, Redazione, 19 December 2026; full text; the quoted words 'anarchist' and 'obvious distress' are verbatim from that report). 'Cultural property destruction' applied on the recognized-significance floor (CLAUDE.md s4): the Villa Albani's antiquities are a collection of recognized cultural and historical significance; mode is 'Vandalism' (a lone individual; no coherent ideological framing reported and a psychiatric evaluation was ordered), so not tagged 'Iconoclasm.' Damage extent and motive unconfirmed at logging; thin pending enrichment from Italian-language sources (e.g. Adnkronos, which Finestre cites).",
+   "interested_parties": "Unnamed 25-year-old suspect (from Acerra); Torlonia family; defence lawyer Raffaele Magliaro; Rome court",
+   "coverage_geography": "Italy",
    "follow_up_pending": true
   }
  ]
