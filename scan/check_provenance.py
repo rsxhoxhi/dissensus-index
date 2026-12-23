@@ -73,6 +73,9 @@ DOMAIN_TO_OUTLET = {
     "newrepublic.com": "The New Republic",
     "mediarelations.gwu.edu": "George Washington University",
     "news.stv.tv": "STV News",
+    "catholicworldreport.com": "Catholic World Report",  # added 2026-12-23 scan (ACI-536 Kathakali Nativity)
+    "ewtnnews.com": "EWTN News",  # added 2026-12-23 scan (ACI-536 Kathakali Nativity)
+    "infovaticana.com": "InfoVaticana",  # added 2026-12-23 scan (ACI-536 Kathakali Nativity)
     "artsprofessional.co.uk": "Arts Professional",
     "upi.com": "UPI",
     "bworldonline.com": "BusinessWorld",
