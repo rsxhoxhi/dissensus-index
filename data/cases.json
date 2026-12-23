@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 732
  },
  "cases": [
   {
@@ -23648,6 +23648,40 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-404-B",
+   "entry_id": "404-B",
+   "seq": 840,
+   "title": "Parthenon Marbles: new British Museum trustee Sadiq Khan urges a sharing deal with Greece",
+   "artist": "N/A",
+   "institution": "British Museum, London; Acropolis Museum, Athens",
+   "country": "United Kingdom",
+   "governance_type": "Democracy",
+   "date_controversy": "Appointment and renewed call reported 23 December 2026 (The Art Newspaper)",
+   "date_discovered": "2026-12-23",
+   "sort_date": "2026-12-23",
+   "description": "According to The Art Newspaper (23 December 2026), the mayor of London, Sadiq Khan, has been appointed a trustee of the British Museum for a four-year term, one of six new trustees named by prime minister Andy Burnham; the paper reported he is thought to be the first serving elected politician to sit on the museum's board. A spokesperson for Khan said he wants Londoners to be able to see the Parthenon (Elgin) Marbles and has urged the British Museum, the UK government, the Greek government and the Acropolis Museum to \"find a way forward so that we can all share these wonderful artefacts.\" The Art Newspaper recalled Khan's 2023 comments to the Greek newspaper Ta Nea backing a display of some sculptures in Athens, and noted that British Museum chair George Osborne had said in 2022 there was a \"deal to be done\" with Greece, a proposal the paper said has since stalled, and that the British Museum Act 1963 currently prevents a full return of the sculptures. The paper reported that the outlet London Centric questioned the appointment of a serving elected politician to the board, and that a British Museum spokesperson said any conflicts could be declared and managed through established processes. The Department for Digital, Culture, Media and Sport was contacted for comment.",
+   "outcome": "Khan has joined the British Museum's board and publicly favours a sharing arrangement; the sculptures remain in the British Museum and the reunification dispute is unresolved, with the 1963 Act still barring a full return.",
+   "tags": [
+    "Repatriation",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/23/london-mayor-sadiq-khana-new-british-museum-trusteecalls-for-parthenon-marbles-sharing-deal",
+   "additional_sources": [],
+   "themes": [
+    5,
+    12
+   ],
+   "notes": "Sub-entry of ACI-404 (British Museum / Parthenon Marbles deal thread). Development: London mayor Sadiq Khan appointed a British Museum trustee and renewing his call for a sharing arrangement. Cross-refs ACI-361 (Burnham position reversal), ACI-404-A (Osborne alternating-display proposal), ACI-380/-A (Frankfurt loan dispute). NOTE: ACI-404-A exists in an unmerged backlog branch and is not present on origin/main; this entry takes the next free sub-letter (B) per the backlog union. Drafted from The Art Newspaper full text this run (reported speech; the spokesperson phrase quoted verbatim).",
+   "interested_parties": "Sadiq Khan (mayor of London, new British Museum trustee); PM Andy Burnham; British Museum chair George Osborne; Greek government; Acropolis Museum",
+   "coverage_geography": "UK, Greece, international",
+   "follow_up_pending": false
+  },
+  {
    "id": "ACI-405",
    "entry_id": "405",
    "seq": 756,
@@ -23916,6 +23950,43 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-536",
+   "entry_id": "536",
+   "seq": 839,
+   "title": "Kathakali Nativity at Vatican exhibition draws syncretism objections; artist defends it",
+   "artist": "Father Antony Francis (Catholic priest, Kerala, India)",
+   "institution": "'100 Presepi in Vaticano' exhibition (Vatican)",
+   "country": "Vatican City",
+   "governance_type": "Theocracy",
+   "date_controversy": "Exhibition opened 8 December 2026; online reaction and artist's response reported 16-18 December 2026 (EWTN News; Catholic World Report)",
+   "date_discovered": "2026-12-23",
+   "sort_date": "2026-12-18",
+   "description": "According to Catholic World Report (18 December 2026), a Kathakali-style Nativity by Father Antony Francis, a Catholic priest from Kerala, India, is on display in the Vatican's '100 Presepi in Vaticano' exhibition (8 December 2026 - 8 January 2027), depicting Jesus, Mary and Joseph with the faces and costumes of Kathakali, a classical Kerala dance-drama. Catholic World Report reported that the work \"sparked a strong reaction online,\" with viewers interpreting it as an act of desecration, heresy or religious syncretism, and that the artist responded publicly: he said the Nativity was intended to express the Christian mystery of Christ's birth through Kerala's cultural language rather than to introduce another religion, and that \"an unfamiliar artistic expression should not automatically be interpreted as an act of desecration, heresy or religious syncretism.\" He cited the Kathakali production Divyakarunya Charitham and the Second Vatican Council's Nostra Aetate as precedents for expressing the Gospel through different cultures, and said viewers from other backgrounds were free to read the work differently. EWTN News, which first reported the work on 16 December 2026, carried the same account. The Spanish outlet InfoVaticana framed the work critically, describing it as exhibiting the Holy Family \"bearing the mark of the pagan god Vishnu\"; Catholic World Report and EWTN report that the green facial colouring is standard Kathakali makeup.",
+   "outcome": "The Nativity remains on display at the Vatican exhibition, which runs to 8 January 2027; the artist has publicly defended the work and no removal has been reported.",
+   "tags": [
+    "Religious objection"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Catholic World Report",
+    "EWTN News",
+    "InfoVaticana"
+   ],
+   "source": "https://www.catholicworldreport.com/2026/12/18/culture-as-a-language-of-faith-priest-responds-to-critics-of-his-kathakali-nativity/",
+   "additional_sources": [
+    "https://www.ewtnnews.com/vatican/culture-as-a-language-of-faith-artist-responds-to-critics-of-the-kathakali-nativity",
+    "https://infovaticana.com/en/2026/12/17/the-vatican-exhibits-a-holy-family-bearing-the-mark-of-the-pagan-god-vishnu/"
+   ],
+   "themes": [
+    8
+   ],
+   "notes": "New parent. Religious-objection controversy over a cross-cultural devotional work (an inculturation-vs-syncretism debate). Drafted narrowly from Catholic World Report (18 Dec 2026, full text this run); corroborated by EWTN News (16/18 Dec 2026, full text this run), the original reporter. InfoVaticana (17 Dec 2026, search snippet this run) carries the critical framing. Hyperallergic also covered it ('Artist Responds to \"Blasphemy\" Accusations', 18 Dec 2026) but its article URL was not retrieved this run, so it is not cited as an outlet. Dissensus theme 8 (artist responsibility to affected audiences). Governance classified as Theocracy for Vatican City (Holy See) - see PR review note.",
+   "interested_parties": "Father Antony Francis (artist); '100 Presepi in Vaticano' exhibition / Vatican; critics including the outlet InfoVaticana",
+   "coverage_geography": "Vatican/Italy, India, US, Spain",
+   "follow_up_pending": false
   }
  ]
 }
