@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 735
  },
  "cases": [
   {
@@ -6902,6 +6902,41 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-108-A",
+   "entry_id": "108-A",
+   "seq": 772,
+   "title": "Reina Sofía values Picasso's Guernica at €0 as it completes contested inventory",
+   "artist": "Pablo Picasso (Guernica, 1937)",
+   "institution": "Museo Nacional Centro de Arte Reina Sofía, Madrid",
+   "country": "Spain",
+   "governance_type": "Democracy",
+   "date_controversy": "Reported 22–23 December 2026",
+   "date_discovered": "2026-12-27",
+   "sort_date": "2026-12-23",
+   "description": "Madrid's Museo Reina Sofía has listed Pablo Picasso's Guernica (1937) at a value of €0 in its inventory, the Spanish daily El Debate reported on 23 December 2026, citing ARTnews, because the museum considers the work to be of incalculable value whose monetary worth cannot, it argues, be reliably determined. According to El Debate, the museum reviewed its entire inventory between May and December and found 8,332 works carried no recorded monetary value; it assigned values to all of them except Guernica. A week earlier the museum had sent Spain's Congress of Deputies a report on problems with its inventory, accounting and tracking of the collection; El Debate noted the report did not mention missing works. El Debate reported that ARTnews had also carried calls for the resignation of director Manuel Segade over his management.",
+   "outcome": "The valuation forms part of the inventory the parliamentary commission demanded by 31 December 2026 (see ACI-108). [FOLLOW-UP PENDING: the Ministry of Culture's response and whether the inventory is accepted as satisfying the commission's 31 December deadline.]",
+   "tags": [
+    "Institutional crisis",
+    "Financialization"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "El Debate"
+   ],
+   "source": "https://www.eldebate.com/cultura/20261223/reina-sofia-incapaz-poner-precio-guernica-valora-inventario-0-euros_494780.html",
+   "additional_sources": [],
+   "themes": [
+    5,
+    4,
+    10
+   ],
+   "notes": "Sub-entry of ACI-108 (Reina Sofía inventory / director threatened over missing artworks); the valuation advances the 31 December 2026 inventory deadline set by the parliamentary commission. Drafted from El Debate (full text), which attributes the valuation to ARTnews (originator; ARTnews's own site was not retrievable this run, so it is credited in prose, not cited). Cross-ref ACI-101 (Guernica loan dispute).",
+   "interested_parties": "Museo Reina Sofía; director Manuel Segade; Spain's Congress of Deputies",
+   "coverage_geography": "Spain, Europe, International",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-012-C",
    "entry_id": "012-C",
    "seq": 236,
@@ -12093,6 +12128,41 @@
    ],
    "notes": "Backfill sub-entry of ACI-050 (CLAUDE.md sec 13), dated to the bill's introduction and the Post's same-day report (Jonathan Edwards & Dan Diamond, 4 Dec 2025; maintainer-supplied full text, logged 'maintainer'/'success'). The Post is the reference source for the news event, Blumenthal's quotes (verbatim) and the White House and preservationist positions. The bill's provisions, sponsor, introduction date and referral follow the primary bill text (GovInfo HTML, fetched in full) per CLAUDE.md sec 8: the Post summarized them as an NCPC demolition trigger, congressional authorization for private funds, 'other restrictions' and injunctions by members of Congress; the text adds the NCPC-approval / 60-day joint-resolution-of-disapproval regime and gives standing to the NCPC, its members and either House as well, before a three-judge panel with direct Supreme Court appeal. Status check 2026-09-28 (private, not cited publicly): the congressional bill-status record (GovInfo BILLSTATUS, machine-readable XML: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3361.xml) shows 0 cosponsors and the 4 Dec 2025 referral as the latest action as of its 2026-09-08 update. It is not linked in the entry because it is raw XML, and congress.gov's human-readable page is 403 to the scan's tools; re-check status on the follow-up sweep. Blumenthal's press release was seen only as a search result and is not cited. govinfo.gov added to check_provenance DOMAIN_TO_OUTLET. Cross-refs: ACI-050-L (same Post article: the architect change); ACI-050-B and ACI-050-E (Senate $1B provision and the congressional-authorization strategy); ACI-050-H and ACI-050-J (litigation over whether the project needs Congress's approval). [FOLLOW-UP PENDING: committee action, cosponsors or vote on S. 3361.]",
    "interested_parties": "Sen. Richard Blumenthal (D-Conn.; sponsor); Senate Committee on Environment and Public Works; National Capital Planning Commission; White House; historic preservationists",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-050-T",
+   "entry_id": "050-T",
+   "seq": 771,
+   "title": "White House ballroom: Times finds East Wing excavation exposed hidden security structures",
+   "artist": "N/A",
+   "institution": "White House East Wing site, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Investigation published 24 December 2026",
+   "date_discovered": "2026-12-27",
+   "sort_date": "2026-12-24",
+   "description": "A New York Times visual investigation published on 24 December 2026 reported that excavation for President Trump's East Wing ballroom exposed the precise locations of a historic underground bomb shelter and other concealed White House structures, according to the Times. The analysis is the latest scrutiny of the ballroom project (see ACI-050), which the administration has itself cast as a national-security matter in related litigation (cf. the Trump triumphal arch appeal, ACI-038). The full article body is paywalled; this entry is drawn from the Times's published abstract via its API.",
+   "outcome": "The ballroom dispute remains in active litigation. [FOLLOW-UP PENDING: enrichment from full text and any official or congressional response to the security-exposure findings.]",
+   "tags": [
+    "Design controversy",
+    "Historic preservation",
+    "Security failure"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "New York Times"
+   ],
+   "source": "https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html",
+   "additional_sources": [],
+   "themes": [
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-050 (White House State Ballroom / East Wing). Thin metadata entry from the NYT API abstract (full body paywalled); URL stored as source per the API-metadata sanction. Cross-ref ACI-038 (arch; national-security framing on appeal).",
+   "interested_parties": "Donald Trump administration; The New York Times (investigation)",
    "coverage_geography": "US",
    "follow_up_pending": true
   },
@@ -23915,6 +23985,107 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-540",
+   "entry_id": "540",
+   "seq": 773,
+   "title": "'Hamilton' producers say Beijing, Shanghai and Hong Kong dates blocked for lack of approvals",
+   "artist": "Lin-Manuel Miranda (Hamilton)",
+   "institution": "Hamilton (musical) touring production; producer Jeffrey Seller",
+   "country": "China",
+   "governance_type": "Authoritarian",
+   "date_controversy": "Reported 26 December 2026",
+   "date_discovered": "2026-12-27",
+   "sort_date": "2026-12-26",
+   "description": "The producers of the musical Hamilton said that planned engagements in Beijing, Shanghai and Hong Kong will not take place because local governments have not issued the required approvals, The New York Times reported on 26 December 2026. According to the Times, the producers described the engagements as confirmed before the approvals were withheld. The full article body is paywalled; this entry is drawn from the Times's published abstract via its API.",
+   "outcome": "The China engagements will not proceed, according to the producers. [FOLLOW-UP PENDING: any response from Chinese authorities or the production, and whether the tour is rescheduled.]",
+   "tags": [
+    "Censorship",
+    "Political interference",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "New York Times"
+   ],
+   "source": "https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html",
+   "additional_sources": [],
+   "themes": [],
+   "notes": "New parent. Thin metadata entry from the NYT API abstract (full body paywalled). Part of a December 2026 pattern of Chinese authorities restricting foreign cultural programming — cf. ACI-531 (China pulls 'Dune: Part Three' screenings, Dec 2026) and reported cancellations of Japanese artists' concerts amid diplomatic tensions. Cross-ref ACI-005 (Hamilton's 2025 Kennedy Center tour cancellation). BORDERLINE: performing-arts scope and a single metadata source — flagged for review.",
+   "interested_parties": "Lin-Manuel Miranda; producer Jeffrey Seller; municipal authorities in Beijing, Shanghai and Hong Kong",
+   "coverage_geography": "US, China, International",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-541",
+   "entry_id": "541",
+   "seq": 774,
+   "title": "Thyssen postpones Esther Aldaz performance indefinitely; Canary artists' group alleges censorship",
+   "artist": "Esther Aldaz",
+   "institution": "Museo Nacional Thyssen-Bornemisza, Madrid; Centro Atlántico de Arte Moderno (CAAM)",
+   "country": "Spain",
+   "governance_type": "Democracy",
+   "date_controversy": "Performance postponed; open letter 23 December 2026",
+   "date_discovered": "2026-12-27",
+   "sort_date": "2026-12-23",
+   "description": "The Museo Thyssen-Bornemisza in Madrid postponed indefinitely a performance by Gran Canaria artist Esther Aldaz, 'Sesión de entrenamiento', that had been scheduled for 16 December 2026 as part of its 'Visión y presencia' cycle, elDiario.es reported on 23 December 2026. According to elDiario, the museum said in a social-media statement that its management took the decision — without the involvement of curator Semíramis González or the CAAM — and that it acted out of respect for a judicial investigation and the rights of those involved. The Asociación Islas Canarias de Artistas Visuales (AICAV), in an open letter dated 23 December 2026, called the postponement censorship, arguing that no judicial ruling required suspending the work and that the measure places the burden on the alleged victim. elDiario reported that Aldaz had earlier in December filed a police complaint against CAAM artistic director Orlando Britto alleging sexual assault — an allegation not established in court, to which the presumption of innocence applies. AICAV said its complaint is directed at the institutions' response, not at Britto.",
+   "outcome": "The performance has no new date. [FOLLOW-UP PENDING: whether the Thyssen reschedules the performance and any institutional or ministerial response to AICAV's open letter.]",
+   "tags": [
+    "Censorship",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "Regional",
+   "outlets": [
+    "elDiario.es"
+   ],
+   "source": "https://www.eldiario.es/canariasahora/sociedad/artistas-visuales-canarias-denuncian-censura-aplazamiento-performance-esther-aldaz-thyssen_1_13757281.html",
+   "additional_sources": [],
+   "themes": [
+    2,
+    4
+   ],
+   "notes": "New parent. Spanish regional case, thin English coverage; enrich on the Wednesday Europe trawl. The 'censorship' characterization is AICAV's, stated in its 23 December open letter; the Thyssen frames the step as respecting a judicial investigation. Drafted from elDiario.es (full text). Sensitive: linked to Aldaz's December police complaint against CAAM director Orlando Britto (unproven; presumption of innocence). BORDERLINE — flagged for review, including the 'Censorship' tag.",
+   "interested_parties": "Esther Aldaz; Museo Thyssen-Bornemisza; curator Semíramis González; CAAM / Orlando Britto; Asociación Islas Canarias de Artistas Visuales (AICAV)",
+   "coverage_geography": "Spain",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-542",
+   "entry_id": "542",
+   "seq": 775,
+   "title": "Nefertiti statue shatters during removal from Minya square in Egypt, drawing public objection",
+   "artist": "N/A (public monument; fiberglass replica)",
+   "institution": "Minya city / governorate authorities, Egypt",
+   "country": "Egypt",
+   "governance_type": "Authoritarian",
+   "date_controversy": "Reported 19 December 2026",
+   "date_discovered": "2026-12-27",
+   "sort_date": "2026-12-19",
+   "description": "A head statue of Queen Nefertiti that stood at a square on the Nile corniche in the city of Minya, Egypt, broke apart when it was lifted by a mobile crane during its removal, and video of the incident spread on social media, Al Jazeera reported on 19 December 2026. According to Al Jazeera, the head of Minya center and city, Oweis Ghariani, said the removal was part of a plan to redevelop the square and that the piece — which he described as a decades-old hollow fiberglass replica rather than a historical artifact, reinforced internally with iron and concrete — could not be moved without breaking; he said it would be replaced by a larger new statue about three metres to the north. Al Jazeera reported that artists, writers, academics and activists criticised the handling of the piece, called it a cultural symbol associated with the governorate, and that some demanded an investigation into who was responsible and whether public money had been wasted.",
+   "outcome": "The statue was destroyed in the removal; officials said it will be replaced. [FOLLOW-UP PENDING: whether an investigation is opened and the installation of the announced replacement statue.]",
+   "tags": [
+    "Removal",
+    "Demolition",
+    "Community objection"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "source": "https://www.aljazeera.net/news/2026/12/19/إعدام-الملكة-نفرتيتي-تحطم-مجسمها",
+   "additional_sources": [],
+   "themes": [
+    1,
+    9
+   ],
+   "notes": "New parent. Non-anglophone find (Arabic), caught in the Sunday dragnet; thin English coverage — enrich on the Saturday Middle East / North Africa trawl. Drafted from Al Jazeera (full text). Not tagged under 'Cultural property destruction': officials describe the piece as a decades-old fiberglass replica, not a recognized historical artifact, so the recognized-significance floor (CLAUDE.md §4) is not met.",
+   "interested_parties": "Minya city/governorate authorities; Oweis Ghariani (head of Minya center and city); local artists and academics",
+   "coverage_geography": "Egypt, Arab world",
    "follow_up_pending": true
   }
  ]
