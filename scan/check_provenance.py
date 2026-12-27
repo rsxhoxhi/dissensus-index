@@ -175,6 +175,9 @@ DOMAIN_TO_OUTLET = {
     "cornyn.senate.gov": "Office of Senator John Cornyn",  # added 2026-09-30 scan (ACI-391-A Reif v. Republic of Austria amicus)
     "biobiochile.cl": "BioBioChile",  # added 2026-10-08 (ACI-411 backfill, 2020 San Francisco de Borja fire)
     "centrolatinoamericanodelvitral.org": "Centro Latinoamericano del Vitral",  # added 2026-10-08 (ACI-411/-A heritage corroboration)
+    "aljazeera.net": "Al Jazeera",  # added 2026-12-27 scan (ACI-542 Minya Nefertiti statue, Arabic site)
+    "eldebate.com": "El Debate",  # added 2026-12-27 scan (ACI-108-A Reina Sofía Guernica valuation)
+    "eldiario.es": "elDiario.es",  # added 2026-12-27 scan (ACI-541 Thyssen / Aldaz performance)
 }
 
 ALIASES = {
