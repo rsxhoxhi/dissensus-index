@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -23915,6 +23915,117 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-436-B",
+   "entry_id": "436-B",
+   "seq": 771,
+   "title": "East Potomac Park: D.C. sues to block NCPC's New Year's Eve vote on Trump projects",
+   "artist": "N/A",
+   "institution": "National Capital Planning Commission; Office of the D.C. Attorney General; U.S. District Court for the District of Columbia",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Suit filed mid-December 2026; NCPC special meeting set for 31 December 2026",
+   "date_discovered": "2026-12-29",
+   "sort_date": "2026-12-24",
+   "description": "The National Capital Planning Commission (NCPC) scheduled a special meeting for 31 December 2026, starting at 10am Eastern and set to adjourn at 11pm, with a tentative agenda allowing it to conclude no later than the morning of 3 January 2027 — the day a new Congress convenes — according to an Associated Press report carried by WJLA. On the agenda were a final vote to redevelop East Potomac Park as a championship-level golf course (see ACI-436), consideration of a draft plan for the Tidal Basin, an earlier approval step for a promenade near the Lincoln Memorial (see ACI-046), and approval of preliminary and final plans to renovate and paint the granite exterior of the Eisenhower Executive Office Building (see ACI-075). The District of Columbia, through Attorney General Brian Schwalb, had sued to block the meeting; AP, via WJLA, reported that U.S. District Judge Ana Reyes, who had already issued a preliminary injunction in the golf-course case, was overseeing the litigation and asked at a 18 December emergency hearing, “Why the hurry?” WJAR reported that the AG's office, joined by D.C. Council chair Phil Mendelson, argued the special meeting violates federal law and the commission's own rules and prevents residents from weighing in, with Schwalb calling it in a statement “an illegal attempt to force these massive projects through at the eleventh hour,” and that the NCPC capped public testimony on the 31 December items at five hours, cutting individual speakers to two minutes. The New York Times reported on 28 December that the commission was racing to advance four proposals on New Year's Eve before additional Democratic members join it.",
+   "outcome": "The NCPC's 31 December 2026 special meeting and the four project votes remained set while the District's lawsuit to block them was pending before Judge Reyes. [FOLLOW-UP PENDING: the court's ruling on D.C.'s motion to block the meeting, and whether the NCPC holds the New Year's Eve votes on the East Potomac Park golf course, the Tidal Basin, the Lincoln Memorial promenade and the Eisenhower Executive Office Building.]",
+   "tags": [
+    "Design controversy",
+    "Legal challenge",
+    "Historic preservation",
+    "Landmark dispute",
+    "Political interference"
+   ],
+   "court_case": "Pending",
+   "coverage_tier": "National",
+   "outlets": [
+    "WJLA",
+    "WJAR",
+    "New York Times"
+   ],
+   "source": "https://wjla.com/news/local/dc-ncpc-national-capital-planning-trump-golf-course-eisenhower-projects-washington-public-backlash-congress-final-vote-lawsuit",
+   "additional_sources": [
+    "https://turnto10.com/news/nation-world/washington-dc-east-potomac-park-promenade-eisenhower-executive-office-building-attorney-general-federal-planning-new-years-eve-vote-trump-cherry-trees-politics-remodel",
+    "https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html"
+   ],
+   "themes": [
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-436 (East Potomac Park golf-course redevelopment; Judge Reyes's preliminary injunction). Cross-refs: ACI-046 (Lincoln Memorial riverfront promenade), ACI-075 (EEOB granite repainting), ACI-038 (Trump triumphal arch), ACI-050 (White House ballroom) — federal monumental-core projects all moving through the NCPC. Drafted from the AP report carried by WJLA (24 Dec 2026, full text; Reyes 'Why the hurry?' verbatim); the Schwalb 'illegal attempt…eleventh hour' quote and the five-hour testimony cap are from WJAR/turnto10 (17–18 Dec 2026, full text); the 28 Dec 'four proposals' framing is from the New York Times (metadata only, via NYT API). NOTE for merge: parent ACI-436/-A and the cross-referenced sub-entries live in the unmerged daily-scan backlog, not yet on origin/main — position this sub-entry after the last ACI-436 entry and reconcile themes with the parent. Could alternatively anchor a new NCPC-omnibus parent; filed as a sub of ACI-436 because the golf course is the lead agenda item and shares Judge Reyes's case. [FOLLOW-UP PENDING: Reyes ruling; the 31 Dec votes.]",
+   "interested_parties": "D.C. Attorney General Brian Schwalb; D.C. Council chair Phil Mendelson; U.S. District Judge Ana Reyes; National Capital Planning Commission; Trump administration",
+   "coverage_geography": "US",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-543",
+   "entry_id": "543",
+   "seq": 772,
+   "title": "UK Border Force seizes Dubai-bound ancient Pazuzu demon head at Heathrow",
+   "artist": "N/A",
+   "institution": "UK Border Force; British Museum (identification)",
+   "country": "United Kingdom",
+   "governance_type": "Democracy",
+   "date_controversy": "Seizure 20 November 2026 (reported 29 December 2026)",
+   "date_discovered": "2026-12-29",
+   "sort_date": "2026-11-20",
+   "description": "The Art Newspaper reported on 29 December 2026 that UK Border Force officers at Heathrow Airport had seized a 10cm stone head depicting Pazuzu, the Mesopotamian king of the wind demons, from a passenger's suitcase on 20 November 2026; the passenger was travelling to Dubai and said they had bought the object from a market stall. According to the paper, curators in the British Museum's Middle East department identified the head as Mesopotamian and dated it to around 800–500 BCE, and the museum valued it at £100,000. Paul Collins, the British Museum's Keeper of the Middle East, said the museum greatly valued its long-standing relationship with UK Border Force, and a Home Office statement said officers had formally seized the antiquity on 20 November.",
+   "outcome": "The antiquity was formally seized by UK Border Force; the report described no onward ownership claim or legal proceeding. [FOLLOW-UP PENDING: any source-nation claim, forfeiture or return proceeding, and a determination of the head's origin and lawful ownership.]",
+   "tags": [
+    "Antiquities trafficking",
+    "Archaeological site"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "The Art Newspaper"
+   ],
+   "source": "https://www.theartnewspaper.com/2026/12/29/uk-customs-confiscate-dubai-bound-ancient-demon-head",
+   "additional_sources": [],
+   "themes": [
+    12
+   ],
+   "notes": "New parent; antiquities-trafficking/cultural-property cluster. Thin, single-source (The Art Newspaper, Gareth Harris, 29 Dec 2026, full text). BORDERLINE INCLUSION flagged for editorial judgment: a customs interdiction of a smuggled antiquity with no identified source-nation claimant and no reported dispute — logged under the 'err toward showing more' threshold; the contested-claim bar is arguable. 'BCE' is house style (source gave '800–500 BC'). Home Office/British Museum statements given as reported speech.",
+   "interested_parties": "UK Border Force; British Museum (Paul Collins, Keeper of the Middle East); UK Home Office; unnamed passenger",
+   "coverage_geography": "UK",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-544",
+   "entry_id": "544",
+   "seq": 773,
+   "title": "Russian drone strike damages Dnipro Center for Contemporary Culture",
+   "artist": "N/A",
+   "institution": "Dnipro Center for Contemporary Culture (DCCC); Artsvit gallery; Alliance Française",
+   "country": "Ukraine",
+   "governance_type": "Democracy",
+   "date_controversy": "Drone strike overnight 18–19 December 2026",
+   "date_discovered": "2026-12-29",
+   "sort_date": "2026-12-18",
+   "description": "A Russian drone strike overnight on 18–19 December 2026 damaged a 19th-century brick building in central Dnipro, Ukraine, that is listed in the local cultural heritage and houses the city's contemporary art centre, the Artsvit gallery and an Alliance Française centre, Euronews reported. Euronews reported significant material damage — a video posted by a French foreign-ministry spokesperson showed shattered glass and a window frame pushed into a debris-covered room — and that no one was injured, with the centre's director, Irina Plikarchouk, and Ukrainian foreign minister Andrii Sybiha saying no one was present at the time. Artforum identified the damaged institution as the Dnipro Center for Contemporary Culture (DCCC) and dated the strike to 18 December. Euronews reported that Pascal Confavreux, spokesperson for the French foreign ministry, said the institutions were among many cultural and educational sites attacked by Russia during the war and that the Alliance Française network in Ukraine would continue its activities, and that Ukraine's foreign ministry condemned the strike as part of Russia's assault on Ukrainian cultural life.",
+   "outcome": "The heritage-listed building sustained significant material damage; no casualties were reported. [FOLLOW-UP PENDING: the extent of damage to the collections and spaces, any restoration, and whether the centre's programming is suspended.]",
+   "tags": [
+    "Cultural property destruction",
+    "Conflict zone",
+    "Russia-Ukraine war",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Euronews",
+    "Artforum"
+   ],
+   "source": "https://es.euronews.com/2026/12/20/un-edificio-de-la-alianza-francesa-en-dnipro-queda-danado-por-un-dron-ruso-en-la-guerra-en",
+   "additional_sources": [
+    "https://www.artforum.com/news/russian-drones-ukraines-dnipro-center-for-culture-1234766851/"
+   ],
+   "themes": [],
+   "notes": "New parent in the Russia-Ukraine war cultural-destruction cluster; cross-references ACI-303 (wooden church), ACI-520 (Khortytsia maritime museum) and ACI-187 (Kyiv Pechersk Lavra). Drafted from Euronews (Spanish edition, 20 Dec 2026, full text), which frames the strike around the Alliance Française centre and gives the night from Friday to Saturday rather than a calendar date (i.e. 18–19 December). The institution name 'Dnipro Center for Contemporary Culture' and the 18 December date are from Artforum (28 Dec 2026, RSS summary; full text behind a bot wall this run). Statements from the French and Ukrainian foreign ministries are given as reported speech because the retrieved Euronews text is in Spanish (no verbatim English).",
+   "interested_parties": "Dnipro Center for Contemporary Culture (Irina Plikarchouk, director); Artsvit gallery; Alliance Française; French foreign ministry (Pascal Confavreux); Ukrainian foreign ministry (Andrii Sybiha)",
+   "coverage_geography": "Europe, Ukraine, France",
    "follow_up_pending": true
   }
  ]
