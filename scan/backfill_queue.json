@@ -2,53 +2,6 @@
  "_about": "Backfill drip queue (DAILY_SCAN_ROUTINE.md Step 2.4a). Drafted 2026-09-28 during the follow-up flag cleanup: each item is a researched development that answers a date-passed flag. The daily scan inserts at most 2 items per run: re-fetch every URL in 'refetch' and log it (the provenance gate needs this run's records), re-verify each claim and quote against the retrieved text, assign the next free sub-entry letter under 'parent' (the draft_id letter is provisional), seq = max+1, date_discovered = run date, then apply 'resolves' to the answered entry ({ID} = the assigned id), delete the item here, and list it in the PR's 'For your review' as a queued backfill. Thin items (snippet-sourced) say so in their notes.",
  "items": [
   {
-   "draft_id": "ACI-038-T",
-   "parent": "ACI-038",
-   "queued": "2026-09-28",
-   "refetch": [
-    "https://www.spokesman.com/stories/2026/sep/04/judge-reinforces-order-barring-immediate-work-on-t/"
-   ],
-   "entry": {
-    "title": "Trump Triumphal Arch: judge requires 48 hours' notice before site work, exempting artifact survey",
-    "artist": "N/A",
-    "institution": "Memorial Circle, Arlington Memorial Bridge approach, Washington DC",
-    "country": "United States",
-    "governance_type": "Democracy",
-    "date_controversy": "Order issued 4 September 2026",
-    "sort_date": "2026-09-04",
-    "description": "U.S. District Judge Tanya Chutkan on 4 September 2026 ordered the Trump administration to give 48 hours' notice before engaging in any activity on the site of the proposed 250-foot arch near Arlington National Cemetery, except for work to identify underground cultural artifacts, Reuters reported. The ruling came a day after Interior Secretary Doug Burgum announced work would start soon, and in response to a request for a temporary restraining order from lawyers for three military veterans and an architectural historian (see ACI-038-Q), who argued the administration has \"no legal basis for the construction work.\" The government told the court the planned excavation was \"not construction, or demolition in preparation for construction, of an arch,\" but four test pits to assess whether artifacts or cultural materials are present, starting on or after 21 September and with the site restored by 31 October.",
-    "outcome": "Site activity other than the artifact survey requires 48 hours' notice to the court. [FOLLOW-UP PENDING: whether the test-pit survey proceeds and any notice of further work; the court's ruling on the veterans' underlying claims.]",
-    "tags": [
-     "Design controversy",
-     "Legal challenge",
-     "Landmark dispute",
-     "Architectural preservation"
-    ],
-    "court_case": "Yes",
-    "coverage_tier": "National",
-    "outlets": [
-     "Reuters"
-    ],
-    "source": "https://www.spokesman.com/stories/2026/sep/04/judge-reinforces-order-barring-immediate-work-on-t/",
-    "additional_sources": [],
-    "themes": [
-     1,
-     2,
-     9
-    ],
-    "notes": "Sub-entry of ACI-038; resolves the pending ruling at ACI-038-Q. Drafted from Reuters (David Shepardson, 4 Sep 2026) as carried verbatim by the Spokesman-Review (full text; quotes verified verbatim); spokesman.com is mapped to Reuters in check_provenance as a wire carrier. Sourcing settled in maintainer review (2026-10-02): reuters.com itself blocks the scan's tools and is paywalled for the maintainer, and the only reuters.com URL found is Reuters' earlier filing story, so the syndicated copy stands. Primary record for later enrichment: the order in Lemmon v. Trump, 1:26-cv-00544 (D.D.C.), CourtListener docket 72301112. Lead, not logged: later reports (Law&Crime and others; not retrieved) of a DOJ motion to dissolve the 48-hour order and the judge's refusal.",
-    "interested_parties": "Judge Tanya Chutkan; Michael Lemmon, Shaun Byrnes, Jon Gundersen (veterans); Calder Loth (architectural historian); Interior Secretary Doug Burgum; Justice Department",
-    "coverage_geography": "US",
-    "follow_up_pending": true
-   },
-   "resolves": {
-    "id": "ACI-038-Q",
-    "action": "clear",
-    "update": "Update: on 4 September 2026 the judge required 48 hours' notice before site work other than the artifact survey ({ID}).",
-    "why": "answered at {ID}, which carries the remaining questions."
-   }
-  },
-  {
    "draft_id": "ACI-331-D",
    "parent": "ACI-331",
    "queued": "2026-09-28",
@@ -89,56 +42,6 @@
     "action": "clear",
     "update": "Update: the Chinese artists announced their formal withdrawal on 3 September 2026 ({ID}).",
     "why": "answered at {ID}."
-   }
-  },
-  {
-   "draft_id": "ACI-330-A",
-   "parent": "ACI-330",
-   "queued": "2026-09-28",
-   "refetch": [
-    "https://www.washingtonexaminer.com/news/justice/4736179/woman-accused-of-vandalizing-wwii-memorial-pleads-not-guilty-released/",
-    "https://www.justice.gov/usao-dc/pr/kentucky-woman-indicted-two-counts-vandalizing-national-malls-world-war-ii-memorial-dc"
-   ],
-   "entry": {
-    "title": "World War II Memorial vandalism: suspect indicted, pleads not guilty to two felonies",
-    "artist": "N/A (National World War II Memorial; designed by Friedrich St. Florian)",
-    "institution": "National World War II Memorial (National Mall); National Park Service; U.S. Attorney's Office for the District of Columbia",
-    "country": "United States",
-    "governance_type": "Democracy",
-    "date_controversy": "Indicted 27 August 2026; pleaded not guilty 21 September 2026",
-    "sort_date": "2026-09-21",
-    "description": "Melissa Farris, 41, of Elizabethtown, Kentucky, pleaded not guilty on 21 September 2026 before U.S. District Judge Trevor N. McFadden to two felony counts, destruction of a veterans' memorial and destruction of government property, over the 13 August defacement of the National World War II Memorial, and was released on her own personal recognizance, the Washington Examiner reported. The U.S. Attorney's Office for the District of Columbia said a grand jury had returned the two-count indictment on 27 August 2026.",
-    "outcome": "Case pending in federal court after not-guilty pleas. [FOLLOW-UP PENDING: trial, plea agreement or other resolution of the charges.]",
-    "tags": [
-     "Vandalism",
-     "Protest art",
-     "Political art",
-     "Legal challenge"
-    ],
-    "court_case": "Yes",
-    "coverage_tier": "National",
-    "outlets": [
-     "Washington Examiner",
-     "US Department of Justice"
-    ],
-    "source": "https://www.washingtonexaminer.com/news/justice/4736179/woman-accused-of-vandalizing-wwii-memorial-pleads-not-guilty-released/",
-    "additional_sources": [
-     "https://www.justice.gov/usao-dc/pr/kentucky-woman-indicted-two-counts-vandalizing-national-malls-world-war-ii-memorial-dc"
-    ],
-    "themes": [
-     6,
-     7
-    ],
-    "notes": "Sub-entry of ACI-330; the indictment superseded the 3 September preliminary hearing named in ACI-330's flag. Plea details from the Washington Examiner (Kaelan Deese, 21 Sep 2026; full text). The indictment date is from the USAO-DC release, seen as a search result (site blocked; snippet_only), attributed inline.",
-    "interested_parties": "Melissa Farris (defendant); Judge Trevor N. McFadden; U.S. Attorney's Office for the District of Columbia",
-    "coverage_geography": "US",
-    "follow_up_pending": true
-   },
-   "resolves": {
-    "id": "ACI-330",
-    "action": "clear",
-    "update": "Update: Farris was indicted on 27 August and pleaded not guilty on 21 September 2026 ({ID}).",
-    "why": "answered at {ID}, which carries the case forward."
    }
   },
   {
