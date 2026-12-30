@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 733
  },
  "cases": [
   {
@@ -16940,7 +16940,7 @@
    "date_discovered": "2026-09-06",
    "sort_date": "2026-09-05",
    "description": "Vietnam War veterans and an architectural historian asked a federal judge for an emergency order to block excavation for the proposed roughly 250-foot triumphal arch at Memorial Circle after an administration official announced work would begin, according to The Washington Post and NPR. In response, the Justice Department told the court that the imminent work is an archaeological survey rather than construction, according to The New York Times and NPR. NPR reports that the survey entails digging four test pits scheduled no earlier than September 21, that administration lawyers characterized it as standard predecisional information-gathering for compliance with the National Historic Preservation Act, and that the judge directed the administration to give 48 hours' notice before any activity at Memorial Circle beyond on-site information gathering.",
-   "outcome": "The emergency motion is pending; the administration says survey excavation would begin no earlier than September 21, and the court has required 48 hours' notice before other activity at Memorial Circle. Final NCPC approval and, opponents argue, congressional authorization remain outstanding. [FOLLOW-UP PENDING: the court's ruling on the emergency motion and whether excavation begins on or after September 21.]",
+   "outcome": "The emergency motion is pending; the administration says survey excavation would begin no earlier than September 21, and the court has required 48 hours' notice before other activity at Memorial Circle. Final NCPC approval and, opponents argue, congressional authorization remain outstanding. Update: on 4 September 2026 the judge required 48 hours' notice before site work other than the artifact survey (ACI-038-T).",
    "tags": [
     "Design controversy",
     "Legal challenge",
@@ -16967,7 +16967,7 @@
    "notes": "Sub-entry of ACI-038. Follows ACI-038-P (Interior Secretary Burgum's September 3 announcement that excavation would begin within two weeks). Source attribution corrected on maintainer review: the archaeological-survey / four-test-pits detail is NPR's reporting, not the New York Times'.",
    "interested_parties": "Vietnam War veteran plaintiffs; an architectural historian; US Department of Justice; National Park Service; Interior Secretary Doug Burgum",
    "coverage_geography": "US, UK, Europe, global",
-   "follow_up_pending": true
+   "follow_up_pending": false
   },
   {
    "id": "ACI-038-R",
@@ -17046,6 +17046,43 @@
    "interested_parties": "President Trump; Interior Secretary Doug Burgum; Rep. Don Beyer; Vietnam veterans plaintiffs (see ACI-038-R)",
    "coverage_geography": "US, Europe",
    "follow_up_pending": true
+  },
+  {
+   "title": "Trump Triumphal Arch: judge requires 48 hours' notice before site work, exempting artifact survey",
+   "artist": "N/A",
+   "institution": "Memorial Circle, Arlington Memorial Bridge approach, Washington DC",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Order issued 4 September 2026",
+   "sort_date": "2026-09-04",
+   "description": "U.S. District Judge Tanya Chutkan on 4 September 2026 ordered the Trump administration to give 48 hours' notice before engaging in any activity on the site of the proposed 250-foot arch near Arlington National Cemetery, except for work to identify underground cultural artifacts, Reuters reported. The ruling came a day after Interior Secretary Doug Burgum announced work would start soon, and in response to a request for a temporary restraining order from lawyers for three military veterans and an architectural historian (see ACI-038-Q), who argued the administration has \"no legal basis for the construction work.\" The government told the court the planned excavation was \"not construction, or demolition in preparation for construction, of an arch,\" but four test pits to assess whether artifacts or cultural materials are present, starting on or after 21 September and with the site restored by 31 October.",
+   "outcome": "Site activity other than the artifact survey requires 48 hours' notice to the court. [FOLLOW-UP PENDING: whether the test-pit survey proceeds and any notice of further work; the court's ruling on the veterans' underlying claims.]",
+   "tags": [
+    "Design controversy",
+    "Legal challenge",
+    "Landmark dispute",
+    "Architectural preservation"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "Reuters"
+   ],
+   "source": "https://www.spokesman.com/stories/2026/sep/04/judge-reinforces-order-barring-immediate-work-on-t/",
+   "additional_sources": [],
+   "themes": [
+    1,
+    2,
+    9
+   ],
+   "notes": "Sub-entry of ACI-038; resolves the pending ruling at ACI-038-Q. Drafted from Reuters (David Shepardson, 4 Sep 2026) as carried verbatim by the Spokesman-Review (full text; quotes verified verbatim); spokesman.com is mapped to Reuters in check_provenance as a wire carrier. Sourcing settled in maintainer review (2026-10-02): reuters.com itself blocks the scan's tools and is paywalled for the maintainer, and the only reuters.com URL found is Reuters' earlier filing story, so the syndicated copy stands. Primary record for later enrichment: the order in Lemmon v. Trump, 1:26-cv-00544 (D.D.C.), CourtListener docket 72301112. Lead, not logged: later reports (Law&Crime and others; not retrieved) of a DOJ motion to dissolve the 48-hour order and the judge's refusal.",
+   "interested_parties": "Judge Tanya Chutkan; Michael Lemmon, Shaun Byrnes, Jon Gundersen (veterans); Calder Loth (architectural historian); Interior Secretary Doug Burgum; Justice Department",
+   "coverage_geography": "US",
+   "follow_up_pending": true,
+   "id": "ACI-038-T",
+   "entry_id": "038-T",
+   "seq": 771,
+   "date_discovered": "2026-12-30"
   },
   {
    "id": "ACI-007-F",
@@ -20910,7 +20947,7 @@
    "date_discovered": "2026-08-18",
    "sort_date": "2026-08-17",
    "description": "Part of the National World War II Memorial on the Washington Mall was defaced on 13 August 2026 with red and green spray paint and with soap that caused the memorial's fountains to overflow with suds, according to The Washington Post and Reuters. Graffiti reading \"Clean hands Dirty $\" was painted on one surface. The Justice Department charged Melissa Farris, 41, of Kentucky, with two felony counts -- depredation of federal property and destruction of veterans' memorials. In Facebook posts cited by Reuters, Farris said she had planned the 13 August action to protest U.S. tax dollars not being spent on ordinary Americans and to draw attention to what she alleged were \"corporate racketeering, embezzlement and slave labor practices.\" On 17 August a federal judge ordered Farris released pending trial, with conditions including surrendering her passport and remaining in the continental United States; a preliminary hearing is set for 3 September. U.S. Attorney for the District of Columbia Jeanine Pirro, whose office argued Farris posed a flight risk and asked the court to reconsider, publicly criticized the release order.",
-   "outcome": "Open federal prosecution. Farris faces two felony counts and was released pending trial on conditions; a preliminary hearing is scheduled for 3 September 2026.",
+   "outcome": "Open federal prosecution. Farris faces two felony counts and was released pending trial on conditions; a preliminary hearing is scheduled for 3 September 2026. Update: Farris was indicted on 27 August 2026 and pleaded not guilty on 21 September 2026 (ACI-330-A).",
    "tags": "Vandalism, Protest art, Political art, Legal challenge",
    "court_case": "Yes",
    "coverage_tier": "National",
@@ -20927,10 +20964,49 @@
     6,
     7
    ],
-   "notes": "[FOLLOW-UP PENDING: preliminary hearing 3 September 2026; charges unresolved]. New parent. Part of the National Mall protest-vandalism cluster prosecuted by the DC U.S. Attorney's office: cross-ref ACI-046-P (Reflecting Pool vandalism charges dropped by Pirro), ACI-046-I (David Hearn indicted over alleged Reflecting Pool vandalism), and ACI-174 ('86 47' turf vandalism near the Washington Monument). Pirro throughline noted. The WWII Memorial is a modern (2004) national memorial, so this is logged as Vandalism/protest expression, not under the cultural-property-destruction umbrella per CLAUDE.md sec 4.",
+   "notes": "New parent. Part of the National Mall protest-vandalism cluster prosecuted by the DC U.S. Attorney's office: cross-ref ACI-046-P (Reflecting Pool vandalism charges dropped by Pirro), ACI-046-I (David Hearn indicted over alleged Reflecting Pool vandalism), and ACI-174 ('86 47' turf vandalism near the Washington Monument). Pirro throughline noted. The WWII Memorial is a modern (2004) national memorial, so this is logged as Vandalism/protest expression, not under the cultural-property-destruction umbrella per CLAUDE.md sec 4.",
    "interested_parties": "Melissa Farris (accused); Jeanine Pirro (U.S. Attorney, District of Columbia); U.S. Department of Justice; U.S. Park Police; National Park Service",
    "coverage_geography": "US",
-   "follow_up_pending": true
+   "follow_up_pending": false
+  },
+  {
+   "title": "World War II Memorial vandalism: suspect indicted, pleads not guilty to two felonies",
+   "artist": "N/A (National World War II Memorial; designed by Friedrich St. Florian)",
+   "institution": "National World War II Memorial (National Mall); National Park Service; U.S. Attorney's Office for the District of Columbia",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Indicted 27 August 2026; pleaded not guilty 21 September 2026",
+   "sort_date": "2026-09-21",
+   "description": "Melissa Farris, 41, of Elizabethtown, Kentucky, pleaded not guilty on 21 September 2026 before U.S. District Judge Trevor N. McFadden to two felony counts, destruction of a veterans' memorial and destruction of government property, over the 13 August defacement of the National World War II Memorial, and was released on her own personal recognizance, the Washington Examiner reported. The U.S. Attorney's Office for the District of Columbia said a grand jury had returned the two-count indictment on 27 August 2026.",
+   "outcome": "Case pending in federal court after not-guilty pleas. [FOLLOW-UP PENDING: trial, plea agreement or other resolution of the charges.]",
+   "tags": [
+    "Vandalism",
+    "Protest art",
+    "Political art",
+    "Legal challenge"
+   ],
+   "court_case": "Yes",
+   "coverage_tier": "National",
+   "outlets": [
+    "Washington Examiner",
+    "US Department of Justice"
+   ],
+   "source": "https://www.washingtonexaminer.com/news/justice/4736179/woman-accused-of-vandalizing-wwii-memorial-pleads-not-guilty-released/",
+   "additional_sources": [
+    "https://www.justice.gov/usao-dc/pr/kentucky-woman-indicted-two-counts-vandalizing-national-malls-world-war-ii-memorial-dc"
+   ],
+   "themes": [
+    6,
+    7
+   ],
+   "notes": "Sub-entry of ACI-330; the indictment superseded the 3 September preliminary hearing named in ACI-330's flag. Plea details from the Washington Examiner (Kaelan Deese, 21 Sep 2026; full text). The indictment date is from the USAO-DC release, seen as a search result (site blocked; snippet_only), attributed inline. Re-verified 2026-12-30: plea, charges, Judge McFadden, and personal-recognizance release confirmed against the Washington Examiner (full text); the 27 August 2026 indictment and 13 August 2026 incident dates confirmed via PBS NewsHour (full text, dated 28 Aug 2026).",
+   "interested_parties": "Melissa Farris (defendant); Judge Trevor N. McFadden; U.S. Attorney's Office for the District of Columbia",
+   "coverage_geography": "US",
+   "follow_up_pending": true,
+   "id": "ACI-330-A",
+   "entry_id": "330-A",
+   "seq": 772,
+   "date_discovered": "2026-12-30"
   },
   {
    "id": "ACI-331",
@@ -23915,6 +23991,39 @@
    "notes": "Sub-entry: 2026 restoration development of the 2020 burning (parent ACI-411). Drafted from The Art Newspaper (29 Sep 2026, full text this run); heritage specifics corroborated by the Centro Latinoamericano del Vitral (CLAV, 2022, full text this run), which confirms the architect (Hovender Henry), the Atelier Dagrand provenance and the 'oldest signed stained glass registered in Chile' standing. One residual source difference is kept visible as a reporting conflict rather than silently reconciled: the window count — 38 (TAN 2026) vs 29 (Infobae 2020); CLAV gives no number. ('Dagrand' and 'Dagrant' are both accepted spellings of the atelier.)",
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
+   "follow_up_pending": true
+  },
+  {
+   "id": "ACI-545",
+   "entry_id": "545",
+   "seq": 773,
+   "title": "Kherson museum says Russia used its looted art in 'Boundless Russia' campaign in occupied Henichesk",
+   "artist": "N/A",
+   "institution": "Oleksii Shovkunenko Kherson Regional Art Museum; Russian occupation authorities, Henichesk",
+   "country": "Ukraine",
+   "governance_type": "Democracy",
+   "date_controversy": "'Boundless Russia' campaign held in occupied Henichesk in December 2026; reported by the museum 28 December 2026",
+   "date_discovered": "2026-12-30",
+   "sort_date": "2026-12-28",
+   "description": "The Oleksii Shovkunenko Kherson Regional Art Museum said on 28 December 2026 that Russian occupation authorities in occupied Henichesk, in Ukraine's Kherson region, used reproductions of artworks looted from the museum in a propaganda campaign titled 'Boundless Russia', organised in December 2026 and aimed at foreign nationals, who were given brochures featuring the reproductions, UNITED24 Media reported. According to the museum, the brochures reproduced Vasily Polenov's Farmyard in Abramtsevo (1881) and Petro Konchalovsky's Caucasian Landscape, whose originals Russian forces removed in autumn 2022 shortly before Kherson's liberation and whose current whereabouts and condition the museum says are unknown. The museum said most of its collection had been taken to occupied Crimea, so the occupation authorities used printed reproductions; Natalia Desiatova, the director of the occupation-installed museum, addressed participants about Russian painting, and the occupation culture ministry promoted the event as a mobile format for showing art beyond traditional exhibition spaces.",
+   "outcome": "The paintings' current location and condition are unknown, the museum says; they are among the holdings Ukrainian authorities say Russian forces removed from Kherson's museums during the 2022 occupation. [FOLLOW-UP PENDING: confirmation of the works' whereabouts or condition, and any recovery or further documented use of the looted collection.]",
+   "tags": [
+    "Russia-Ukraine war",
+    "Geopolitics"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "UNITED24 Media"
+   ],
+   "source": "https://united24media.com/war-in-ukraine/russia-uses-artworks-stolen-from-kherson-museum-to-promote-russian-culture-in-occupied-henichesk-25627",
+   "additional_sources": [],
+   "themes": [
+    12
+   ],
+   "notes": "New parent. Same institution as ACI-346 (Russian FPV drone strike on the Kherson Regional Art Museum, August 2026); cross-ref ACI-346. Part of the Russia-Ukraine war cultural-property cluster (cf. ACI-303, ACI-520). Dissensus theme 12 (cultural-property ownership) applied although the war-destruction cluster entries carry no themes, because the dispute here is over ownership and use of looted works rather than their destruction. SINGLE-SOURCE / thin: UNITED24 Media (a Ukrainian outlet affiliated with Ukraine's United24 platform; a participant source) is the only reliable outlet retrieved this run, carrying the Kherson museum's own statement; ARTnews ('Russian Culture Campaign Features Art Looted from Kherson, Museum Says', 29 December 2026) also reported it but its site was tollbit-blocked and could not be retrieved, so it is not cited. The underlying 2022 looting of roughly 33,000 items from Kherson's museums is not yet tracked as its own parent and may merit a backfilled entry. Added united24media.com to check_provenance DOMAIN_TO_OUTLET this run.",
+   "interested_parties": "Oleksii Shovkunenko Kherson Regional Art Museum; Natalia Desiatova (occupation-installed museum director); Russian occupation culture ministry (Henichesk); Dmitry Lipov (Russian Black Sea Fleet officer linked to the 2022 removals, per earlier investigations cited by UNITED24 Media)",
+   "coverage_geography": "Ukraine; international art press",
    "follow_up_pending": true
   }
  ]

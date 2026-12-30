@@ -170,6 +170,7 @@ DOMAIN_TO_OUTLET = {
     "hongkongfp.com": "Hong Kong Free Press",  # added 2026-09-28 (queued ACI-331-D, AFP report)
     "senat.fr": "French Senate",  # added 2026-09-28 (queued ACI-035-K, primary legislative record)
     "justice.gov": "US Department of Justice",  # added 2026-09-28 (queued ACI-330-A, USAO-DC release)
+    "united24media.com": "UNITED24 Media",  # added 2026-12-30 scan (ACI-545, Kherson looted-art propaganda campaign)
     "thestandard.com.hk": "The Standard",  # added 2026-09-29 scan (ACI-406 Kwade / Tai Kwun damage)
     "sceneweb.fr": "Sceneweb",  # added 2026-09-29 scan (ACI-407 Actoral festival subsidy)
     "cornyn.senate.gov": "Office of Senator John Cornyn",  # added 2026-09-30 scan (ACI-391-A Reif v. Republic of Austria amicus)
