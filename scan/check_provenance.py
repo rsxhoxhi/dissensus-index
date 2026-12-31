@@ -77,6 +77,8 @@ DOMAIN_TO_OUTLET = {
     "upi.com": "UPI",
     "bworldonline.com": "BusinessWorld",
     "koreaherald.com": "The Korea Herald",
+    "newsis.com": "Newsis",
+    "mobile.newsis.com": "Newsis",
     "scmp.com": "South China Morning Post",
     "english.news.cn": "Xinhua",
     "khan.co.kr": "Kyunghyang Shinmun",

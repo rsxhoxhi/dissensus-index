@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 732
  },
  "cases": [
   {
@@ -21065,6 +21065,40 @@
    "follow_up_pending": true
   },
   {
+   "id": "ACI-331-F",
+   "entry_id": "331-F",
+   "seq": 771,
+   "title": "Gwangju Biennale: foundation board set to vote on dismissing president over Taiwan Pavilion row",
+   "artist": "N/A",
+   "institution": "Gwangju Biennale Foundation; Gwangju / South Jeolla Province, South Korea",
+   "country": "South Korea",
+   "governance_type": "Democracy",
+   "date_controversy": "President's statement 29 December 2026; board vote scheduled 30 December 2026",
+   "date_discovered": "2026-12-31",
+   "sort_date": "2026-12-30",
+   "description": "The board of the Gwangju Biennale Foundation was set to meet on 30 December 2026 at 2:30 p.m. at the Jeonnam-Gwangju Integrated Special City government building to deliberate a motion to dismiss the foundation's CEO, Yoon Bum-mo, over the controversy surrounding the renaming of the Taiwan Pavilion at the 16th Gwangju Biennale, Newsis reported. According to the report, the board holds that Yoon renamed the pavilion before the biennale without coordinating with the relevant agencies, drawing protests from both China and Taiwan and seriously disrupting international exchange (see ACI-331 and the leadership pressure logged at ACI-331-E). In a statement posted to social media on 29 December, Yoon said it appeared a scapegoat had become necessary over the Taiwan Pavilion affair and that, if the motion passed, it would amount to a dishonorable dismissal imposed against his will. He said he had faced direct and indirect pressure to resign but had stayed on because of the foundation's structural problems, and called for the biennale to remain an institution independent and autonomous from political power.",
+   "outcome": "The board was scheduled to deliberate the dismissal motion on 30 December 2026; the outcome was not confirmed in retrievable reporting at the time of logging. [FOLLOW-UP PENDING: the 30 December board vote on the dismissal motion, whether Yoon is removed, and any legal challenge to the procedure.]",
+   "tags": [
+    "Geopolitics",
+    "Political interference",
+    "Institutional crisis"
+   ],
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Newsis"
+   ],
+   "source": "https://mobile.newsis.com/view/NISX20261229_0003928351",
+   "additional_sources": [],
+   "themes": [
+    3
+   ],
+   "notes": "Sub-entry of ACI-331; escalation of the leadership pressure logged at ACI-331-E (15 December 2026) into a formal dismissal motion. Drafted from Newsis (Lee Young-ju, 29 December 2026, full text). ARTnews published a 30 December 2026 item whose headline stated the foundation dismissed its president, but artnews.com was bot-walled (tollbit) and could not be retrieved this run, and retrievable Korean coverage stops at the scheduled 30 December board vote, so the dismissal outcome is logged as pending, not confirmed. CEO's surname romanized 'Yoon Bum-mo' at ACI-331-E; the Newsis translation rendered it 'Youn'.",
+   "interested_parties": "Gwangju Biennale Foundation; CEO Yoon Bum-mo; foundation board chair Min Hyung-bae; Gwangju / South Jeolla Province governments; Taiwan Ministry of Culture; Chinese government",
+   "coverage_geography": "South Korea",
+   "follow_up_pending": true
+  },
+  {
    "id": "ACI-333",
    "entry_id": "333",
    "seq": 636,
@@ -23612,6 +23646,39 @@
    "interested_parties": "Milwaukee Art Museum; descendants of David Drake (Dave the Potter)",
    "coverage_geography": "US",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-403-B",
+   "entry_id": "403-B",
+   "seq": 772,
+   "title": "David Drake restitutions: International African American Museum returns four jugs to descendants",
+   "artist": "David Drake (\"Dave the Potter\"), enslaved 19th-century South Carolina potter",
+   "institution": "International African American Museum (IAAM), Charleston, South Carolina",
+   "country": "United States",
+   "governance_type": "Democracy",
+   "date_controversy": "Agreement announced 29 December 2026",
+   "date_discovered": "2026-12-31",
+   "sort_date": "2026-12-29",
+   "description": "The International African American Museum (IAAM) in Charleston, South Carolina, has transferred ownership of four stoneware jugs made by David Drake between 1835 and 1863 to the potter's descendants, Hyperallergic reported; the agreement was announced on 29 December 2026. Under the arrangement the vessels return to IAAM on a renewable two-year loan so they remain on public view, currently in the museum's special exhibition \"middle of somewhere,\" which highlights African American artisans in the antebellum South. Drake, who was enslaved, was forced to make tens of thousands of stoneware vessels in the Old Edgefield District of South Carolina and inscribed many with his name and original verses despite state anti-literacy laws. Yaba Baker, a fourth great-grandson of Drake speaking for the family, said in a statement that the family \"now has a say in what happens to his artwork for generations to come.\"",
+   "outcome": "Ownership of the four jugs passed to Drake's descendants; the works remain on public view at IAAM under a renewable two-year loan.",
+   "tags": [
+    "Repatriation",
+    "Deaccessioning"
+   ],
+   "court_case": "No",
+   "coverage_tier": "National",
+   "outlets": [
+    "Hyperallergic"
+   ],
+   "source": "https://hyperallergic.com/south-carolina-museum-returns-four-vessels-to-david-drakes-descendants/",
+   "additional_sources": [],
+   "themes": [
+    12
+   ],
+   "notes": "Sub-entry of ACI-403 (David Drake restitution cluster; cf. ACI-403-A, Newark Museum of Art, and the MFA Boston / Milwaukee Art Museum / Virginia Museum of Fine Arts returns referenced there). A further institution transferring ownership of Drake works to his descendants while keeping them on public view by loan. Drafted from Hyperallergic (full text).",
+   "interested_parties": "International African American Museum (IAAM), Charleston; David Drake's descendants; Yaba Baker (fourth great-grandson)",
+   "coverage_geography": "US",
+   "follow_up_pending": false
   },
   {
    "id": "ACI-404",
