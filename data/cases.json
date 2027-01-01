@@ -8,7 +8,7 @@
   "observation_window_end": "2026-06-21",
   "last_published": "2026-08-18",
   "methodology_version": "1.0",
-  "total_cases": 730
+  "total_cases": 731
  },
  "cases": [
   {
@@ -23916,6 +23916,34 @@
    "interested_parties": "Archdiocese of Santiago; Auxiliary Bishop Álvaro Chordi Miranda; Chile's Ministry of National Assets",
    "coverage_geography": "Chile, UK, international",
    "follow_up_pending": true
+  },
+  {
+   "id": "ACI-546",
+   "entry_id": "546",
+   "seq": 771,
+   "title": "Dog park built over Kanmuri Paleolithic site, Hiroshima, without required heritage notice",
+   "artist": "N/A",
+   "institution": "Kanmuri ruins (Kanmuri Kogen / BioGaia WanPark dog park; operator Launch Partners), Hatsukaichi, Hiroshima Prefecture",
+   "country": "Japan",
+   "governance_type": "Democracy",
+   "date_controversy": "28 December 2026 (notification-failure report; dog park opened 2023)",
+   "date_discovered": "2027-01-01",
+   "sort_date": "2026-12-30",
+   "description": "A commercial dog park was built across part of the Kanmuri ruins, a Paleolithic archaeological site in Hatsukaichi, Hiroshima Prefecture, without the operator notifying municipal cultural-property officials as Japanese law requires, Gizmodo reported on 30 December 2026, drawing on records obtained by the Mainichi Shimbun. The Kanmuri site sits on a plateau roughly 800 metres above sea level in the Nishi-Chugoku Mountains and has been excavated since the 1970s; stone tools recovered from a layer identified in 2024 have been radiocarbon-dated to about 42,300 years ago, which researchers cited by Gizmodo describe as potentially the oldest known in Japan, their serrated edges resembling Middle Paleolithic tools from Southeast Asia and China. The dog park, operated by a Tokyo-based company and opened in 2023, covers an area Gizmodo likened to about eight and a half soccer fields within the roughly 289-acre site, with dog runs, walking paths, restaurants and parking. Under the Act on the Protection of Cultural Properties, written notice to the city's cultural-properties division is required before such work; Gizmodo reported, citing the Mainichi, that the operator did not file notice and that the city did not check. The operator's president, Keitaro Nomura, acknowledged the company had not sufficiently understood the law and expressed regret, according to Gizmodo. Toshihide Omi, a professor at Nara University, faulted the city's policies, arguing that requiring notification only for work expected to have an impact can undercut the law's purpose. Whether artifacts were damaged is not yet established.",
+   "outcome": "The city of Hatsukaichi plans spot excavations in parts of the dog park's parking area and nearby ground to assess whether construction harmed the site; the operator said it would follow the authorities' guidance (Gizmodo). No damage has been confirmed as of reporting. [FOLLOW-UP PENDING: results of the city's spot excavations and any finding of damage, penalty, or remediation order.]",
+   "tags": "Archaeological site, Historic preservation",
+   "court_case": "No",
+   "coverage_tier": "International",
+   "outlets": [
+    "Gizmodo"
+   ],
+   "source": "https://gizmodo.com/someone-built-a-massive-dog-park-on-a-site-that-could-rewrite-japanese-prehistory-2000858481",
+   "themes": [],
+   "notes": "New parent; archaeological-site / heritage-protection cluster. Contested claim is the failure to protect a recognized Paleolithic site and the regulatory gap it exposed, not confirmed destruction, so the cultural-property-destruction umbrella is withheld pending the city's assessment (CLAUDE.md cultural-property tagging discipline: a threat/feared damage sits under Historic preservation until destruction is established). Drafted narrowly from Gizmodo (30 Dec 2026), which credits the Mainichi Shimbun as the originating report (notification records); the Mainichi, Japan Times and Japan Forward are named within Gizmodo's account but were not independently retrieved this run, so they are not cited here. Statements by Nomura and Omi are paraphrased from Gizmodo's English rendering, not quoted. [FOLLOW-UP PENDING: city spot-excavation results.]",
+   "interested_parties": "Launch Partners (president Keitaro Nomura); Hatsukaichi city cultural-properties division; Nara University professor Toshihide Omi",
+   "coverage_geography": "Japan, US (English-language pickup)",
+   "follow_up_pending": true,
+   "additional_sources": []
   }
  ]
 }
